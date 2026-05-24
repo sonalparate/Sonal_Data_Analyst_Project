@@ -1,0 +1,1921 @@
+EmployeeID,FirstName,LastName,Date,Department,JobRole,Location,Shift,AttendanceStatus,HoursWorked,Overtime,Absences,ProductivityScore,Month,Weekday
+1001,Uriah,Bridges,2025-01-01,Marketing,Marketing Executive,Mumbai,Night,Present,6.3,No,0,84,January,Wednesday
+1002,Paula,Small,2025-01-01,IT,Data Analyst,Pune,Morning,Present,8.3,No,0,76,January,Wednesday
+1003,Edward,Buck,2025-01-01,Marketing,Marketing Executive,Mumbai,Night,Absent,0,No,1,0,January,Wednesday
+1004,Michael,Riordan,2025-01-01,Finance,Accountant,Mumbai,Morning,Present,6.6,No,0,94,January,Wednesday
+1005,Jasmine,Onque,2025-01-01,Sales,Sales Executive,Mumbai,Night,Present,9.8,Yes,0,81,January,Wednesday
+1006,Maruk,Fraval,2025-01-01,Sales,Sales Manager,Pune,Evening,Present,8.2,No,0,89,January,Wednesday
+1007,Latia,Costa,2025-01-01,Operations,Supervisor,Mumbai,Morning,Present,9.6,Yes,0,76,January,Wednesday
+1008,Sharlene,Terry,2025-01-01,Marketing,SEO Analyst,Bangalore,Evening,Absent,0,No,1,11,January,Wednesday
+1009,Jac,McKinzie,2025-01-01,Sales,Sales Executive,Bangalore,Morning,Present,6.5,No,0,100,January,Wednesday
+1010,Joseph,Martins,2025-01-01,HR,Recruiter,Mumbai,Evening,Present,9.2,Yes,0,98,January,Wednesday
+1011,Myriam,Givens,2025-01-01,IT,Software Engineer,Mumbai,Night,Present,7.9,No,0,70,January,Wednesday
+1012,Dheepa,Nguyen,2025-01-01,Finance,Accountant,Hyderabad,Morning,Present,9.9,Yes,0,93,January,Wednesday
+1013,Bartholemew,Khemmich,2025-01-01,Operations,Supervisor,Bangalore,Night,Absent,0,No,1,38,January,Wednesday
+1014,Xana,Potts,2025-01-01,Sales,Sales Executive,Mumbai,Night,Present,6.1,No,0,83,January,Wednesday
+1015,Prater,Jeremy,2025-01-01,Sales,Sales Manager,Mumbai,Morning,Present,10.2,Yes,0,79,January,Wednesday
+1016,Kaylah,Moon,2025-01-01,HR,Recruiter,Bangalore,Evening,Present,7.2,No,0,96,January,Wednesday
+1017,Kristen,Tate,2025-01-01,Marketing,SEO Analyst,Pune,Evening,Absent,0,No,1,5,January,Wednesday
+1018,Bobby,Rodgers,2025-01-01,IT,Data Analyst,Bangalore,Night,Present,10.1,Yes,0,94,January,Wednesday
+1019,Reid,Park,2025-01-01,Marketing,Marketing Executive,Pune,Night,Present,6.6,No,0,90,January,Wednesday
+1020,Hector,Dalton,2025-01-01,Marketing,Marketing Executive,Pune,Evening,Absent,0,No,1,10,January,Wednesday
+1021,Mariela,Schultz,2025-01-01,Finance,Financial Analyst,Pune,Night,Present,10.4,Yes,0,87,January,Wednesday
+1022,Angela,Molina,2025-01-01,IT,Data Analyst,Pune,Morning,Absent,0,No,1,34,January,Wednesday
+1023,Gerald,Preston,2025-01-01,IT,Software Engineer,Bangalore,Morning,Present,9.4,Yes,0,79,January,Wednesday
+1024,Reilly,Moyer,2025-01-01,Sales,Sales Manager,Pune,Night,Present,9.4,Yes,0,83,January,Wednesday
+1025,Carlee,French,2025-01-01,Finance,Financial Analyst,Hyderabad,Morning,Present,8.6,No,0,67,January,Wednesday
+1026,Jaydon,Blackburn,2025-01-01,IT,Data Analyst,Pune,Night,Present,6.3,No,0,61,January,Wednesday
+1027,Bridger,Carter,2025-01-01,Operations,Supervisor,Hyderabad,Night,Present,7.2,No,0,74,January,Wednesday
+1028,Leon,Beard,2025-01-01,Finance,Financial Analyst,Pune,Morning,Present,9.5,Yes,0,63,January,Wednesday
+1029,Charity,Miranda,2025-01-01,Operations,Supervisor,Mumbai,Morning,Present,10.5,Yes,0,81,January,Wednesday
+1030,Axel,Howe,2025-01-01,HR,HR Executive,Pune,Night,Present,7.2,No,0,91,January,Wednesday
+1001,Milton,Wall,2025-01-02,Marketing,Marketing Executive,Mumbai,Night,Present,6.7,No,0,96,January,Thursday
+1002,Cory,Robinson,2025-01-02,IT,Data Analyst,Pune,Morning,Present,7.2,No,0,90,January,Thursday
+1003,Saniya,Yu,2025-01-02,Marketing,Marketing Executive,Mumbai,Night,Present,7,No,0,66,January,Thursday
+1004,Alisa,James,2025-01-02,Finance,Accountant,Mumbai,Morning,Present,7.8,No,0,86,January,Thursday
+1005,Lincoln,Compton,2025-01-02,Sales,Sales Executive,Mumbai,Night,Present,9.6,Yes,0,66,January,Thursday
+1006,Aliana,Nolan,2025-01-02,Sales,Sales Manager,Pune,Evening,Present,9.6,Yes,0,66,January,Thursday
+1007,Kayden,Dodson,2025-01-02,Operations,Supervisor,Mumbai,Morning,Present,7,No,0,88,January,Thursday
+1008,James,Duke,2025-01-02,Marketing,SEO Analyst,Bangalore,Evening,Present,6.9,No,0,89,January,Thursday
+1009,Willow,Stuart,2025-01-02,Sales,Sales Executive,Bangalore,Morning,Present,10.6,Yes,0,88,January,Thursday
+1010,Clayton,Walker,2025-01-02,HR,Recruiter,Mumbai,Evening,Present,10.3,Yes,0,66,January,Thursday
+1011,Celia,Curtis,2025-01-02,IT,Software Engineer,Mumbai,Night,Present,11,Yes,0,60,January,Thursday
+1012,Valentin,Reilly,2025-01-02,Finance,Accountant,Hyderabad,Morning,Absent,0,No,1,15,January,Thursday
+1013,Ryland,Shepherd,2025-01-02,Operations,Supervisor,Bangalore,Night,Present,8.4,No,0,73,January,Thursday
+1014,Esteban,Gilbert,2025-01-02,Sales,Sales Executive,Mumbai,Night,Present,10.5,Yes,0,70,January,Thursday
+1015,Jonathan,Adkins,2025-01-02,Sales,Sales Manager,Mumbai,Morning,Present,10.9,Yes,0,76,January,Thursday
+1016,Nevaeh,Soto,2025-01-02,HR,Recruiter,Bangalore,Evening,Absent,0,No,1,29,January,Thursday
+1017,Chaim,Mata,2025-01-02,Marketing,SEO Analyst,Pune,Evening,Present,9.5,Yes,0,95,January,Thursday
+1018,Arely,Patton,2025-01-02,IT,Data Analyst,Bangalore,Night,Present,8.4,No,0,72,January,Thursday
+1019,Vance,Trujillo,2025-01-02,Marketing,Marketing Executive,Pune,Night,Present,10.8,Yes,0,97,January,Thursday
+1020,Charlie,Koch,2025-01-02,Marketing,Marketing Executive,Pune,Evening,Present,6.3,No,0,80,January,Thursday
+1021,Sonny,Horne,2025-01-02,Finance,Financial Analyst,Pune,Night,Present,8.9,No,0,92,January,Thursday
+1022,Thomas,Chandler,2025-01-02,IT,Data Analyst,Pune,Morning,Absent,0,No,1,33,January,Thursday
+1023,Sarai,Stone,2025-01-02,IT,Software Engineer,Bangalore,Morning,Present,10.8,Yes,0,65,January,Thursday
+1024,Jerimiah,Harmon,2025-01-02,Sales,Sales Manager,Pune,Night,Present,6.3,No,0,64,January,Thursday
+1025,Leland,Allen,2025-01-02,Finance,Financial Analyst,Hyderabad,Morning,Present,7.2,No,0,67,January,Thursday
+1026,Cristal,Bolton,2025-01-02,IT,Data Analyst,Pune,Night,Absent,0,No,1,36,January,Thursday
+1027,Jaslene,Harding,2025-01-02,Operations,Supervisor,Hyderabad,Night,Present,9,No,0,99,January,Thursday
+1028,Albert,Gonzalez,2025-01-02,Finance,Financial Analyst,Pune,Morning,Present,9.3,Yes,0,96,January,Thursday
+1029,Jaiden,Johnson,2025-01-02,Operations,Supervisor,Mumbai,Morning,Present,10.7,Yes,0,73,January,Thursday
+1030,Brendon,Mcconnell,2025-01-02,HR,HR Executive,Pune,Night,Present,7.6,No,0,76,January,Thursday
+1001,Kimora,Parsons,2025-01-03,Marketing,Marketing Executive,Mumbai,Night,Present,9.4,Yes,0,79,January,Friday
+1002,Willie,Patterson,2025-01-03,IT,Data Analyst,Pune,Morning,Present,10.6,Yes,0,64,January,Friday
+1003,Devyn,Powers,2025-01-03,Marketing,Marketing Executive,Mumbai,Night,Present,9.1,Yes,0,96,January,Friday
+1004,Weston,Preston,2025-01-03,Finance,Accountant,Mumbai,Morning,Absent,0,No,1,4,January,Friday
+1005,Lennon,Buchanan,2025-01-03,Sales,Sales Executive,Mumbai,Night,Present,8.5,No,0,68,January,Friday
+1006,Vicente,Merritt,2025-01-03,Sales,Sales Manager,Pune,Evening,Absent,0,No,1,4,January,Friday
+1007,Hugo,Clay,2025-01-03,Operations,Supervisor,Mumbai,Morning,Present,7.8,No,0,70,January,Friday
+1008,Cohen,Raymond,2025-01-03,Marketing,SEO Analyst,Bangalore,Evening,Present,8.7,No,0,79,January,Friday
+1009,Tia,Ellis,2025-01-03,Sales,Sales Executive,Bangalore,Morning,Present,10.9,Yes,0,93,January,Friday
+1010,Aspen,Bentley,2025-01-03,HR,Recruiter,Mumbai,Evening,Present,10.1,Yes,0,79,January,Friday
+1011,Graham,Rodriguez,2025-01-03,IT,Software Engineer,Mumbai,Night,Absent,0,No,1,6,January,Friday
+1012,Joel,Mcmillan,2025-01-03,Finance,Accountant,Hyderabad,Morning,Absent,0,No,1,8,January,Friday
+1013,Maci,Frost,2025-01-03,Operations,Supervisor,Bangalore,Night,Present,10.4,Yes,0,95,January,Friday
+1014,Nevaeh,Lucas,2025-01-03,Sales,Sales Executive,Mumbai,Night,Present,7.4,No,0,73,January,Friday
+1015,Garrett,Zimmerman,2025-01-03,Sales,Sales Manager,Mumbai,Morning,Present,7,No,0,100,January,Friday
+1016,Eugene,Marks,2025-01-03,HR,Recruiter,Bangalore,Evening,Present,8.5,No,0,76,January,Friday
+1017,Geovanni,Pugh,2025-01-03,Marketing,SEO Analyst,Pune,Evening,Absent,0,No,1,3,January,Friday
+1018,Javon,Kelley,2025-01-03,IT,Data Analyst,Bangalore,Night,Present,8.1,No,0,77,January,Friday
+1019,Amaya,Hicks,2025-01-03,Marketing,Marketing Executive,Pune,Night,Present,7.7,No,0,68,January,Friday
+1020,Laila,Woodard,2025-01-03,Marketing,Marketing Executive,Pune,Evening,Present,7.3,No,0,88,January,Friday
+1021,Ivan,Huff,2025-01-03,Finance,Financial Analyst,Pune,Night,Present,8.1,No,0,60,January,Friday
+1022,Aidan,Harding,2025-01-03,IT,Data Analyst,Pune,Morning,Present,10.7,Yes,0,69,January,Friday
+1023,Cruz,Boyer,2025-01-03,IT,Software Engineer,Bangalore,Morning,Present,10.2,Yes,0,97,January,Friday
+1024,Raven,Koch,2025-01-03,Sales,Sales Manager,Pune,Night,Present,8.1,No,0,62,January,Friday
+1025,Karli,Barker,2025-01-03,Finance,Financial Analyst,Hyderabad,Morning,Present,10.5,Yes,0,62,January,Friday
+1026,Tyrone,Sosa,2025-01-03,IT,Data Analyst,Pune,Night,Present,7.1,No,0,75,January,Friday
+1027,Damaris,Cisneros,2025-01-03,Operations,Supervisor,Hyderabad,Night,Present,7.8,No,0,95,January,Friday
+1028,Alexus,Estes,2025-01-03,Finance,Financial Analyst,Pune,Morning,Present,8,No,0,99,January,Friday
+1029,Kinsley,Flowers,2025-01-03,Operations,Supervisor,Mumbai,Morning,Present,10.6,Yes,0,75,January,Friday
+1030,Deborah,Love,2025-01-03,HR,HR Executive,Pune,Night,Present,10.9,Yes,0,71,January,Friday
+1001,Milagros,Francis,2025-01-06,Marketing,Marketing Executive,Mumbai,Night,Present,6.1,No,0,81,January,Monday
+1002,Roberto,Michael,2025-01-06,IT,Data Analyst,Pune,Morning,Present,8.1,No,0,75,January,Monday
+1003,Elaine,Ewing,2025-01-06,Marketing,Marketing Executive,Mumbai,Night,Present,9.9,Yes,0,66,January,Monday
+1004,Caiden,Munoz,2025-01-06,Finance,Accountant,Mumbai,Morning,Present,6.2,No,0,90,January,Monday
+1005,Jocelyn,Bradford,2025-01-06,Sales,Sales Executive,Mumbai,Night,Present,10.1,Yes,0,89,January,Monday
+1006,Marques,Armstrong,2025-01-06,Sales,Sales Manager,Pune,Evening,Present,10.1,Yes,0,74,January,Monday
+1007,Rohan,Chapman,2025-01-06,Operations,Supervisor,Mumbai,Morning,Present,9.3,Yes,0,85,January,Monday
+1008,Emmanuel,Franklin,2025-01-06,Marketing,SEO Analyst,Bangalore,Evening,Present,10.3,Yes,0,77,January,Monday
+1009,Clayton,Mccormick,2025-01-06,Sales,Sales Executive,Bangalore,Morning,Present,8.5,No,0,94,January,Monday
+1010,Darius,Krause,2025-01-06,HR,Recruiter,Mumbai,Evening,Present,6.1,No,0,76,January,Monday
+1011,Ahmed,Hawkins,2025-01-06,IT,Software Engineer,Mumbai,Night,Present,10.8,Yes,0,76,January,Monday
+1012,Kymani,Benjamin,2025-01-06,Finance,Accountant,Hyderabad,Morning,Present,9,No,0,82,January,Monday
+1013,Callum,Mcdaniel,2025-01-06,Operations,Supervisor,Bangalore,Night,Present,7.6,No,0,98,January,Monday
+1014,Zariah,Black,2025-01-06,Sales,Sales Executive,Mumbai,Night,Absent,0,No,1,7,January,Monday
+1015,Ronnie,Mayer,2025-01-06,Sales,Sales Manager,Mumbai,Morning,Present,8.9,No,0,76,January,Monday
+1016,Marlon,Ford,2025-01-06,HR,Recruiter,Bangalore,Evening,Present,8.2,No,0,93,January,Monday
+1017,Slade,Griffith,2025-01-06,Marketing,SEO Analyst,Pune,Evening,Absent,0,No,1,34,January,Monday
+1018,Lee,Frye,2025-01-06,IT,Data Analyst,Bangalore,Night,Present,10.7,Yes,0,72,January,Monday
+1019,Veronica,Rowe,2025-01-06,Marketing,Marketing Executive,Pune,Night,Present,6.3,No,0,81,January,Monday
+1020,Aylin,Berg,2025-01-06,Marketing,Marketing Executive,Pune,Evening,Present,9.3,Yes,0,67,January,Monday
+1021,Neveah,Rowe,2025-01-06,Finance,Financial Analyst,Pune,Night,Present,7.5,No,0,79,January,Monday
+1022,Keith,Baxter,2025-01-06,IT,Data Analyst,Pune,Morning,Present,7.6,No,0,78,January,Monday
+1023,Chaz,Bruce,2025-01-06,IT,Software Engineer,Bangalore,Morning,Present,7,No,0,84,January,Monday
+1024,Maya,Mccann,2025-01-06,Sales,Sales Manager,Pune,Night,Present,10.5,Yes,0,99,January,Monday
+1025,Aaron,Weber,2025-01-06,Finance,Financial Analyst,Hyderabad,Morning,Present,8,No,0,60,January,Monday
+1026,Ellie,Gill,2025-01-06,IT,Data Analyst,Pune,Night,Present,7.1,No,0,97,January,Monday
+1027,Rayne,Kerr,2025-01-06,Operations,Supervisor,Hyderabad,Night,Present,7.6,No,0,88,January,Monday
+1028,Samara,Mcbride,2025-01-06,Finance,Financial Analyst,Pune,Morning,Present,7.1,No,0,90,January,Monday
+1029,Ryann,Rubio,2025-01-06,Operations,Supervisor,Mumbai,Morning,Present,10.8,Yes,0,70,January,Monday
+1030,Paris,Carr,2025-01-06,HR,HR Executive,Pune,Night,Present,7.4,No,0,100,January,Monday
+1001,Adriel,Wiggins,2025-01-07,Marketing,Marketing Executive,Mumbai,Night,Present,6.5,No,0,75,January,Tuesday
+1002,Sanaa,Glass,2025-01-07,IT,Data Analyst,Pune,Morning,Present,7.1,No,0,72,January,Tuesday
+1003,Ryan,Lynch,2025-01-07,Marketing,Marketing Executive,Mumbai,Night,Present,6.2,No,0,90,January,Tuesday
+1004,Charlie,Atkinson,2025-01-07,Finance,Accountant,Mumbai,Morning,Present,9.8,Yes,0,89,January,Tuesday
+1005,Emery,Roach,2025-01-07,Sales,Sales Executive,Mumbai,Night,Present,9.1,Yes,0,72,January,Tuesday
+1006,Harper,Ramos,2025-01-07,Sales,Sales Manager,Pune,Evening,Present,7.9,No,0,85,January,Tuesday
+1007,Khalil,Mendez,2025-01-07,Operations,Supervisor,Mumbai,Morning,Present,9.3,Yes,0,60,January,Tuesday
+1008,Lizeth,Holland,2025-01-07,Marketing,SEO Analyst,Bangalore,Evening,Present,10.3,Yes,0,66,January,Tuesday
+1009,Matilda,Randall,2025-01-07,Sales,Sales Executive,Bangalore,Morning,Present,7.1,No,0,93,January,Tuesday
+1010,Damien,Howe,2025-01-07,HR,Recruiter,Mumbai,Evening,Present,8.8,No,0,67,January,Tuesday
+1011,Nicholas,Obrien,2025-01-07,IT,Software Engineer,Mumbai,Night,Present,10,Yes,0,93,January,Tuesday
+1012,Mildred,Gentry,2025-01-07,Finance,Accountant,Hyderabad,Morning,Absent,0,No,1,38,January,Tuesday
+1013,Wilson K,Adinolfi,2025-01-07,Operations,Supervisor,Bangalore,Night,Present,9.8,Yes,0,88,January,Tuesday
+1014,Joanne,Handschiegl,2025-01-07,Sales,Sales Executive,Mumbai,Night,Present,9.6,Yes,0,92,January,Tuesday
+1015,Dianna,Blount,2025-01-07,Sales,Sales Manager,Mumbai,Morning,Present,10.5,Yes,0,88,January,Tuesday
+1016,Jean,Crimmings,2025-01-07,HR,Recruiter,Bangalore,Evening,Present,9.7,Yes,0,90,January,Tuesday
+1017,Nore,Sadki,2025-01-07,Marketing,SEO Analyst,Pune,Evening,Present,9.8,Yes,0,100,January,Tuesday
+1018,Susan,Lundy,2025-01-07,IT,Data Analyst,Bangalore,Night,Present,9.9,Yes,0,91,January,Tuesday
+1019,Kramer,Keatts,2025-01-07,Marketing,Marketing Executive,Pune,Night,Present,7.4,No,0,64,January,Tuesday
+1020,Maliki,Moumanil,2025-01-07,Marketing,Marketing Executive,Pune,Evening,Present,7.2,No,0,81,January,Tuesday
+1021,Nader,Barton,2025-01-07,Finance,Financial Analyst,Pune,Night,Present,8.7,No,0,68,January,Tuesday
+1022,Quinn,Rarrick,2025-01-07,IT,Data Analyst,Pune,Morning,Present,7.9,No,0,69,January,Tuesday
+1023,Beatrice,Chace,2025-01-07,IT,Software Engineer,Bangalore,Morning,Present,6.3,No,0,86,January,Tuesday
+1024,Adrienne J,Homberger,2025-01-07,Sales,Sales Manager,Pune,Night,Present,8.3,No,0,63,January,Tuesday
+1025,Marilyn,Linares,2025-01-07,Finance,Financial Analyst,Hyderabad,Morning,Present,8.1,No,0,97,January,Tuesday
+1026,Timothy,Sullivan,2025-01-07,IT,Data Analyst,Pune,Night,Absent,0,No,1,1,January,Tuesday
+1027,Jennifer,Medeiros,2025-01-07,Operations,Supervisor,Hyderabad,Night,Present,9.8,Yes,0,84,January,Tuesday
+1028,Anna,Von Massenbach,2025-01-07,Finance,Financial Analyst,Pune,Morning,Present,10.7,Yes,0,79,January,Tuesday
+1029,George,Johnson,2025-01-07,Operations,Supervisor,Mumbai,Morning,Present,10.3,Yes,0,86,January,Tuesday
+1030,Angela,Erilus,2025-01-07,HR,HR Executive,Pune,Night,Present,9.7,Yes,0,98,January,Tuesday
+1001,Miguel,Estremera,2025-01-08,Marketing,Marketing Executive,Mumbai,Night,Present,8.4,No,0,77,January,Wednesday
+1002,Clinton,Owad,2025-01-08,IT,Data Analyst,Pune,Morning,Present,6.1,No,0,81,January,Wednesday
+1003,Constance,Sloan,2025-01-08,Marketing,Marketing Executive,Mumbai,Night,Present,10,Yes,0,70,January,Wednesday
+1004,Davion,Sanchez,2025-01-08,Finance,Accountant,Mumbai,Morning,Present,10.6,Yes,0,99,January,Wednesday
+1005,Ross,Strickland,2025-01-08,Sales,Sales Executive,Mumbai,Night,Present,10.5,Yes,0,97,January,Wednesday
+1006,Augustus,Drake,2025-01-08,Sales,Sales Manager,Pune,Evening,Present,6.1,No,0,87,January,Wednesday
+1007,Gracelyn,Huynh,2025-01-08,Operations,Supervisor,Mumbai,Morning,Present,8.3,No,0,63,January,Wednesday
+1008,Orlando,Armstrong,2025-01-08,Marketing,SEO Analyst,Bangalore,Evening,Present,7.6,No,0,89,January,Wednesday
+1009,Edward,Everett,2025-01-08,Sales,Sales Executive,Bangalore,Morning,Present,9.8,Yes,0,84,January,Wednesday
+1010,Jaqueline,Terrell,2025-01-08,HR,Recruiter,Mumbai,Evening,Present,10.8,Yes,0,86,January,Wednesday
+1011,Quinn,Mccullough,2025-01-08,IT,Software Engineer,Mumbai,Night,Present,6.4,No,0,61,January,Wednesday
+1012,Selena,Greer,2025-01-08,Finance,Accountant,Hyderabad,Morning,Present,6.3,No,0,82,January,Wednesday
+1013,Giovani,Roy,2025-01-08,Operations,Supervisor,Bangalore,Night,Present,6.3,No,0,62,January,Wednesday
+1014,Dominik,Mullen,2025-01-08,Sales,Sales Executive,Mumbai,Night,Present,10.7,Yes,0,72,January,Wednesday
+1015,Abdullah,Ellison,2025-01-08,Sales,Sales Manager,Mumbai,Morning,Present,9.1,Yes,0,75,January,Wednesday
+1016,Andre,Guzman,2025-01-08,HR,Recruiter,Bangalore,Evening,Present,9.3,Yes,0,96,January,Wednesday
+1017,Brayden,Malone,2025-01-08,Marketing,SEO Analyst,Pune,Evening,Absent,0,No,1,29,January,Wednesday
+1018,Maribel,Morrison,2025-01-08,IT,Data Analyst,Bangalore,Night,Present,9.8,Yes,0,70,January,Wednesday
+1019,Fisher,Stafford,2025-01-08,Marketing,Marketing Executive,Pune,Night,Present,10.8,Yes,0,67,January,Wednesday
+1020,Kellen,Medina,2025-01-08,Marketing,Marketing Executive,Pune,Evening,Present,6.8,No,0,79,January,Wednesday
+1021,Brenton,Monroe,2025-01-08,Finance,Financial Analyst,Pune,Night,Present,6.1,No,0,79,January,Wednesday
+1022,Derick,Rocha,2025-01-08,IT,Data Analyst,Pune,Morning,Present,10.5,Yes,0,84,January,Wednesday
+1023,Elaine,Weeks,2025-01-08,IT,Software Engineer,Bangalore,Morning,Present,9.6,Yes,0,64,January,Wednesday
+1024,Marely,Dixon,2025-01-08,Sales,Sales Manager,Pune,Night,Present,10.2,Yes,0,75,January,Wednesday
+1025,Keagan,Henson,2025-01-08,Finance,Financial Analyst,Hyderabad,Morning,Present,9.9,Yes,0,98,January,Wednesday
+1026,Helena,Davenport,2025-01-08,IT,Data Analyst,Pune,Night,Present,10,Yes,0,96,January,Wednesday
+1027,Houston,Aguirre,2025-01-08,Operations,Supervisor,Hyderabad,Night,Present,7.7,No,0,87,January,Wednesday
+1028,Kane,Owen,2025-01-08,Finance,Financial Analyst,Pune,Morning,Present,6.3,No,0,81,January,Wednesday
+1029,Emerson,Pitts,2025-01-08,Operations,Supervisor,Mumbai,Morning,Present,8.1,No,0,91,January,Wednesday
+1030,Clarissa,Winters,2025-01-08,HR,HR Executive,Pune,Night,Present,10.8,Yes,0,100,January,Wednesday
+1001,Frankie,Atkins,2025-01-09,Marketing,Marketing Executive,Mumbai,Night,Present,8.3,No,0,69,January,Thursday
+1002,Ally,Zhang,2025-01-09,IT,Data Analyst,Pune,Morning,Present,9.7,Yes,0,77,January,Thursday
+1003,Kayleigh,Harmon,2025-01-09,Marketing,Marketing Executive,Mumbai,Night,Present,10.6,Yes,0,90,January,Thursday
+1004,Kayley,Myers,2025-01-09,Finance,Accountant,Mumbai,Morning,Present,10.1,Yes,0,97,January,Thursday
+1005,Rowan,Cobb,2025-01-09,Sales,Sales Executive,Mumbai,Night,Present,10.3,Yes,0,65,January,Thursday
+1006,Edward,Mann,2025-01-09,Sales,Sales Manager,Pune,Evening,Present,8.3,No,0,89,January,Thursday
+1007,Amirah,Johnson,2025-01-09,Operations,Supervisor,Mumbai,Morning,Present,9.3,Yes,0,81,January,Thursday
+1008,Bridget,Deleon,2025-01-09,Marketing,SEO Analyst,Bangalore,Evening,Present,10.3,Yes,0,71,January,Thursday
+1009,Martin,Weber,2025-01-09,Sales,Sales Executive,Bangalore,Morning,Present,7.8,No,0,76,January,Thursday
+1010,Ruben,Lewis,2025-01-09,HR,Recruiter,Mumbai,Evening,Present,10.4,Yes,0,77,January,Thursday
+1011,Bailey,Collier,2025-01-09,IT,Software Engineer,Mumbai,Night,Present,8.6,No,0,72,January,Thursday
+1012,Charlee,Roth,2025-01-09,Finance,Accountant,Hyderabad,Morning,Present,9.6,Yes,0,91,January,Thursday
+1013,Karissa,Bowers,2025-01-09,Operations,Supervisor,Bangalore,Night,Present,7.2,No,0,90,January,Thursday
+1014,Noel,Ramirez,2025-01-09,Sales,Sales Executive,Mumbai,Night,Present,8.5,No,0,61,January,Thursday
+1015,Victoria,Franco,2025-01-09,Sales,Sales Manager,Mumbai,Morning,Present,7.1,No,0,75,January,Thursday
+1016,Danika,Fleming,2025-01-09,HR,Recruiter,Bangalore,Evening,Present,8.9,No,0,90,January,Thursday
+1017,Jocelyn,Kline,2025-01-09,Marketing,SEO Analyst,Pune,Evening,Present,7.7,No,0,95,January,Thursday
+1018,Cesar,Higgins,2025-01-09,IT,Data Analyst,Bangalore,Night,Present,9.5,Yes,0,77,January,Thursday
+1019,Gabriel,Dodson,2025-01-09,Marketing,Marketing Executive,Pune,Night,Present,7.2,No,0,72,January,Thursday
+1020,Raphael,Sandoval,2025-01-09,Marketing,Marketing Executive,Pune,Evening,Present,9.7,Yes,0,71,January,Thursday
+1021,Ruth,Harrell,2025-01-09,Finance,Financial Analyst,Pune,Night,Present,9.7,Yes,0,77,January,Thursday
+1022,Peyton,Barber,2025-01-09,IT,Data Analyst,Pune,Morning,Present,10.9,Yes,0,93,January,Thursday
+1023,Reginald,Lowery,2025-01-09,IT,Software Engineer,Bangalore,Morning,Present,10.9,Yes,0,72,January,Thursday
+1024,Stephanie,Briggs,2025-01-09,Sales,Sales Manager,Pune,Night,Present,7.8,No,0,79,January,Thursday
+1025,Shaniya,Becker,2025-01-09,Finance,Financial Analyst,Hyderabad,Morning,Present,8.7,No,0,77,January,Thursday
+1026,Ryan,Oconnell,2025-01-09,IT,Data Analyst,Pune,Night,Present,6.3,No,0,78,January,Thursday
+1027,Emma,Ware,2025-01-09,Operations,Supervisor,Hyderabad,Night,Present,6.6,No,0,91,January,Thursday
+1028,Keyon,Haley,2025-01-09,Finance,Financial Analyst,Pune,Morning,Present,6.1,No,0,78,January,Thursday
+1029,Kylee,Bates,2025-01-09,Operations,Supervisor,Mumbai,Morning,Present,8.2,No,0,71,January,Thursday
+1030,Marc,Chandler,2025-01-09,HR,HR Executive,Pune,Night,Absent,0,No,1,16,January,Thursday
+1001,Abdullah,Pruitt,2025-01-10,Marketing,Marketing Executive,Mumbai,Night,Absent,0,No,1,30,January,Friday
+1002,Shamar,Roth,2025-01-10,IT,Data Analyst,Pune,Morning,Present,6.3,No,0,91,January,Friday
+1003,Jaylen,Acosta,2025-01-10,Marketing,Marketing Executive,Mumbai,Night,Present,9.1,Yes,0,63,January,Friday
+1004,Kale,House,2025-01-10,Finance,Accountant,Mumbai,Morning,Present,10.1,Yes,0,79,January,Friday
+1005,Kiersten,Ellis,2025-01-10,Sales,Sales Executive,Mumbai,Night,Present,7.2,No,0,95,January,Friday
+1006,Karissa,Carrillo,2025-01-10,Sales,Sales Manager,Pune,Evening,Present,9,No,0,99,January,Friday
+1007,Issac,Whitehead,2025-01-10,Operations,Supervisor,Mumbai,Morning,Present,8.6,No,0,88,January,Friday
+1008,Madisyn,Andrews,2025-01-10,Marketing,SEO Analyst,Bangalore,Evening,Absent,0,No,1,19,January,Friday
+1009,Madyson,Rhodes,2025-01-10,Sales,Sales Executive,Bangalore,Morning,Present,11,Yes,0,79,January,Friday
+1010,Brenton,Rodriguez,2025-01-10,HR,Recruiter,Mumbai,Evening,Present,6.3,No,0,66,January,Friday
+1011,Nathen,Arias,2025-01-10,IT,Software Engineer,Mumbai,Night,Absent,0,No,1,13,January,Friday
+1012,Keyon,Hensley,2025-01-10,Finance,Accountant,Hyderabad,Morning,Present,7.3,No,0,65,January,Friday
+1013,Elisha,Ruiz,2025-01-10,Operations,Supervisor,Bangalore,Night,Present,6.9,No,0,64,January,Friday
+1014,Amirah,Stanley,2025-01-10,Sales,Sales Executive,Mumbai,Night,Present,8,No,0,98,January,Friday
+1015,Jeremy,Meyer,2025-01-10,Sales,Sales Manager,Mumbai,Morning,Present,6.2,No,0,78,January,Friday
+1016,Owen,Dillon,2025-01-10,HR,Recruiter,Bangalore,Evening,Present,9.5,Yes,0,89,January,Friday
+1017,Bridget,Bray,2025-01-10,Marketing,SEO Analyst,Pune,Evening,Present,7.2,No,0,76,January,Friday
+1018,Cassius,Gates,2025-01-10,IT,Data Analyst,Bangalore,Night,Present,9.1,Yes,0,72,January,Friday
+1019,Martha,Kemp,2025-01-10,Marketing,Marketing Executive,Pune,Night,Present,8.7,No,0,69,January,Friday
+1020,Francesca,Mcmahon,2025-01-10,Marketing,Marketing Executive,Pune,Evening,Absent,0,No,1,9,January,Friday
+1021,Lorelei,Walls,2025-01-10,Finance,Financial Analyst,Pune,Night,Present,6.8,No,0,79,January,Friday
+1022,Emery,Gillespie,2025-01-10,IT,Data Analyst,Pune,Morning,Present,10.1,Yes,0,78,January,Friday
+1023,Kaylee,Baldwin,2025-01-10,IT,Software Engineer,Bangalore,Morning,Present,8.3,No,0,79,January,Friday
+1024,Aron,Hester,2025-01-10,Sales,Sales Manager,Pune,Night,Present,10.7,Yes,0,92,January,Friday
+1025,Reagan,Brennan,2025-01-10,Finance,Financial Analyst,Hyderabad,Morning,Present,8.2,No,0,98,January,Friday
+1026,Hugh,Berry,2025-01-10,IT,Data Analyst,Pune,Night,Present,8.2,No,0,80,January,Friday
+1027,Brandon,Anderson,2025-01-10,Operations,Supervisor,Hyderabad,Night,Present,6.1,No,0,74,January,Friday
+1028,Diana,Garza,2025-01-10,Finance,Financial Analyst,Pune,Morning,Absent,0,No,1,36,January,Friday
+1029,Dalton,Bowen,2025-01-10,Operations,Supervisor,Mumbai,Morning,Present,6.1,No,0,77,January,Friday
+1030,Davin,Peters,2025-01-10,HR,HR Executive,Pune,Night,Present,9.8,Yes,0,71,January,Friday
+1001,Leyla,Warren,2025-01-13,Marketing,Marketing Executive,Mumbai,Night,Present,9.3,Yes,0,77,January,Monday
+1002,Victoria,Allen,2025-01-13,IT,Data Analyst,Pune,Morning,Present,8.9,No,0,100,January,Monday
+1003,Tyler,Hines,2025-01-13,Marketing,Marketing Executive,Mumbai,Night,Present,10.8,Yes,0,90,January,Monday
+1004,Sandra,Atkinson,2025-01-13,Finance,Accountant,Mumbai,Morning,Present,7.7,No,0,66,January,Monday
+1005,Simone,Hayes,2025-01-13,Sales,Sales Executive,Mumbai,Night,Present,7.6,No,0,91,January,Monday
+1006,Rhett,Valenzuela,2025-01-13,Sales,Sales Manager,Pune,Evening,Present,10.7,Yes,0,95,January,Monday
+1007,Lane,Zuniga,2025-01-13,Operations,Supervisor,Mumbai,Morning,Present,6.4,No,0,76,January,Monday
+1008,Isabelle,Shields,2025-01-13,Marketing,SEO Analyst,Bangalore,Evening,Present,10.9,Yes,0,85,January,Monday
+1009,Mario,Mays,2025-01-13,Sales,Sales Executive,Bangalore,Morning,Present,10.1,Yes,0,60,January,Monday
+1010,Leah,Robinson,2025-01-13,HR,Recruiter,Mumbai,Evening,Present,8.7,No,0,86,January,Monday
+1011,Dayami,Bailey,2025-01-13,IT,Software Engineer,Mumbai,Night,Present,8.6,No,0,99,January,Monday
+1012,Ramon,Fleming,2025-01-13,Finance,Accountant,Hyderabad,Morning,Present,9.1,Yes,0,63,January,Monday
+1013,Pedro,Harrison,2025-01-13,Operations,Supervisor,Bangalore,Night,Present,8.7,No,0,78,January,Monday
+1014,Harrison,Hudson,2025-01-13,Sales,Sales Executive,Mumbai,Night,Present,9.5,Yes,0,67,January,Monday
+1015,Taniya,Lane,2025-01-13,Sales,Sales Manager,Mumbai,Morning,Present,9.2,Yes,0,75,January,Monday
+1016,Rene,Wallace,2025-01-13,HR,Recruiter,Bangalore,Evening,Present,7.6,No,0,60,January,Monday
+1017,Kai,Gaines,2025-01-13,Marketing,SEO Analyst,Pune,Evening,Present,6.5,No,0,67,January,Monday
+1018,Noelle,Levy,2025-01-13,IT,Data Analyst,Bangalore,Night,Present,6.6,No,0,69,January,Monday
+1019,Kylie,Jimenez,2025-01-13,Marketing,Marketing Executive,Pune,Night,Present,9.6,Yes,0,92,January,Monday
+1020,Carly,Figueroa,2025-01-13,Marketing,Marketing Executive,Pune,Evening,Present,8.1,No,0,90,January,Monday
+1021,Bria,Mcpherson,2025-01-13,Finance,Financial Analyst,Pune,Night,Absent,0,No,1,15,January,Monday
+1022,Brynn,Harding,2025-01-13,IT,Data Analyst,Pune,Morning,Present,6.7,No,0,72,January,Monday
+1023,Rashad,Wells,2025-01-13,IT,Software Engineer,Bangalore,Morning,Absent,0,No,1,32,January,Monday
+1024,Jaylene,Deleon,2025-01-13,Sales,Sales Manager,Pune,Night,Present,6.7,No,0,64,January,Monday
+1025,Chace,Church,2025-01-13,Finance,Financial Analyst,Hyderabad,Morning,Present,10,Yes,0,86,January,Monday
+1026,Zayne,Hunter,2025-01-13,IT,Data Analyst,Pune,Night,Present,9.9,Yes,0,77,January,Monday
+1027,Amya,Vega,2025-01-13,Operations,Supervisor,Hyderabad,Night,Present,7.4,No,0,79,January,Monday
+1028,Nickolas,West,2025-01-13,Finance,Financial Analyst,Pune,Morning,Present,8.9,No,0,91,January,Monday
+1029,Cason,Neal,2025-01-13,Operations,Supervisor,Mumbai,Morning,Present,8.2,No,0,90,January,Monday
+1030,Aldo,Dyer,2025-01-13,HR,HR Executive,Pune,Night,Present,8.8,No,0,94,January,Monday
+1001,Sonia,Skinner,2025-01-14,Marketing,Marketing Executive,Mumbai,Night,Present,10.7,Yes,0,72,January,Tuesday
+1002,Julien,Banks,2025-01-14,IT,Data Analyst,Pune,Morning,Absent,0,No,1,15,January,Tuesday
+1003,Madelyn,Mcdonald,2025-01-14,Marketing,Marketing Executive,Mumbai,Night,Present,7.2,No,0,86,January,Tuesday
+1004,Brenden,Nash,2025-01-14,Finance,Accountant,Mumbai,Morning,Present,9.7,Yes,0,84,January,Tuesday
+1005,Genesis,Coleman,2025-01-14,Sales,Sales Executive,Mumbai,Night,Present,9.3,Yes,0,69,January,Tuesday
+1006,Justice,Branch,2025-01-14,Sales,Sales Manager,Pune,Evening,Present,6.2,No,0,92,January,Tuesday
+1007,Addisyn,Guerrero,2025-01-14,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,21,January,Tuesday
+1008,Addisyn,Aguilar,2025-01-14,Marketing,SEO Analyst,Bangalore,Evening,Present,10.4,Yes,0,88,January,Tuesday
+1009,Marcos,Gallagher,2025-01-14,Sales,Sales Executive,Bangalore,Morning,Present,10.6,Yes,0,60,January,Tuesday
+1010,Mareli,Parker,2025-01-14,HR,Recruiter,Mumbai,Evening,Present,8,No,0,69,January,Tuesday
+1011,Joshua,Mitchell,2025-01-14,IT,Software Engineer,Mumbai,Night,Present,9.9,Yes,0,76,January,Tuesday
+1012,Case,Gaines,2025-01-14,Finance,Accountant,Hyderabad,Morning,Present,9.5,Yes,0,65,January,Tuesday
+1013,Jacey,Reyes,2025-01-14,Operations,Supervisor,Bangalore,Night,Present,10.3,Yes,0,94,January,Tuesday
+1014,Dean,Middleton,2025-01-14,Sales,Sales Executive,Mumbai,Night,Present,7.6,No,0,91,January,Tuesday
+1015,Marlene,Bates,2025-01-14,Sales,Sales Manager,Mumbai,Morning,Present,6.2,No,0,64,January,Tuesday
+1016,Kyra,Ray,2025-01-14,HR,Recruiter,Bangalore,Evening,Present,9.4,Yes,0,78,January,Tuesday
+1017,Melanie,Kennedy,2025-01-14,Marketing,SEO Analyst,Pune,Evening,Absent,0,No,1,5,January,Tuesday
+1018,Aleena,Mercer,2025-01-14,IT,Data Analyst,Bangalore,Night,Present,6.5,No,0,100,January,Tuesday
+1019,Jake,White,2025-01-14,Marketing,Marketing Executive,Pune,Night,Present,6.5,No,0,70,January,Tuesday
+1020,Chaim,Chase,2025-01-14,Marketing,Marketing Executive,Pune,Evening,Present,10.5,Yes,0,62,January,Tuesday
+1021,Keshawn,Le,2025-01-14,Finance,Financial Analyst,Pune,Night,Present,6.3,No,0,82,January,Tuesday
+1022,Dalton,Frazier,2025-01-14,IT,Data Analyst,Pune,Morning,Present,6.7,No,0,93,January,Tuesday
+1023,Cannon,Hester,2025-01-14,IT,Software Engineer,Bangalore,Morning,Present,9.4,Yes,0,71,January,Tuesday
+1024,Crystal,Brandt,2025-01-14,Sales,Sales Manager,Pune,Night,Present,6.4,No,0,84,January,Tuesday
+1025,Johnny,Goodman,2025-01-14,Finance,Financial Analyst,Hyderabad,Morning,Present,7.2,No,0,97,January,Tuesday
+1026,Nehemiah,Hancock,2025-01-14,IT,Data Analyst,Pune,Night,Present,8.3,No,0,76,January,Tuesday
+1027,Elliana,Villanueva,2025-01-14,Operations,Supervisor,Hyderabad,Night,Present,9.3,Yes,0,89,January,Tuesday
+1028,Essence,Schwartz,2025-01-14,Finance,Financial Analyst,Pune,Morning,Absent,0,No,1,34,January,Tuesday
+1029,Ryker,Cox,2025-01-14,Operations,Supervisor,Mumbai,Morning,Present,8.2,No,0,82,January,Tuesday
+1030,Averi,Stevenson,2025-01-14,HR,HR Executive,Pune,Night,Absent,0,No,1,19,January,Tuesday
+1001,Katherine,Russo,2025-01-15,Marketing,Marketing Executive,Mumbai,Night,Present,8.1,No,0,76,January,Wednesday
+1002,Aydan,Robbins,2025-01-15,IT,Data Analyst,Pune,Morning,Present,7.5,No,0,84,January,Wednesday
+1003,Heaven,Walls,2025-01-15,Marketing,Marketing Executive,Mumbai,Night,Present,6.5,No,0,84,January,Wednesday
+1004,Bobby,Chung,2025-01-15,Finance,Accountant,Mumbai,Morning,Present,8.9,No,0,78,January,Wednesday
+1005,Maximus,Fields,2025-01-15,Sales,Sales Executive,Mumbai,Night,Present,10.2,Yes,0,85,January,Wednesday
+1006,Orion,Ochoa,2025-01-15,Sales,Sales Manager,Pune,Evening,Present,8.8,No,0,63,January,Wednesday
+1007,Halle,Boyd,2025-01-15,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,31,January,Wednesday
+1008,Lindsey,Rocha,2025-01-15,Marketing,SEO Analyst,Bangalore,Evening,Present,10.5,Yes,0,74,January,Wednesday
+1009,Chace,Gray,2025-01-15,Sales,Sales Executive,Bangalore,Morning,Present,7.8,No,0,100,January,Wednesday
+1010,Carsen,Wheeler,2025-01-15,HR,Recruiter,Mumbai,Evening,Present,7.3,No,0,68,January,Wednesday
+1011,Arielle,Escobar,2025-01-15,IT,Software Engineer,Mumbai,Night,Present,10.5,Yes,0,62,January,Wednesday
+1012,Kaitlynn,Blair,2025-01-15,Finance,Accountant,Hyderabad,Morning,Present,8.2,No,0,97,January,Wednesday
+1013,Amir,Melendez,2025-01-15,Operations,Supervisor,Bangalore,Night,Present,6.7,No,0,78,January,Wednesday
+1014,Monique,Buckley,2025-01-15,Sales,Sales Executive,Mumbai,Night,Present,8.1,No,0,72,January,Wednesday
+1015,Clark,Blanchard,2025-01-15,Sales,Sales Manager,Mumbai,Morning,Present,8.7,No,0,83,January,Wednesday
+1016,Gabriel,Pearson,2025-01-15,HR,Recruiter,Bangalore,Evening,Present,10.6,Yes,0,70,January,Wednesday
+1017,Mercedes,Cook,2025-01-15,Marketing,SEO Analyst,Pune,Evening,Present,10.1,Yes,0,90,January,Wednesday
+1018,Skyler,Blankenship,2025-01-15,IT,Data Analyst,Bangalore,Night,Absent,0,No,1,18,January,Wednesday
+1019,Jordan,Davis,2025-01-15,Marketing,Marketing Executive,Pune,Night,Present,7.7,No,0,67,January,Wednesday
+1020,Bridget,Wu,2025-01-15,Marketing,Marketing Executive,Pune,Evening,Present,6.4,No,0,74,January,Wednesday
+1021,Gabriel,Kirk,2025-01-15,Finance,Financial Analyst,Pune,Night,Present,9.6,Yes,0,85,January,Wednesday
+1022,Aron,Ali,2025-01-15,IT,Data Analyst,Pune,Morning,Absent,0,No,1,35,January,Wednesday
+1023,Kayden,Soto,2025-01-15,IT,Software Engineer,Bangalore,Morning,Present,10,Yes,0,60,January,Wednesday
+1024,Micaela,Conner,2025-01-15,Sales,Sales Manager,Pune,Night,Present,6.6,No,0,83,January,Wednesday
+1025,Arthur,Mitchell,2025-01-15,Finance,Financial Analyst,Hyderabad,Morning,Present,9.4,Yes,0,97,January,Wednesday
+1026,Deven,Morse,2025-01-15,IT,Data Analyst,Pune,Night,Present,9.2,Yes,0,83,January,Wednesday
+1027,George,Villegas,2025-01-15,Operations,Supervisor,Hyderabad,Night,Present,7.2,No,0,61,January,Wednesday
+1028,Arielle,Potts,2025-01-15,Finance,Financial Analyst,Pune,Morning,Present,10.7,Yes,0,80,January,Wednesday
+1029,Maxwell,Howell,2025-01-15,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,14,January,Wednesday
+1030,Junior,Bridges,2025-01-15,HR,HR Executive,Pune,Night,Present,9.2,Yes,0,89,January,Wednesday
+1001,Salvatore,Noble,2025-01-16,Marketing,Marketing Executive,Mumbai,Night,Absent,0,No,1,19,January,Thursday
+1002,Heath,Hodges,2025-01-16,IT,Data Analyst,Pune,Morning,Present,6.6,No,0,62,January,Thursday
+1003,Gabriella,Warner,2025-01-16,Marketing,Marketing Executive,Mumbai,Night,Absent,0,No,1,19,January,Thursday
+1004,Ryan,Tate,2025-01-16,Finance,Accountant,Mumbai,Morning,Absent,0,No,1,7,January,Thursday
+1005,Hazel,Vincent,2025-01-16,Sales,Sales Executive,Mumbai,Night,Present,10.4,Yes,0,68,January,Thursday
+1006,Gavyn,Riggs,2025-01-16,Sales,Sales Manager,Pune,Evening,Present,7.9,No,0,94,January,Thursday
+1007,Giancarlo,Cross,2025-01-16,Operations,Supervisor,Mumbai,Morning,Present,9.7,Yes,0,69,January,Thursday
+1008,Cristal,Bradshaw,2025-01-16,Marketing,SEO Analyst,Bangalore,Evening,Present,9.3,Yes,0,91,January,Thursday
+1009,Guadalupe,Burke,2025-01-16,Sales,Sales Executive,Bangalore,Morning,Present,10.7,Yes,0,77,January,Thursday
+1010,Elisa,Henry,2025-01-16,HR,Recruiter,Mumbai,Evening,Present,7.9,No,0,88,January,Thursday
+1011,Kale,Fischer,2025-01-16,IT,Software Engineer,Mumbai,Night,Present,7.2,No,0,83,January,Thursday
+1012,Morgan,Blackwell,2025-01-16,Finance,Accountant,Hyderabad,Morning,Present,9.4,Yes,0,94,January,Thursday
+1013,Ivan,Wright,2025-01-16,Operations,Supervisor,Bangalore,Night,Absent,0,No,1,22,January,Thursday
+1014,Nayeli,Hood,2025-01-16,Sales,Sales Executive,Mumbai,Night,Present,7.4,No,0,67,January,Thursday
+1015,Marilyn,Smith,2025-01-16,Sales,Sales Manager,Mumbai,Morning,Absent,0,No,1,29,January,Thursday
+1016,Zoie,Rowland,2025-01-16,HR,Recruiter,Bangalore,Evening,Present,7.1,No,0,100,January,Thursday
+1017,Ann,Nguyen,2025-01-16,Marketing,SEO Analyst,Pune,Evening,Present,6.1,No,0,81,January,Thursday
+1018,Ramiro,Savage,2025-01-16,IT,Data Analyst,Bangalore,Night,Present,6.6,No,0,96,January,Thursday
+1019,Karma,Koch,2025-01-16,Marketing,Marketing Executive,Pune,Night,Present,10.1,Yes,0,95,January,Thursday
+1020,Jacqueline,Hendrix,2025-01-16,Marketing,Marketing Executive,Pune,Evening,Present,7.1,No,0,74,January,Thursday
+1021,Kaitlin,Barker,2025-01-16,Finance,Financial Analyst,Pune,Night,Present,6.7,No,0,98,January,Thursday
+1022,Semaj,Griffith,2025-01-16,IT,Data Analyst,Pune,Morning,Present,10.3,Yes,0,69,January,Thursday
+1023,Damian,Burke,2025-01-16,IT,Software Engineer,Bangalore,Morning,Absent,0,No,1,34,January,Thursday
+1024,Jessie,Smith,2025-01-16,Sales,Sales Manager,Pune,Night,Present,6.9,No,0,61,January,Thursday
+1025,Hezekiah,Cummings,2025-01-16,Finance,Financial Analyst,Hyderabad,Morning,Present,7.8,No,0,75,January,Thursday
+1026,Brody,House,2025-01-16,IT,Data Analyst,Pune,Night,Present,6.1,No,0,76,January,Thursday
+1027,Aaliyah,Watts,2025-01-16,Operations,Supervisor,Hyderabad,Night,Present,9.7,Yes,0,93,January,Thursday
+1028,Ashton,Larsen,2025-01-16,Finance,Financial Analyst,Pune,Morning,Present,6.3,No,0,88,January,Thursday
+1029,Joshua,Gibson,2025-01-16,Operations,Supervisor,Mumbai,Morning,Present,8.6,No,0,66,January,Thursday
+1030,Kyleigh,Bauer,2025-01-16,HR,HR Executive,Pune,Night,Present,7.1,No,0,99,January,Thursday
+1001,Ramon,Schultz,2025-01-17,Marketing,Marketing Executive,Mumbai,Night,Present,9.9,Yes,0,93,January,Friday
+1002,Maxim,Houston,2025-01-17,IT,Data Analyst,Pune,Morning,Present,9.2,Yes,0,61,January,Friday
+1003,Deanna,Sellers,2025-01-17,Marketing,Marketing Executive,Mumbai,Night,Present,8.4,No,0,85,January,Friday
+1004,Frankie,Figueroa,2025-01-17,Finance,Accountant,Mumbai,Morning,Present,6.5,No,0,88,January,Friday
+1005,Bentley,Rush,2025-01-17,Sales,Sales Executive,Mumbai,Night,Present,6.4,No,0,98,January,Friday
+1006,Alexia,Pham,2025-01-17,Sales,Sales Manager,Pune,Evening,Present,6.6,No,0,99,January,Friday
+1007,Roselyn,Roberts,2025-01-17,Operations,Supervisor,Mumbai,Morning,Present,8.7,No,0,80,January,Friday
+1008,Ayden,Chambers,2025-01-17,Marketing,SEO Analyst,Bangalore,Evening,Present,9,No,0,78,January,Friday
+1009,Kaitlynn,Serrano,2025-01-17,Sales,Sales Executive,Bangalore,Morning,Present,9,No,0,66,January,Friday
+1010,Jefferson,White,2025-01-17,HR,Recruiter,Mumbai,Evening,Present,6.6,No,0,95,January,Friday
+1011,Maria,Grant,2025-01-17,IT,Software Engineer,Mumbai,Night,Present,7.1,No,0,88,January,Friday
+1012,Bryanna,Ibarra,2025-01-17,Finance,Accountant,Hyderabad,Morning,Present,8.1,No,0,89,January,Friday
+1013,Sophie,Zavala,2025-01-17,Operations,Supervisor,Bangalore,Night,Present,9.6,Yes,0,80,January,Friday
+1014,Amya,Grant,2025-01-17,Sales,Sales Executive,Mumbai,Night,Present,9.3,Yes,0,83,January,Friday
+1015,Jaydan,Neal,2025-01-17,Sales,Sales Manager,Mumbai,Morning,Absent,0,No,1,30,January,Friday
+1016,Amiyah,Ramirez,2025-01-17,HR,Recruiter,Bangalore,Evening,Present,10.2,Yes,0,65,January,Friday
+1017,Kai,Holt,2025-01-17,Marketing,SEO Analyst,Pune,Evening,Present,9.7,Yes,0,83,January,Friday
+1018,Brendon,Wilson,2025-01-17,IT,Data Analyst,Bangalore,Night,Present,8.8,No,0,97,January,Friday
+1019,Nancy,Short,2025-01-17,Marketing,Marketing Executive,Pune,Night,Absent,0,No,1,35,January,Friday
+1020,Isabella,Wilkins,2025-01-17,Marketing,Marketing Executive,Pune,Evening,Present,6.6,No,0,82,January,Friday
+1021,Mayra,Moss,2025-01-17,Finance,Financial Analyst,Pune,Night,Present,10.7,Yes,0,87,January,Friday
+1022,Maria,Gonzalez,2025-01-17,IT,Data Analyst,Pune,Morning,Present,9.6,Yes,0,78,January,Friday
+1023,Jumil,Turpin,2025-01-17,IT,Software Engineer,Bangalore,Morning,Present,7.8,No,0,96,January,Friday
+1024,Ann,Daniele,2025-01-17,Sales,Sales Manager,Pune,Night,Present,6.8,No,0,90,January,Friday
+1025,Joe,South,2025-01-17,Finance,Financial Analyst,Hyderabad,Morning,Present,6.5,No,0,95,January,Friday
+1026,Sarah,Warfield,2025-01-17,IT,Data Analyst,Pune,Night,Present,9.8,Yes,0,96,January,Friday
+1027,Alejandro,Bacong,2025-01-17,Operations,Supervisor,Hyderabad,Night,Present,8.1,No,0,95,January,Friday
+1028,Jyoti,Lajiri,2025-01-17,Finance,Financial Analyst,Pune,Morning,Absent,0,No,1,39,January,Friday
+1029,Neville,Tredinnick,2025-01-17,Operations,Supervisor,Mumbai,Morning,Present,9.2,Yes,0,61,January,Friday
+1030,Anthony,Cisco,2025-01-17,HR,HR Executive,Pune,Night,Present,9.3,Yes,0,77,January,Friday
+1001,Linda,Dolan,2025-01-20,Marketing,Marketing Executive,Mumbai,Night,Present,7.4,No,0,79,January,Monday
+1002,Carlos,Merlos,2025-01-20,IT,Data Analyst,Pune,Morning,Absent,0,No,1,22,January,Monday
+1003,Tanya,Morway,2025-01-20,Marketing,Marketing Executive,Mumbai,Night,Present,10.3,Yes,0,96,January,Monday
+1004,Anita,Shepard,2025-01-20,Finance,Accountant,Mumbai,Morning,Present,6.3,No,0,100,January,Monday
+1005,Jeremiah,Semizoglou,2025-01-20,Sales,Sales Executive,Mumbai,Night,Absent,0,No,1,5,January,Monday
+1006,Katrina,Lambert,2025-01-20,Sales,Sales Manager,Pune,Evening,Present,7.1,No,0,86,January,Monday
+1007,Alexzander,Pope,2025-01-20,Operations,Supervisor,Mumbai,Morning,Present,6.8,No,0,79,January,Monday
+1008,Derek,Holmes,2025-01-20,Marketing,SEO Analyst,Bangalore,Evening,Present,9.9,Yes,0,96,January,Monday
+1009,Danika,Deleon,2025-01-20,Sales,Sales Executive,Bangalore,Morning,Present,10.4,Yes,0,69,January,Monday
+1010,Sabrina,Durham,2025-01-20,HR,Recruiter,Mumbai,Evening,Present,9.1,Yes,0,65,January,Monday
+1011,Frankie,Carrillo,2025-01-20,IT,Software Engineer,Mumbai,Night,Present,9.3,Yes,0,91,January,Monday
+1012,Quintin,Solomon,2025-01-20,Finance,Accountant,Hyderabad,Morning,Present,8.1,No,0,73,January,Monday
+1013,Jaqueline,Pittman,2025-01-20,Operations,Supervisor,Bangalore,Night,Present,6.6,No,0,87,January,Monday
+1014,Mariana,Glass,2025-01-20,Sales,Sales Executive,Mumbai,Night,Present,9.4,Yes,0,97,January,Monday
+1015,Payton,Cross,2025-01-20,Sales,Sales Manager,Mumbai,Morning,Present,9.3,Yes,0,62,January,Monday
+1016,Sloane,Rasmussen,2025-01-20,HR,Recruiter,Bangalore,Evening,Present,10.9,Yes,0,63,January,Monday
+1017,Elise,Vazquez,2025-01-20,Marketing,SEO Analyst,Pune,Evening,Present,7.5,No,0,73,January,Monday
+1018,Monique,Pierce,2025-01-20,IT,Data Analyst,Bangalore,Night,Present,9.8,Yes,0,78,January,Monday
+1019,Axel,Higgins,2025-01-20,Marketing,Marketing Executive,Pune,Night,Present,6,No,0,87,January,Monday
+1020,Marcos,Petty,2025-01-20,Marketing,Marketing Executive,Pune,Evening,Present,7.9,No,0,74,January,Monday
+1021,Mia,Cowan,2025-01-20,Finance,Financial Analyst,Pune,Night,Present,10.2,Yes,0,82,January,Monday
+1022,Tanya,Leonard,2025-01-20,IT,Data Analyst,Pune,Morning,Present,10.3,Yes,0,62,January,Monday
+1023,Dereon,Page,2025-01-20,IT,Software Engineer,Bangalore,Morning,Present,8.3,No,0,64,January,Monday
+1024,Meadow,Boyer,2025-01-20,Sales,Sales Manager,Pune,Night,Present,8.9,No,0,96,January,Monday
+1025,Paris,Simpson,2025-01-20,Finance,Financial Analyst,Hyderabad,Morning,Present,9.2,Yes,0,78,January,Monday
+1026,Kyla,Durham,2025-01-20,IT,Data Analyst,Pune,Night,Present,6.1,No,0,80,January,Monday
+1027,Cassidy,Maddox,2025-01-20,Operations,Supervisor,Hyderabad,Night,Present,10.7,Yes,0,89,January,Monday
+1028,Edgar,Underwood,2025-01-20,Finance,Financial Analyst,Pune,Morning,Present,10.6,Yes,0,65,January,Monday
+1029,Jaiden,Underwood,2025-01-20,Operations,Supervisor,Mumbai,Morning,Present,6.5,No,0,87,January,Monday
+1030,Eugene,Potts,2025-01-20,HR,HR Executive,Pune,Night,Present,8.6,No,0,85,January,Monday
+1001,Gilbert,Klein,2025-01-21,Marketing,Marketing Executive,Mumbai,Night,Present,9.7,Yes,0,74,January,Tuesday
+1002,Nathaly,Huffman,2025-01-21,IT,Data Analyst,Pune,Morning,Present,6.8,No,0,92,January,Tuesday
+1003,Nancy,Clay,2025-01-21,Marketing,Marketing Executive,Mumbai,Night,Present,8.7,No,0,72,January,Tuesday
+1004,Kylie,Cantrell,2025-01-21,Finance,Accountant,Mumbai,Morning,Absent,0,No,1,22,January,Tuesday
+1005,Vance,Marquez,2025-01-21,Sales,Sales Executive,Mumbai,Night,Present,10.8,Yes,0,69,January,Tuesday
+1006,Dante,Wyatt,2025-01-21,Sales,Sales Manager,Pune,Evening,Present,6.7,No,0,72,January,Tuesday
+1007,Rey,Monroe,2025-01-21,Operations,Supervisor,Mumbai,Morning,Present,6.8,No,0,64,January,Tuesday
+1008,Jayden,Mckee,2025-01-21,Marketing,SEO Analyst,Bangalore,Evening,Present,9.9,Yes,0,91,January,Tuesday
+1009,Brady,Yoder,2025-01-21,Sales,Sales Executive,Bangalore,Morning,Present,8.8,No,0,97,January,Tuesday
+1010,Darwin,Allen,2025-01-21,HR,Recruiter,Mumbai,Evening,Present,10.6,Yes,0,96,January,Tuesday
+1011,Jasper,Harrison,2025-01-21,IT,Software Engineer,Mumbai,Night,Present,10.9,Yes,0,80,January,Tuesday
+1012,Bailey,Humphrey,2025-01-21,Finance,Accountant,Hyderabad,Morning,Present,9.1,Yes,0,69,January,Tuesday
+1013,Clare,English,2025-01-21,Operations,Supervisor,Bangalore,Night,Present,8.3,No,0,100,January,Tuesday
+1014,Amy,Sherman,2025-01-21,Sales,Sales Executive,Mumbai,Night,Present,7.4,No,0,63,January,Tuesday
+1015,Lizbeth,Hunt,2025-01-21,Sales,Sales Manager,Mumbai,Morning,Present,6.4,No,0,89,January,Tuesday
+1016,Eden,Armstrong,2025-01-21,HR,Recruiter,Bangalore,Evening,Present,6.3,No,0,78,January,Tuesday
+1017,Eugene,Mueller,2025-01-21,Marketing,SEO Analyst,Pune,Evening,Present,10.3,Yes,0,65,January,Tuesday
+1018,Tiffany,Washington,2025-01-21,IT,Data Analyst,Bangalore,Night,Present,8.5,No,0,89,January,Tuesday
+1019,Sloane,Moss,2025-01-21,Marketing,Marketing Executive,Pune,Night,Present,10.8,Yes,0,62,January,Tuesday
+1020,Kaeden,Vargas,2025-01-21,Marketing,Marketing Executive,Pune,Evening,Present,10,Yes,0,72,January,Tuesday
+1021,Lena,Sandoval,2025-01-21,Finance,Financial Analyst,Pune,Night,Present,8.4,No,0,69,January,Tuesday
+1022,Adrien,Olsen,2025-01-21,IT,Data Analyst,Pune,Morning,Absent,0,No,1,28,January,Tuesday
+1023,Damari,Brewer,2025-01-21,IT,Software Engineer,Bangalore,Morning,Present,10.5,Yes,0,81,January,Tuesday
+1024,Annalise,Gross,2025-01-21,Sales,Sales Manager,Pune,Night,Absent,0,No,1,5,January,Tuesday
+1025,Kamari,Mcgrath,2025-01-21,Finance,Financial Analyst,Hyderabad,Morning,Present,6.9,No,0,75,January,Tuesday
+1026,Lorena,Rice,2025-01-21,IT,Data Analyst,Pune,Night,Present,11,Yes,0,93,January,Tuesday
+1027,Eliezer,Stokes,2025-01-21,Operations,Supervisor,Hyderabad,Night,Present,6.8,No,0,83,January,Tuesday
+1028,Aspen,Reyes,2025-01-21,Finance,Financial Analyst,Pune,Morning,Absent,0,No,1,24,January,Tuesday
+1029,Rudy,Richardson,2025-01-21,Operations,Supervisor,Mumbai,Morning,Present,7.7,No,0,98,January,Tuesday
+1030,Alana,Castro,2025-01-21,HR,HR Executive,Pune,Night,Present,9.2,Yes,0,81,January,Tuesday
+1001,Oscar,Lopez,2025-01-22,Marketing,Marketing Executive,Mumbai,Night,Present,6.5,No,0,84,January,Wednesday
+1002,Carter,Cook,2025-01-22,IT,Data Analyst,Pune,Morning,Present,9.6,Yes,0,98,January,Wednesday
+1003,Liam,Hanna,2025-01-22,Marketing,Marketing Executive,Mumbai,Night,Present,7.7,No,0,97,January,Wednesday
+1004,Zara,Pitts,2025-01-22,Finance,Accountant,Mumbai,Morning,Present,10.6,Yes,0,79,January,Wednesday
+1005,Abby,Woodward,2025-01-22,Sales,Sales Executive,Mumbai,Night,Absent,0,No,1,25,January,Wednesday
+1006,Litzy,Esparza,2025-01-22,Sales,Sales Manager,Pune,Evening,Present,9.5,Yes,0,65,January,Wednesday
+1007,Noemi,Brewer,2025-01-22,Operations,Supervisor,Mumbai,Morning,Present,7.9,No,0,81,January,Wednesday
+1008,Gilberto,Macdonald,2025-01-22,Marketing,SEO Analyst,Bangalore,Evening,Present,9.4,Yes,0,93,January,Wednesday
+1009,Armando,Macias,2025-01-22,Sales,Sales Executive,Bangalore,Morning,Present,9.4,Yes,0,92,January,Wednesday
+1010,Britney,Kelly,2025-01-22,HR,Recruiter,Mumbai,Evening,Present,7.8,No,0,71,January,Wednesday
+1011,Emanuel,Haas,2025-01-22,IT,Software Engineer,Mumbai,Night,Absent,0,No,1,21,January,Wednesday
+1012,Karlie,Drake,2025-01-22,Finance,Accountant,Hyderabad,Morning,Absent,0,No,1,31,January,Wednesday
+1013,Myla,Mullen,2025-01-22,Operations,Supervisor,Bangalore,Night,Present,11,Yes,0,69,January,Wednesday
+1014,Alan,Holland,2025-01-22,Sales,Sales Executive,Mumbai,Night,Present,10.2,Yes,0,66,January,Wednesday
+1015,Brooklynn,Greene,2025-01-22,Sales,Sales Manager,Mumbai,Morning,Present,8.7,No,0,93,January,Wednesday
+1016,Maxwell,Mcpherson,2025-01-22,HR,Recruiter,Bangalore,Evening,Present,7.7,No,0,99,January,Wednesday
+1017,Lukas,Freeman,2025-01-22,Marketing,SEO Analyst,Pune,Evening,Present,7.9,No,0,70,January,Wednesday
+1018,Yesenia,Nielsen,2025-01-22,IT,Data Analyst,Bangalore,Night,Present,9.5,Yes,0,99,January,Wednesday
+1019,Myah,Marsh,2025-01-22,Marketing,Marketing Executive,Pune,Night,Present,6.8,No,0,88,January,Wednesday
+1020,Korbin,Gilbert,2025-01-22,Marketing,Marketing Executive,Pune,Evening,Present,7.8,No,0,75,January,Wednesday
+1021,Jenna,Maddox,2025-01-22,Finance,Financial Analyst,Pune,Night,Absent,0,No,1,39,January,Wednesday
+1022,Anaya,Preston,2025-01-22,IT,Data Analyst,Pune,Morning,Present,9.7,Yes,0,88,January,Wednesday
+1023,Eugene,Pena,2025-01-22,IT,Software Engineer,Bangalore,Morning,Present,7.2,No,0,90,January,Wednesday
+1024,Abel,Baker,2025-01-22,Sales,Sales Manager,Pune,Night,Absent,0,No,1,12,January,Wednesday
+1025,Deven,Merritt,2025-01-22,Finance,Financial Analyst,Hyderabad,Morning,Present,10.7,Yes,0,88,January,Wednesday
+1026,Hadassah,Moran,2025-01-22,IT,Data Analyst,Pune,Night,Present,7.4,No,0,84,January,Wednesday
+1027,Hezekiah,Thompson,2025-01-22,Operations,Supervisor,Hyderabad,Night,Present,8.1,No,0,70,January,Wednesday
+1028,Quintin,Fry,2025-01-22,Finance,Financial Analyst,Pune,Morning,Present,10,Yes,0,68,January,Wednesday
+1029,Alayna,Hess,2025-01-22,Operations,Supervisor,Mumbai,Morning,Present,6.3,No,0,90,January,Wednesday
+1030,Amaris,Miller,2025-01-22,HR,HR Executive,Pune,Night,Present,8.8,No,0,66,January,Wednesday
+1001,Barrett,Wilcox,2025-01-23,Marketing,Marketing Executive,Mumbai,Night,Present,8.6,No,0,67,January,Thursday
+1002,Kimberly,Watson,2025-01-23,IT,Data Analyst,Pune,Morning,Present,9.8,Yes,0,77,January,Thursday
+1003,Rebecca,Park,2025-01-23,Marketing,Marketing Executive,Mumbai,Night,Present,8.6,No,0,87,January,Thursday
+1004,Caleb,Schneider,2025-01-23,Finance,Accountant,Mumbai,Morning,Present,10.6,Yes,0,88,January,Thursday
+1005,Vanessa,James,2025-01-23,Sales,Sales Executive,Mumbai,Night,Present,10.7,Yes,0,86,January,Thursday
+1006,Maribel,Copeland,2025-01-23,Sales,Sales Manager,Pune,Evening,Present,8.5,No,0,75,January,Thursday
+1007,Henry,Zimmerman,2025-01-23,Operations,Supervisor,Mumbai,Morning,Present,6.4,No,0,74,January,Thursday
+1008,Nathanial,Booth,2025-01-23,Marketing,SEO Analyst,Bangalore,Evening,Present,10.7,Yes,0,81,January,Thursday
+1009,Rhys,Barry,2025-01-23,Sales,Sales Executive,Bangalore,Morning,Present,6.7,No,0,78,January,Thursday
+1010,Jonas,Rowland,2025-01-23,HR,Recruiter,Mumbai,Evening,Absent,0,No,1,30,January,Thursday
+1011,Chris,Vincent,2025-01-23,IT,Software Engineer,Mumbai,Night,Present,6.7,No,0,90,January,Thursday
+1012,Myah,Waller,2025-01-23,Finance,Accountant,Hyderabad,Morning,Present,6,No,0,65,January,Thursday
+1013,Yaritza,Sherman,2025-01-23,Operations,Supervisor,Bangalore,Night,Present,7.1,No,0,69,January,Thursday
+1014,Haley,Weaver,2025-01-23,Sales,Sales Executive,Mumbai,Night,Present,9.6,Yes,0,93,January,Thursday
+1015,Alessandra,Lee,2025-01-23,Sales,Sales Manager,Mumbai,Morning,Present,9.9,Yes,0,75,January,Thursday
+1016,Kaitlin,Hickman,2025-01-23,HR,Recruiter,Bangalore,Evening,Present,6.2,No,0,86,January,Thursday
+1017,Giancarlo,Juarez,2025-01-23,Marketing,SEO Analyst,Pune,Evening,Present,9.1,Yes,0,64,January,Thursday
+1018,Walter,Zuniga,2025-01-23,IT,Data Analyst,Bangalore,Night,Present,10.5,Yes,0,98,January,Thursday
+1019,Anna,Jordan,2025-01-23,Marketing,Marketing Executive,Pune,Night,Present,9.2,Yes,0,96,January,Thursday
+1020,Jeffery,Gamble,2025-01-23,Marketing,Marketing Executive,Pune,Evening,Present,6.7,No,0,87,January,Thursday
+1021,Misael,Hunter,2025-01-23,Finance,Financial Analyst,Pune,Night,Present,7.8,No,0,96,January,Thursday
+1022,Audrina,Yu,2025-01-23,IT,Data Analyst,Pune,Morning,Present,9.3,Yes,0,65,January,Thursday
+1023,Jeramiah,Foster,2025-01-23,IT,Software Engineer,Bangalore,Morning,Present,7.8,No,0,93,January,Thursday
+1024,Bruce,Wallace,2025-01-23,Sales,Sales Manager,Pune,Night,Present,9.9,Yes,0,92,January,Thursday
+1025,Giovani,Nelson,2025-01-23,Finance,Financial Analyst,Hyderabad,Morning,Present,8,No,0,90,January,Thursday
+1026,Ari,Anthony,2025-01-23,IT,Data Analyst,Pune,Night,Present,7.9,No,0,83,January,Thursday
+1027,Laylah,Branch,2025-01-23,Operations,Supervisor,Hyderabad,Night,Present,6.1,No,0,64,January,Thursday
+1028,Alanna,Mullins,2025-01-23,Finance,Financial Analyst,Pune,Morning,Present,9.7,Yes,0,100,January,Thursday
+1029,Arjun,Tyler,2025-01-23,Operations,Supervisor,Mumbai,Morning,Present,8.9,No,0,81,January,Thursday
+1030,Donald,Favis,2025-01-23,HR,HR Executive,Pune,Night,Present,7.8,No,0,81,January,Thursday
+1001,Daniff,Hernandez,2025-01-24,Marketing,Marketing Executive,Mumbai,Night,Present,6.9,No,0,89,January,Friday
+1002,Lori,Roby,2025-01-24,IT,Data Analyst,Pune,Morning,Absent,0,No,1,30,January,Friday
+1003,Thomas,Murray,2025-01-24,Marketing,Marketing Executive,Mumbai,Night,Present,10.1,Yes,0,64,January,Friday
+1004,Karthikeyan,Ait Sidi,2025-01-24,Finance,Accountant,Mumbai,Morning,Present,10.7,Yes,0,62,January,Friday
+1005,Ivan,Rogers,2025-01-24,Sales,Sales Executive,Mumbai,Night,Present,6.2,No,0,72,January,Friday
+1006,Bianca,Roehrich,2025-01-24,Sales,Sales Manager,Pune,Evening,Present,7.6,No,0,79,January,Friday
+1007,Jason,Salter,2025-01-24,Operations,Supervisor,Mumbai,Morning,Present,10.9,Yes,0,94,January,Friday
+1008,Julia,Zhou,2025-01-24,Marketing,SEO Analyst,Bangalore,Evening,Present,6.2,No,0,72,January,Friday
+1009,Thelma,Petrowsky,2025-01-24,Sales,Sales Executive,Bangalore,Morning,Present,10.3,Yes,0,63,January,Friday
+1010,Jayne,Horton,2025-01-24,HR,Recruiter,Mumbai,Evening,Present,7.7,No,0,67,January,Friday
+1011,Renee,Becker,2025-01-24,IT,Software Engineer,Mumbai,Night,Present,8.2,No,0,85,January,Friday
+1012,Randall,Pearson,2025-01-24,Finance,Accountant,Hyderabad,Morning,Present,10.5,Yes,0,84,January,Friday
+1013,Claudia N,Carr,2025-01-24,Operations,Supervisor,Bangalore,Night,Present,6.9,No,0,91,January,Friday
+1014,Noelle,Johnson,2025-01-24,Sales,Sales Executive,Mumbai,Night,Present,10,Yes,0,77,January,Friday
+1015,Taisha,Goble,2025-01-24,Sales,Sales Manager,Mumbai,Morning,Present,9.6,Yes,0,65,January,Friday
+1016,Kramer,Simard,2025-01-24,HR,Recruiter,Bangalore,Evening,Present,11,Yes,0,71,January,Friday
+1017,Mark,Griffith,2025-01-24,Marketing,SEO Analyst,Pune,Evening,Present,7.6,No,0,65,January,Friday
+1018,Denisse,Hayes,2025-01-24,IT,Data Analyst,Bangalore,Night,Present,7.5,No,0,88,January,Friday
+1019,Draven,Giles,2025-01-24,Marketing,Marketing Executive,Pune,Night,Present,8.1,No,0,88,January,Friday
+1020,Aliana,Shaw,2025-01-24,Marketing,Marketing Executive,Pune,Evening,Present,6.2,No,0,82,January,Friday
+1021,Makaila,Nixon,2025-01-24,Finance,Financial Analyst,Pune,Night,Present,8.2,No,0,100,January,Friday
+1022,Mohammed,Orr,2025-01-24,IT,Data Analyst,Pune,Morning,Absent,0,No,1,3,January,Friday
+1023,Braylen,Mendoza,2025-01-24,IT,Software Engineer,Bangalore,Morning,Present,9.2,Yes,0,83,January,Friday
+1024,Andreas,Torres,2025-01-24,Sales,Sales Manager,Pune,Night,Present,9.7,Yes,0,70,January,Friday
+1025,Maddison,Perez,2025-01-24,Finance,Financial Analyst,Hyderabad,Morning,Absent,0,No,1,9,January,Friday
+1026,Charlize,Wagner,2025-01-24,IT,Data Analyst,Pune,Night,Present,9.4,Yes,0,88,January,Friday
+1027,Micah,Pace,2025-01-24,Operations,Supervisor,Hyderabad,Night,Present,6.3,No,0,83,January,Friday
+1028,Marlee,Stevens,2025-01-24,Finance,Financial Analyst,Pune,Morning,Present,10.7,Yes,0,62,January,Friday
+1029,Precious,Roth,2025-01-24,Operations,Supervisor,Mumbai,Morning,Present,9.4,Yes,0,83,January,Friday
+1030,Konner,Villegas,2025-01-24,HR,HR Executive,Pune,Night,Present,9.8,Yes,0,96,January,Friday
+1001,Anastasia,Gillespie,2025-01-27,Marketing,Marketing Executive,Mumbai,Night,Present,7.8,No,0,80,January,Monday
+1002,Emely,Rice,2025-01-27,IT,Data Analyst,Pune,Morning,Present,7.2,No,0,67,January,Monday
+1003,Lewis,Nixon,2025-01-27,Marketing,Marketing Executive,Mumbai,Night,Present,6.9,No,0,93,January,Monday
+1004,Macy,Webster,2025-01-27,Finance,Accountant,Mumbai,Morning,Present,8.8,No,0,76,January,Monday
+1005,Ciara,Acevedo,2025-01-27,Sales,Sales Executive,Mumbai,Night,Present,9.5,Yes,0,73,January,Monday
+1006,Eleanor,Patton,2025-01-27,Sales,Sales Manager,Pune,Evening,Absent,0,No,1,18,January,Monday
+1007,Brooklyn,Tanner,2025-01-27,Operations,Supervisor,Mumbai,Morning,Present,11,Yes,0,72,January,Monday
+1008,Zander,Franco,2025-01-27,Marketing,SEO Analyst,Bangalore,Evening,Present,10.3,Yes,0,88,January,Monday
+1009,Kianna,Rhodes,2025-01-27,Sales,Sales Executive,Bangalore,Morning,Present,9.6,Yes,0,65,January,Monday
+1010,Kinsley,Braun,2025-01-27,HR,Recruiter,Mumbai,Evening,Present,10.8,Yes,0,80,January,Monday
+1011,Gordon,Wu,2025-01-27,IT,Software Engineer,Mumbai,Night,Present,9.5,Yes,0,95,January,Monday
+1012,Maryjane,Cross,2025-01-27,Finance,Accountant,Hyderabad,Morning,Present,10.5,Yes,0,70,January,Monday
+1013,Peyton,Phelps,2025-01-27,Operations,Supervisor,Bangalore,Night,Present,10.6,Yes,0,100,January,Monday
+1014,Carmen,Atkins,2025-01-27,Sales,Sales Executive,Mumbai,Night,Present,7.8,No,0,74,January,Monday
+1015,Kiara,Fox,2025-01-27,Sales,Sales Manager,Mumbai,Morning,Present,7,No,0,68,January,Monday
+1016,Yair,Jennings,2025-01-27,HR,Recruiter,Bangalore,Evening,Present,8.5,No,0,83,January,Monday
+1017,Kaylie,Velazquez,2025-01-27,Marketing,SEO Analyst,Pune,Evening,Present,7.8,No,0,95,January,Monday
+1018,Christine,Skinner,2025-01-27,IT,Data Analyst,Bangalore,Night,Present,10.4,Yes,0,64,January,Monday
+1019,Zayne,Mccullough,2025-01-27,Marketing,Marketing Executive,Pune,Night,Present,11,Yes,0,90,January,Monday
+1020,Dennis,Key,2025-01-27,Marketing,Marketing Executive,Pune,Evening,Present,9.8,Yes,0,96,January,Monday
+1021,Aydan,Benjamin,2025-01-27,Finance,Financial Analyst,Pune,Night,Present,10.9,Yes,0,64,January,Monday
+1022,Kenzie,Mullins,2025-01-27,IT,Data Analyst,Pune,Morning,Present,9.4,Yes,0,82,January,Monday
+1023,Asa,Pham,2025-01-27,IT,Software Engineer,Bangalore,Morning,Present,10.1,Yes,0,95,January,Monday
+1024,Damarion,Schneider,2025-01-27,Sales,Sales Manager,Pune,Night,Present,6.9,No,0,68,January,Monday
+1025,Talan,Rodgers,2025-01-27,Finance,Financial Analyst,Hyderabad,Morning,Present,10.6,Yes,0,63,January,Monday
+1026,Evelin,Snow,2025-01-27,IT,Data Analyst,Pune,Night,Present,8.6,No,0,79,January,Monday
+1027,Sienna,Preston,2025-01-27,Operations,Supervisor,Hyderabad,Night,Present,7.6,No,0,74,January,Monday
+1028,Taylor,Dennis,2025-01-27,Finance,Financial Analyst,Pune,Morning,Present,10.7,Yes,0,78,January,Monday
+1029,Cortez,Murillo,2025-01-27,Operations,Supervisor,Mumbai,Morning,Present,7.3,No,0,100,January,Monday
+1030,Leonel,Combs,2025-01-27,HR,HR Executive,Pune,Night,Absent,0,No,1,17,January,Monday
+1001,Carmen,Frost,2025-01-28,Marketing,Marketing Executive,Mumbai,Night,Present,7.5,No,0,94,January,Tuesday
+1002,Ace,Krause,2025-01-28,IT,Data Analyst,Pune,Morning,Present,9.2,Yes,0,97,January,Tuesday
+1003,Reuben,Davila,2025-01-28,Marketing,Marketing Executive,Mumbai,Night,Absent,0,No,1,9,January,Tuesday
+1004,Angelique,Mann,2025-01-28,Finance,Accountant,Mumbai,Morning,Present,9.1,Yes,0,98,January,Tuesday
+1005,Susan,Exantus,2025-01-28,Sales,Sales Executive,Mumbai,Night,Present,10.6,Yes,0,62,January,Tuesday
+1006,Sandra,Martin,2025-01-28,Sales,Sales Manager,Pune,Evening,Present,6.1,No,0,62,January,Tuesday
+1007,Keyla,Del Bosque,2025-01-28,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,36,January,Tuesday
+1008,Andrew,Szabo,2025-01-28,Marketing,SEO Analyst,Bangalore,Evening,Present,7.1,No,0,96,January,Tuesday
+1009,Luke,Patronick,2025-01-28,Sales,Sales Executive,Bangalore,Morning,Present,9.2,Yes,0,91,January,Tuesday
+1010,Colby,Andreola,2025-01-28,HR,Recruiter,Mumbai,Evening,Present,8.7,No,0,79,January,Tuesday
+1011,Edward,TRUE,2025-01-28,IT,Software Engineer,Mumbai,Night,Present,10,Yes,0,85,January,Tuesday
+1012,Judith,Carabbio,2025-01-28,Finance,Accountant,Hyderabad,Morning,Present,6.4,No,0,63,January,Tuesday
+1013,Adell,Saada,2025-01-28,Operations,Supervisor,Bangalore,Night,Present,8.1,No,0,89,January,Tuesday
+1014,Kamari,Hunter,2025-01-28,Sales,Sales Executive,Mumbai,Night,Present,9,No,0,80,January,Tuesday
+1015,Sarah,Malone,2025-01-28,Sales,Sales Manager,Mumbai,Morning,Present,7.6,No,0,82,January,Tuesday
+1016,Skyler,Blackwell,2025-01-28,HR,Recruiter,Bangalore,Evening,Absent,0,No,1,8,January,Tuesday
+1017,Jasmin,Shah,2025-01-28,Marketing,SEO Analyst,Pune,Evening,Present,8.6,No,0,66,January,Tuesday
+1018,Kole,Quinn,2025-01-28,IT,Data Analyst,Bangalore,Night,Present,8.3,No,0,77,January,Tuesday
+1019,Ansley,Jackson,2025-01-28,Marketing,Marketing Executive,Pune,Night,Present,6.7,No,0,63,January,Tuesday
+1020,Jayda,Reese,2025-01-28,Marketing,Marketing Executive,Pune,Evening,Present,7.9,No,0,99,January,Tuesday
+1021,Julien,Whitehead,2025-01-28,Finance,Financial Analyst,Pune,Night,Present,10.8,Yes,0,70,January,Tuesday
+1022,Alan,Haynes,2025-01-28,IT,Data Analyst,Pune,Morning,Present,10.7,Yes,0,80,January,Tuesday
+1023,Kamryn,Herrera,2025-01-28,IT,Software Engineer,Bangalore,Morning,Present,6.8,No,0,92,January,Tuesday
+1024,Kelvin,Foster,2025-01-28,Sales,Sales Manager,Pune,Night,Present,10.4,Yes,0,91,January,Tuesday
+1025,Joe,Fletcher,2025-01-28,Finance,Financial Analyst,Hyderabad,Morning,Present,10.7,Yes,0,92,January,Tuesday
+1026,Frederick,Howe,2025-01-28,IT,Data Analyst,Pune,Night,Present,7.2,No,0,97,January,Tuesday
+1027,Nickolas,Davila,2025-01-28,Operations,Supervisor,Hyderabad,Night,Present,6.3,No,0,91,January,Tuesday
+1028,Kasey,Boyer,2025-01-28,Finance,Financial Analyst,Pune,Morning,Present,10.2,Yes,0,90,January,Tuesday
+1029,Giovanni,Jenkins,2025-01-28,Operations,Supervisor,Mumbai,Morning,Present,6,No,0,66,January,Tuesday
+1030,Alexis,Moss,2025-01-28,HR,HR Executive,Pune,Night,Present,10.4,Yes,0,83,January,Tuesday
+1001,Joanna,Murphy,2025-01-29,Marketing,Marketing Executive,Mumbai,Night,Present,7.8,No,0,85,January,Wednesday
+1002,Joseph,Schmidt,2025-01-29,IT,Data Analyst,Pune,Morning,Present,8.8,No,0,83,January,Wednesday
+1003,Brittany,Hurley,2025-01-29,Marketing,Marketing Executive,Mumbai,Night,Present,6.4,No,0,92,January,Wednesday
+1004,Niko,Hamilton,2025-01-29,Finance,Accountant,Mumbai,Morning,Present,8.7,No,0,99,January,Wednesday
+1005,Ruben,Martinez,2025-01-29,Sales,Sales Executive,Mumbai,Night,Present,6.6,No,0,66,January,Wednesday
+1006,Kiley,Haynes,2025-01-29,Sales,Sales Manager,Pune,Evening,Present,10,Yes,0,81,January,Wednesday
+1007,Blaine,Brooks,2025-01-29,Operations,Supervisor,Mumbai,Morning,Present,7.8,No,0,69,January,Wednesday
+1008,Dennis,Livingston,2025-01-29,Marketing,SEO Analyst,Bangalore,Evening,Present,8.5,No,0,92,January,Wednesday
+1009,Case,Russell,2025-01-29,Sales,Sales Executive,Bangalore,Morning,Present,6.2,No,0,81,January,Wednesday
+1010,Kody,Jimenez,2025-01-29,HR,Recruiter,Mumbai,Evening,Present,8.6,No,0,69,January,Wednesday
+1011,Zoe,Colon,2025-01-29,IT,Software Engineer,Mumbai,Night,Present,8.6,No,0,80,January,Wednesday
+1012,Courtney,Cowan,2025-01-29,Finance,Accountant,Hyderabad,Morning,Absent,0,No,1,20,January,Wednesday
+1013,Nolan,Perez,2025-01-29,Operations,Supervisor,Bangalore,Night,Present,11,Yes,0,79,January,Wednesday
+1014,Katrina,Farrell,2025-01-29,Sales,Sales Executive,Mumbai,Night,Present,8.5,No,0,92,January,Wednesday
+1015,Camden,Kelly,2025-01-29,Sales,Sales Manager,Mumbai,Morning,Present,9.5,Yes,0,79,January,Wednesday
+1016,Milo,Hood,2025-01-29,HR,Recruiter,Bangalore,Evening,Present,6.1,No,0,81,January,Wednesday
+1017,Kale,Lang,2025-01-29,Marketing,SEO Analyst,Pune,Evening,Present,10.9,Yes,0,97,January,Wednesday
+1018,Shyanne,Stark,2025-01-29,IT,Data Analyst,Bangalore,Night,Present,10.5,Yes,0,100,January,Wednesday
+1019,Elliott,Ashley,2025-01-29,Marketing,Marketing Executive,Pune,Night,Present,8.4,No,0,97,January,Wednesday
+1020,Genesis,Todd,2025-01-29,Marketing,Marketing Executive,Pune,Evening,Present,9.6,Yes,0,97,January,Wednesday
+1021,Sincere,Jimenez,2025-01-29,Finance,Financial Analyst,Pune,Night,Present,8.6,No,0,99,January,Wednesday
+1022,Stephen,Daugherty,2025-01-29,IT,Data Analyst,Pune,Morning,Present,7.9,No,0,75,January,Wednesday
+1023,Demarion,Morrow,2025-01-29,IT,Software Engineer,Bangalore,Morning,Present,10.7,Yes,0,67,January,Wednesday
+1024,Steven,Schneider,2025-01-29,Sales,Sales Manager,Pune,Night,Present,8.2,No,0,86,January,Wednesday
+1025,Devon,Hinton,2025-01-29,Finance,Financial Analyst,Hyderabad,Morning,Present,9.5,Yes,0,86,January,Wednesday
+1026,Jacquelyn,Johns,2025-01-29,IT,Data Analyst,Pune,Night,Present,9.1,Yes,0,90,January,Wednesday
+1027,Blaine,Keith,2025-01-29,Operations,Supervisor,Hyderabad,Night,Present,9.7,Yes,0,63,January,Wednesday
+1028,Phillip,Salazar,2025-01-29,Finance,Financial Analyst,Pune,Morning,Present,8.6,No,0,95,January,Wednesday
+1029,Chaz,Webb,2025-01-29,Operations,Supervisor,Mumbai,Morning,Present,9.3,Yes,0,93,January,Wednesday
+1030,Desmond,Anderson,2025-01-29,HR,HR Executive,Pune,Night,Present,10.8,Yes,0,89,January,Wednesday
+1001,Sophie,Decker,2025-01-30,Marketing,Marketing Executive,Mumbai,Night,Absent,0,No,1,21,January,Thursday
+1002,Lena,Bryan,2025-01-30,IT,Data Analyst,Pune,Morning,Present,9.4,Yes,0,76,January,Thursday
+1003,Kelsie,Mccormick,2025-01-30,Marketing,Marketing Executive,Mumbai,Night,Present,7,No,0,75,January,Thursday
+1004,Frida,Livingston,2025-01-30,Finance,Accountant,Mumbai,Morning,Present,7.5,No,0,79,January,Thursday
+1005,Isai,Alvarado,2025-01-30,Sales,Sales Executive,Mumbai,Night,Present,9.5,Yes,0,91,January,Thursday
+1006,Travis,Vasquez,2025-01-30,Sales,Sales Manager,Pune,Evening,Present,7.7,No,0,77,January,Thursday
+1007,Jazlene,Maynard,2025-01-30,Operations,Supervisor,Mumbai,Morning,Present,8.9,No,0,94,January,Thursday
+1008,Wyatt,Donovan,2025-01-30,Marketing,SEO Analyst,Bangalore,Evening,Present,10.9,Yes,0,82,January,Thursday
+1009,Nathaly,Cooper,2025-01-30,Sales,Sales Executive,Bangalore,Morning,Absent,0,No,1,9,January,Thursday
+1010,Gage,Weeks,2025-01-30,HR,Recruiter,Mumbai,Evening,Present,7.4,No,0,65,January,Thursday
+1011,Gavin,Frye,2025-01-30,IT,Software Engineer,Mumbai,Night,Present,8.2,No,0,76,January,Thursday
+1012,Amber,Ross,2025-01-30,Finance,Accountant,Hyderabad,Morning,Present,7.1,No,0,94,January,Thursday
+1013,Wyatt,Edwards,2025-01-30,Operations,Supervisor,Bangalore,Night,Present,8.8,No,0,77,January,Thursday
+1014,Karla,Reed,2025-01-30,Sales,Sales Executive,Mumbai,Night,Present,9.1,Yes,0,97,January,Thursday
+1015,Yadira,Mcmillan,2025-01-30,Sales,Sales Manager,Mumbai,Morning,Present,6.3,No,0,93,January,Thursday
+1016,Fernando,Mcconnell,2025-01-30,HR,Recruiter,Bangalore,Evening,Present,7.2,No,0,66,January,Thursday
+1017,Sean,Bean,2025-01-30,Marketing,SEO Analyst,Pune,Evening,Present,9.6,Yes,0,66,January,Thursday
+1018,Lilianna,Mccall,2025-01-30,IT,Data Analyst,Bangalore,Night,Present,6.7,No,0,95,January,Thursday
+1019,Salvador,Thomas,2025-01-30,Marketing,Marketing Executive,Pune,Night,Absent,0,No,1,10,January,Thursday
+1020,Jair,Silva,2025-01-30,Marketing,Marketing Executive,Pune,Evening,Present,10.7,Yes,0,90,January,Thursday
+1021,Derek,Moreno,2025-01-30,Finance,Financial Analyst,Pune,Night,Present,7,No,0,78,January,Thursday
+1022,Litzy,Conner,2025-01-30,IT,Data Analyst,Pune,Morning,Present,9.2,Yes,0,65,January,Thursday
+1023,Joanna,Burnett,2025-01-30,IT,Software Engineer,Bangalore,Morning,Present,7.2,No,0,62,January,Thursday
+1024,Abdullah,Frederick,2025-01-30,Sales,Sales Manager,Pune,Night,Absent,0,No,1,11,January,Thursday
+1025,Armani,Porter,2025-01-30,Finance,Financial Analyst,Hyderabad,Morning,Present,10.2,Yes,0,62,January,Thursday
+1026,Taylor,Sanders,2025-01-30,IT,Data Analyst,Pune,Night,Absent,0,No,1,25,January,Thursday
+1027,Iliana,Randall,2025-01-30,Operations,Supervisor,Hyderabad,Night,Present,6.9,No,0,78,January,Thursday
+1028,Luke,Henderson,2025-01-30,Finance,Financial Analyst,Pune,Morning,Present,6,No,0,96,January,Thursday
+1029,Madelyn,Lambert,2025-01-30,Operations,Supervisor,Mumbai,Morning,Present,10.6,Yes,0,81,January,Thursday
+1030,Ava,Pace,2025-01-30,HR,HR Executive,Pune,Night,Present,10.9,Yes,0,94,January,Thursday
+1001,Delaney,Bruce,2025-01-31,Marketing,Marketing Executive,Mumbai,Night,Present,10.4,Yes,0,68,January,Friday
+1002,Jair,Bullock,2025-01-31,IT,Data Analyst,Pune,Morning,Present,8.3,No,0,72,January,Friday
+1003,Kayla,Farrell,2025-01-31,Marketing,Marketing Executive,Mumbai,Night,Present,7.7,No,0,89,January,Friday
+1004,Taylor,Gamble,2025-01-31,Finance,Accountant,Mumbai,Morning,Present,9.6,Yes,0,60,January,Friday
+1005,Carl,Desimone,2025-01-31,Sales,Sales Executive,Mumbai,Night,Present,10,Yes,0,96,January,Friday
+1006,Sophia,Theamstern,2025-01-31,Sales,Sales Manager,Pune,Evening,Present,7,No,0,99,January,Friday
+1007,Kara,Harrison,2025-01-31,Operations,Supervisor,Mumbai,Morning,Present,10.5,Yes,0,87,January,Friday
+1008,Ming,Huynh,2025-01-31,Marketing,SEO Analyst,Bangalore,Evening,Present,6.4,No,0,66,January,Friday
+1009,Karen,Mancuso,2025-01-31,Sales,Sales Executive,Bangalore,Morning,Present,6.7,No,0,80,January,Friday
+1010,Linda,Anderson,2025-01-31,HR,Recruiter,Mumbai,Evening,Absent,0,No,1,0,January,Friday
+1011,Nilson,Fernandes,2025-01-31,IT,Software Engineer,Mumbai,Night,Present,7.2,No,0,77,January,Friday
+1012,Alain,Robinson,2025-01-31,Finance,Accountant,Hyderabad,Morning,Absent,0,No,1,19,January,Friday
+1013,Seffi,Shields,2025-01-31,Operations,Supervisor,Bangalore,Night,Present,8.9,No,0,76,January,Friday
+1014,Horia,Ndzi,2025-01-31,Sales,Sales Executive,Mumbai,Night,Present,9.5,Yes,0,63,January,Friday
+1015,Evelyn,Girifalco,2025-01-31,Sales,Sales Manager,Mumbai,Morning,Present,8.3,No,0,70,January,Friday
+1016,Ermine,Pelletier,2025-01-31,HR,Recruiter,Bangalore,Evening,Present,8.5,No,0,79,January,Friday
+1017,Samuel,MacLennan,2025-01-31,Marketing,SEO Analyst,Pune,Evening,Present,9.2,Yes,0,78,January,Friday
+1018,Sean,Bernstein,2025-01-31,IT,Data Analyst,Bangalore,Night,Present,7.1,No,0,68,January,Friday
+1019,Shakira,Perry,2025-01-31,Marketing,Marketing Executive,Pune,Night,Present,8.3,No,0,98,January,Friday
+1020,Michael J,Fitzpatrick,2025-01-31,Marketing,Marketing Executive,Pune,Evening,Present,9.5,Yes,0,90,January,Friday
+1021,Cybil,Trzeciak,2025-01-31,Finance,Financial Analyst,Pune,Night,Present,10,Yes,0,73,January,Friday
+1022,Barry,Wilber,2025-01-31,IT,Data Analyst,Pune,Morning,Present,9.4,Yes,0,98,January,Friday
+1023,Enola,Chivukula,2025-01-31,IT,Software Engineer,Bangalore,Morning,Present,6.4,No,0,88,January,Friday
+1024,Joelle,Burke,2025-01-31,Sales,Sales Manager,Pune,Night,Present,7.8,No,0,96,January,Friday
+1025,Alexandra,Kirill,2025-01-31,Finance,Financial Analyst,Hyderabad,Morning,Present,10.1,Yes,0,92,January,Friday
+1026,Celeste,Johnson,2025-01-31,IT,Data Analyst,Pune,Night,Present,8.7,No,0,70,January,Friday
+1027,Nathalia,Hendrix,2025-01-31,Operations,Supervisor,Hyderabad,Night,Present,8.6,No,0,67,January,Friday
+1028,Justus,Bowen,2025-01-31,Finance,Financial Analyst,Pune,Morning,Present,9.6,Yes,0,91,January,Friday
+1029,Marcus,Bender,2025-01-31,Operations,Supervisor,Mumbai,Morning,Present,8.6,No,0,63,January,Friday
+1030,Ryker,Logan,2025-01-31,HR,HR Executive,Pune,Night,Present,8.6,No,0,89,January,Friday
+1001,Payten,Middleton,2025-02-03,Marketing,Marketing Executive,Mumbai,Night,Present,8.8,No,0,79,February,Monday
+1002,Harrison,Hunt,2025-02-03,IT,Data Analyst,Pune,Morning,Present,8,No,0,60,February,Monday
+1003,Orlando,Henderson,2025-02-03,Marketing,Marketing Executive,Mumbai,Night,Present,8.9,No,0,62,February,Monday
+1004,Darian,Potts,2025-02-03,Finance,Accountant,Mumbai,Morning,Present,9.5,Yes,0,94,February,Monday
+1005,Isabela,Collins,2025-02-03,Sales,Sales Executive,Mumbai,Night,Absent,0,No,1,4,February,Monday
+1006,Sierra,Macias,2025-02-03,Sales,Sales Manager,Pune,Evening,Absent,0,No,1,30,February,Monday
+1007,Giuliana,Farmer,2025-02-03,Operations,Supervisor,Mumbai,Morning,Present,8,No,0,68,February,Monday
+1008,Pierce,Robbins,2025-02-03,Marketing,SEO Analyst,Bangalore,Evening,Present,10.9,Yes,0,86,February,Monday
+1009,Lamont,Bridges,2025-02-03,Sales,Sales Executive,Bangalore,Morning,Present,10.5,Yes,0,88,February,Monday
+1010,Gretchen,Richard,2025-02-03,HR,Recruiter,Mumbai,Evening,Present,10.5,Yes,0,84,February,Monday
+1011,Axel,Hart,2025-02-03,IT,Software Engineer,Mumbai,Night,Present,10.8,Yes,0,94,February,Monday
+1012,Emma,Escobar,2025-02-03,Finance,Accountant,Hyderabad,Morning,Present,10.3,Yes,0,67,February,Monday
+1013,Maximilian,Craig,2025-02-03,Operations,Supervisor,Bangalore,Night,Present,8.7,No,0,93,February,Monday
+1014,Erik,Padilla,2025-02-03,Sales,Sales Executive,Mumbai,Night,Present,10.9,Yes,0,60,February,Monday
+1015,Gilbert,Duffy,2025-02-03,Sales,Sales Manager,Mumbai,Morning,Present,10.9,Yes,0,89,February,Monday
+1016,Raymond,Ayers,2025-02-03,HR,Recruiter,Bangalore,Evening,Present,8.7,No,0,94,February,Monday
+1017,Vincent,Wyatt,2025-02-03,Marketing,SEO Analyst,Pune,Evening,Present,7.1,No,0,89,February,Monday
+1018,Micah,Stanley,2025-02-03,IT,Data Analyst,Bangalore,Night,Present,7.4,No,0,67,February,Monday
+1019,Evan,Chen,2025-02-03,Marketing,Marketing Executive,Pune,Night,Present,9.3,Yes,0,99,February,Monday
+1020,Serenity,Thornton,2025-02-03,Marketing,Marketing Executive,Pune,Evening,Present,10.4,Yes,0,61,February,Monday
+1021,Talan,Rivas,2025-02-03,Finance,Financial Analyst,Pune,Night,Present,6.3,No,0,98,February,Monday
+1022,Calvin,Braun,2025-02-03,IT,Data Analyst,Pune,Morning,Present,9,No,0,63,February,Monday
+1023,Cale,Bender,2025-02-03,IT,Software Engineer,Bangalore,Morning,Present,6.2,No,0,88,February,Monday
+1024,Kirsten,Vance,2025-02-03,Sales,Sales Manager,Pune,Night,Present,7.1,No,0,63,February,Monday
+1025,Cade,Cox,2025-02-03,Finance,Financial Analyst,Hyderabad,Morning,Present,11,Yes,0,74,February,Monday
+1026,Ibrahim,Wolfe,2025-02-03,IT,Data Analyst,Pune,Night,Present,9.7,Yes,0,80,February,Monday
+1027,Elianna,Schmitt,2025-02-03,Operations,Supervisor,Hyderabad,Night,Present,9.9,Yes,0,80,February,Monday
+1028,Colby,Wolfe,2025-02-03,Finance,Financial Analyst,Pune,Morning,Present,10.4,Yes,0,93,February,Monday
+1029,Autumn,Barrera,2025-02-03,Operations,Supervisor,Mumbai,Morning,Present,7.5,No,0,63,February,Monday
+1030,Emmalee,Cervantes,2025-02-03,HR,HR Executive,Pune,Night,Present,9,No,0,71,February,Monday
+1001,Ernest,Willis,2025-02-04,Marketing,Marketing Executive,Mumbai,Night,Present,8.1,No,0,91,February,Tuesday
+1002,Jaxon,Anderson,2025-02-04,IT,Data Analyst,Pune,Morning,Present,7.7,No,0,84,February,Tuesday
+1003,Precious,Caldwell,2025-02-04,Marketing,Marketing Executive,Mumbai,Night,Present,7.6,No,0,86,February,Tuesday
+1004,Yahir,Serrano,2025-02-04,Finance,Accountant,Mumbai,Morning,Present,7.5,No,0,71,February,Tuesday
+1005,Krystal,Peterson,2025-02-04,Sales,Sales Executive,Mumbai,Night,Present,8.4,No,0,74,February,Tuesday
+1006,Jadyn,Haley,2025-02-04,Sales,Sales Manager,Pune,Evening,Present,9.5,Yes,0,89,February,Tuesday
+1007,Davis,Roberts,2025-02-04,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,35,February,Tuesday
+1008,Meadow,Avery,2025-02-04,Marketing,SEO Analyst,Bangalore,Evening,Present,8.1,No,0,93,February,Tuesday
+1009,Allyson,Owen,2025-02-04,Sales,Sales Executive,Bangalore,Morning,Present,7.2,No,0,73,February,Tuesday
+1010,Francisco,Simon,2025-02-04,HR,Recruiter,Mumbai,Evening,Present,6.4,No,0,88,February,Tuesday
+1011,Trent,Christian,2025-02-04,IT,Software Engineer,Mumbai,Night,Present,6.5,No,0,72,February,Tuesday
+1012,Chaya,Boyd,2025-02-04,Finance,Accountant,Hyderabad,Morning,Present,7.9,No,0,98,February,Tuesday
+1013,Nehemiah,Rivas,2025-02-04,Operations,Supervisor,Bangalore,Night,Present,10.4,Yes,0,72,February,Tuesday
+1014,Wyatt,Spence,2025-02-04,Sales,Sales Executive,Mumbai,Night,Present,8.9,No,0,95,February,Tuesday
+1015,Abram,Fisher,2025-02-04,Sales,Sales Manager,Mumbai,Morning,Present,7,No,0,81,February,Tuesday
+1016,Jayleen,Oconnell,2025-02-04,HR,Recruiter,Bangalore,Evening,Present,10.5,Yes,0,73,February,Tuesday
+1017,Jordon,Meadows,2025-02-04,Marketing,SEO Analyst,Pune,Evening,Absent,0,No,1,7,February,Tuesday
+1018,Justice,Pineda,2025-02-04,IT,Data Analyst,Bangalore,Night,Present,9.8,Yes,0,75,February,Tuesday
+1019,Isiah,Decker,2025-02-04,Marketing,Marketing Executive,Pune,Night,Present,9.5,Yes,0,85,February,Tuesday
+1020,Giada,Boone,2025-02-04,Marketing,Marketing Executive,Pune,Evening,Absent,0,No,1,35,February,Tuesday
+1021,Camryn,Guerra,2025-02-04,Finance,Financial Analyst,Pune,Night,Present,7.4,No,0,89,February,Tuesday
+1022,Melody,Rollins,2025-02-04,IT,Data Analyst,Pune,Morning,Present,7.8,No,0,76,February,Tuesday
+1023,Lucia,Cummings,2025-02-04,IT,Software Engineer,Bangalore,Morning,Present,10.4,Yes,0,89,February,Tuesday
+1024,Jaylen,Serrano,2025-02-04,Sales,Sales Manager,Pune,Night,Present,10.9,Yes,0,90,February,Tuesday
+1025,Jayson,Bright,2025-02-04,Finance,Financial Analyst,Hyderabad,Morning,Present,7.6,No,0,73,February,Tuesday
+1026,Carlie,Wilkerson,2025-02-04,IT,Data Analyst,Pune,Night,Present,8.1,No,0,96,February,Tuesday
+1027,Kaylyn,Patrick,2025-02-04,Operations,Supervisor,Hyderabad,Night,Present,9.7,Yes,0,61,February,Tuesday
+1028,Evie,Pope,2025-02-04,Finance,Financial Analyst,Pune,Morning,Present,10.7,Yes,0,97,February,Tuesday
+1029,Nayeli,Kelley,2025-02-04,Operations,Supervisor,Mumbai,Morning,Present,7.5,No,0,72,February,Tuesday
+1030,Krista,Franco,2025-02-04,HR,HR Executive,Pune,Night,Present,7.9,No,0,75,February,Tuesday
+1001,Teresa,Farrell,2025-02-05,Marketing,Marketing Executive,Mumbai,Night,Present,9.3,Yes,0,81,February,Wednesday
+1002,Dorian,Fox,2025-02-05,IT,Data Analyst,Pune,Morning,Present,10.1,Yes,0,91,February,Wednesday
+1003,Madeleine,Sherman,2025-02-05,Marketing,Marketing Executive,Mumbai,Night,Present,9.7,Yes,0,82,February,Wednesday
+1004,Allan,Butler,2025-02-05,Finance,Accountant,Mumbai,Morning,Present,9.6,Yes,0,91,February,Wednesday
+1005,Nevaeh,Davila,2025-02-05,Sales,Sales Executive,Mumbai,Night,Present,10.4,Yes,0,63,February,Wednesday
+1006,Gunnar,Webster,2025-02-05,Sales,Sales Manager,Pune,Evening,Present,10.2,Yes,0,64,February,Wednesday
+1007,Aydin,Tate,2025-02-05,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,3,February,Wednesday
+1008,Patrick,Mckinney,2025-02-05,Marketing,SEO Analyst,Bangalore,Evening,Present,8.1,No,0,100,February,Wednesday
+1009,Milagros,Foley,2025-02-05,Sales,Sales Executive,Bangalore,Morning,Present,9.5,Yes,0,60,February,Wednesday
+1010,Rachael,Buck,2025-02-05,HR,Recruiter,Mumbai,Evening,Present,8.3,No,0,63,February,Wednesday
+1011,Rigoberto,Townsend,2025-02-05,IT,Software Engineer,Mumbai,Night,Present,9.3,Yes,0,99,February,Wednesday
+1012,Reagan,Odonnell,2025-02-05,Finance,Accountant,Hyderabad,Morning,Absent,0,No,1,31,February,Wednesday
+1013,Roy,Morse,2025-02-05,Operations,Supervisor,Bangalore,Night,Present,8.7,No,0,86,February,Wednesday
+1014,Rafael,Buchanan,2025-02-05,Sales,Sales Executive,Mumbai,Night,Present,8.6,No,0,77,February,Wednesday
+1015,Kaitlynn,Herman,2025-02-05,Sales,Sales Manager,Mumbai,Morning,Present,7.4,No,0,92,February,Wednesday
+1016,Marquise,Santana,2025-02-05,HR,Recruiter,Bangalore,Evening,Present,9.4,Yes,0,71,February,Wednesday
+1017,Jamarion,Mitchell,2025-02-05,Marketing,SEO Analyst,Pune,Evening,Present,6.5,No,0,69,February,Wednesday
+1018,Gabrielle,Hardy,2025-02-05,IT,Data Analyst,Bangalore,Night,Present,9.1,Yes,0,76,February,Wednesday
+1019,Savion,Stokes,2025-02-05,Marketing,Marketing Executive,Pune,Night,Present,7.3,No,0,85,February,Wednesday
+1020,Trevin,Summers,2025-02-05,Marketing,Marketing Executive,Pune,Evening,Present,10.8,Yes,0,89,February,Wednesday
+1021,Hailie,Bell,2025-02-05,Finance,Financial Analyst,Pune,Night,Present,11,Yes,0,74,February,Wednesday
+1022,Audrey,Stevens,2025-02-05,IT,Data Analyst,Pune,Morning,Present,10.1,Yes,0,65,February,Wednesday
+1023,Jason,Munoz,2025-02-05,IT,Software Engineer,Bangalore,Morning,Present,10.3,Yes,0,62,February,Wednesday
+1024,Carlee,Foley,2025-02-05,Sales,Sales Manager,Pune,Night,Present,7.9,No,0,95,February,Wednesday
+1025,Sarahi,Dodson,2025-02-05,Finance,Financial Analyst,Hyderabad,Morning,Present,9.2,Yes,0,70,February,Wednesday
+1026,Faith,Carey,2025-02-05,IT,Data Analyst,Pune,Night,Present,10.2,Yes,0,81,February,Wednesday
+1027,Mylie,Salazar,2025-02-05,Operations,Supervisor,Hyderabad,Night,Present,10.3,Yes,0,66,February,Wednesday
+1028,Pablo,Parker,2025-02-05,Finance,Financial Analyst,Pune,Morning,Present,10.6,Yes,0,74,February,Wednesday
+1029,Ulises,Shea,2025-02-05,Operations,Supervisor,Mumbai,Morning,Present,10.3,Yes,0,96,February,Wednesday
+1030,Bethany,Terry,2025-02-05,HR,HR Executive,Pune,Night,Present,6.2,No,0,64,February,Wednesday
+1001,Kamari,Holloway,2025-02-06,Marketing,Marketing Executive,Mumbai,Night,Present,7.4,No,0,94,February,Thursday
+1002,Jazlene,Mcdaniel,2025-02-06,IT,Data Analyst,Pune,Morning,Present,6.2,No,0,80,February,Thursday
+1003,Dane,Kelly,2025-02-06,Marketing,Marketing Executive,Mumbai,Night,Present,7,No,0,69,February,Thursday
+1004,Camila,Dunn,2025-02-06,Finance,Accountant,Mumbai,Morning,Present,9.6,Yes,0,85,February,Thursday
+1005,Aurora,Frederick,2025-02-06,Sales,Sales Executive,Mumbai,Night,Absent,0,No,1,19,February,Thursday
+1006,Caylee,Nunez,2025-02-06,Sales,Sales Manager,Pune,Evening,Present,7.2,No,0,84,February,Thursday
+1007,Tamia,Sharp,2025-02-06,Operations,Supervisor,Mumbai,Morning,Present,8.7,No,0,84,February,Thursday
+1008,Jaliyah,Gamble,2025-02-06,Marketing,SEO Analyst,Bangalore,Evening,Present,6.7,No,0,65,February,Thursday
+1009,Xander,Savage,2025-02-06,Sales,Sales Executive,Bangalore,Morning,Present,10.9,Yes,0,63,February,Thursday
+1010,Marc,Crosby,2025-02-06,HR,Recruiter,Mumbai,Evening,Present,7.2,No,0,64,February,Thursday
+1011,Marques,Zimmerman,2025-02-06,IT,Software Engineer,Mumbai,Night,Present,9.8,Yes,0,98,February,Thursday
+1012,Livia,Salazar,2025-02-06,Finance,Accountant,Hyderabad,Morning,Present,9.9,Yes,0,61,February,Thursday
+1013,Alana,Choi,2025-02-06,Operations,Supervisor,Bangalore,Night,Present,9.9,Yes,0,88,February,Thursday
+1014,Levi,Lawson,2025-02-06,Sales,Sales Executive,Mumbai,Night,Present,7.8,No,0,84,February,Thursday
+1015,Kane,Black,2025-02-06,Sales,Sales Manager,Mumbai,Morning,Present,9.4,Yes,0,84,February,Thursday
+1016,Paola,Weeks,2025-02-06,HR,Recruiter,Bangalore,Evening,Present,9.1,Yes,0,75,February,Thursday
+1017,Brooklynn,Mack,2025-02-06,Marketing,SEO Analyst,Pune,Evening,Present,6.4,No,0,69,February,Thursday
+1018,Darrell,Zamora,2025-02-06,IT,Data Analyst,Bangalore,Night,Present,9.9,Yes,0,69,February,Thursday
+1019,Irvin,Warner,2025-02-06,Marketing,Marketing Executive,Pune,Night,Present,7.6,No,0,66,February,Thursday
+1020,Dayton,Castro,2025-02-06,Marketing,Marketing Executive,Pune,Evening,Present,10.7,Yes,0,88,February,Thursday
+1021,Hailey,Mckay,2025-02-06,Finance,Financial Analyst,Pune,Night,Present,7.3,No,0,68,February,Thursday
+1022,Jaquan,Rowland,2025-02-06,IT,Data Analyst,Pune,Morning,Present,8.2,No,0,95,February,Thursday
+1023,David,Velez,2025-02-06,IT,Software Engineer,Bangalore,Morning,Present,8,No,0,61,February,Thursday
+1024,Joslyn,Patel,2025-02-06,Sales,Sales Manager,Pune,Night,Present,8.8,No,0,98,February,Thursday
+1025,Colt,Archer,2025-02-06,Finance,Financial Analyst,Hyderabad,Morning,Present,7.6,No,0,84,February,Thursday
+1026,Abbigail,Cameron,2025-02-06,IT,Data Analyst,Pune,Night,Present,8.1,No,0,65,February,Thursday
+1027,Anastasia,Escobar,2025-02-06,Operations,Supervisor,Hyderabad,Night,Present,8.8,No,0,75,February,Thursday
+1028,Ronin,Mclaughlin,2025-02-06,Finance,Financial Analyst,Pune,Morning,Present,6.8,No,0,84,February,Thursday
+1029,Aliana,Pena,2025-02-06,Operations,Supervisor,Mumbai,Morning,Present,7.3,No,0,77,February,Thursday
+1030,Ramon,Goodwin,2025-02-06,HR,HR Executive,Pune,Night,Present,6.3,No,0,87,February,Thursday
+1001,Cory,Saunders,2025-02-07,Marketing,Marketing Executive,Mumbai,Night,Present,7.5,No,0,64,February,Friday
+1002,Alessandra,Huynh,2025-02-07,IT,Data Analyst,Pune,Morning,Present,10.7,Yes,0,100,February,Friday
+1003,Maeve,Holmes,2025-02-07,Marketing,Marketing Executive,Mumbai,Night,Present,9.1,Yes,0,89,February,Friday
+1004,Alejandra,Mclean,2025-02-07,Finance,Accountant,Mumbai,Morning,Present,7.5,No,0,85,February,Friday
+1005,Reuben,Potter,2025-02-07,Sales,Sales Executive,Mumbai,Night,Present,9.1,Yes,0,81,February,Friday
+1006,Marilyn,Greer,2025-02-07,Sales,Sales Manager,Pune,Evening,Present,8.2,No,0,98,February,Friday
+1007,Camila,Nichols,2025-02-07,Operations,Supervisor,Mumbai,Morning,Present,7.6,No,0,72,February,Friday
+1008,Iris,Bruce,2025-02-07,Marketing,SEO Analyst,Bangalore,Evening,Present,6.9,No,0,85,February,Friday
+1009,Henry,Pratt,2025-02-07,Sales,Sales Executive,Bangalore,Morning,Absent,0,No,1,18,February,Friday
+1010,Kira,Soto,2025-02-07,HR,Recruiter,Mumbai,Evening,Present,9.2,Yes,0,96,February,Friday
+1011,Ashanti,Scott,2025-02-07,IT,Software Engineer,Mumbai,Night,Present,7.6,No,0,77,February,Friday
+1012,Sarahi,Burke,2025-02-07,Finance,Accountant,Hyderabad,Morning,Present,8,No,0,67,February,Friday
+1013,Aimee,Terry,2025-02-07,Operations,Supervisor,Bangalore,Night,Absent,0,No,1,12,February,Friday
+1014,Jerimiah,Jackson,2025-02-07,Sales,Sales Executive,Mumbai,Night,Present,8.7,No,0,95,February,Friday
+1015,Callie,Murray,2025-02-07,Sales,Sales Manager,Mumbai,Morning,Present,9.6,Yes,0,73,February,Friday
+1016,Fabian,Young,2025-02-07,HR,Recruiter,Bangalore,Evening,Present,7.5,No,0,64,February,Friday
+1017,Juliette,Morton,2025-02-07,Marketing,SEO Analyst,Pune,Evening,Present,10,Yes,0,86,February,Friday
+1018,Alyvia,Sellers,2025-02-07,IT,Data Analyst,Bangalore,Night,Present,6.7,No,0,79,February,Friday
+1019,Tyler,Gay,2025-02-07,Marketing,Marketing Executive,Pune,Night,Present,9.3,Yes,0,87,February,Friday
+1020,Noemi,Randall,2025-02-07,Marketing,Marketing Executive,Pune,Evening,Present,6.4,No,0,98,February,Friday
+1021,Jazlene,Lozano,2025-02-07,Finance,Financial Analyst,Pune,Night,Present,8,No,0,92,February,Friday
+1022,Jennifer,Salazar,2025-02-07,IT,Data Analyst,Pune,Morning,Absent,0,No,1,26,February,Friday
+1023,Vaughn,Leonard,2025-02-07,IT,Software Engineer,Bangalore,Morning,Present,10,Yes,0,83,February,Friday
+1024,Caitlin,Robertson,2025-02-07,Sales,Sales Manager,Pune,Night,Present,10.1,Yes,0,98,February,Friday
+1025,Elyse,Huerta,2025-02-07,Finance,Financial Analyst,Hyderabad,Morning,Present,6.4,No,0,75,February,Friday
+1026,Kyle,Sanders,2025-02-07,IT,Data Analyst,Pune,Night,Present,7.8,No,0,99,February,Friday
+1027,Barrett,Jennings,2025-02-07,Operations,Supervisor,Hyderabad,Night,Present,10.9,Yes,0,85,February,Friday
+1028,Darius,Koch,2025-02-07,Finance,Financial Analyst,Pune,Morning,Absent,0,No,1,21,February,Friday
+1029,Kolton,Dawson,2025-02-07,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,27,February,Friday
+1030,Ciara,Cole,2025-02-07,HR,HR Executive,Pune,Night,Present,6.5,No,0,74,February,Friday
+1001,Virginia,Wallace,2025-02-10,Marketing,Marketing Executive,Mumbai,Night,Present,8.6,No,0,97,February,Monday
+1002,Malik,Ochoa,2025-02-10,IT,Data Analyst,Pune,Morning,Present,7.1,No,0,83,February,Monday
+1003,Elyse,Pratt,2025-02-10,Marketing,Marketing Executive,Mumbai,Night,Present,9.9,Yes,0,97,February,Monday
+1004,Yahir,Hill,2025-02-10,Finance,Accountant,Mumbai,Morning,Present,6.8,No,0,61,February,Monday
+1005,Harley,Abbott,2025-02-10,Sales,Sales Executive,Mumbai,Night,Present,7.5,No,0,65,February,Monday
+1006,Dawson,Pratt,2025-02-10,Sales,Sales Manager,Pune,Evening,Present,10.7,Yes,0,69,February,Monday
+1007,Michaela,Smith,2025-02-10,Operations,Supervisor,Mumbai,Morning,Present,7.7,No,0,73,February,Monday
+1008,Lillie,Leblanc,2025-02-10,Marketing,SEO Analyst,Bangalore,Evening,Present,7.7,No,0,66,February,Monday
+1009,Sincere,Rivera,2025-02-10,Sales,Sales Executive,Bangalore,Morning,Present,9.5,Yes,0,80,February,Monday
+1010,Lucas,Good,2025-02-10,HR,Recruiter,Mumbai,Evening,Present,6.2,No,0,67,February,Monday
+1011,Jonas,Hernandez,2025-02-10,IT,Software Engineer,Mumbai,Night,Present,7.7,No,0,66,February,Monday
+1012,Cason,Tyler,2025-02-10,Finance,Accountant,Hyderabad,Morning,Present,6.8,No,0,75,February,Monday
+1013,Malachi,Singleton,2025-02-10,Operations,Supervisor,Bangalore,Night,Present,8.8,No,0,81,February,Monday
+1014,Natalie,Christensen,2025-02-10,Sales,Sales Executive,Mumbai,Night,Present,10.8,Yes,0,74,February,Monday
+1015,Jordyn,Sheppard,2025-02-10,Sales,Sales Manager,Mumbai,Morning,Present,9.1,Yes,0,71,February,Monday
+1016,Rohan,Matthews,2025-02-10,HR,Recruiter,Bangalore,Evening,Present,8.2,No,0,61,February,Monday
+1017,Taniya,Stafford,2025-02-10,Marketing,SEO Analyst,Pune,Evening,Present,10.4,Yes,0,88,February,Monday
+1018,Cherish,Preston,2025-02-10,IT,Data Analyst,Bangalore,Night,Present,7.9,No,0,73,February,Monday
+1019,Briley,Hanson,2025-02-10,Marketing,Marketing Executive,Pune,Night,Present,9.8,Yes,0,64,February,Monday
+1020,Hugo,Tate,2025-02-10,Marketing,Marketing Executive,Pune,Evening,Present,10,Yes,0,94,February,Monday
+1021,Daniel,Griffin,2025-02-10,Finance,Financial Analyst,Pune,Night,Present,7.6,No,0,89,February,Monday
+1022,Dakota,Salinas,2025-02-10,IT,Data Analyst,Pune,Morning,Present,9.4,Yes,0,91,February,Monday
+1023,Janiyah,Ballard,2025-02-10,IT,Software Engineer,Bangalore,Morning,Present,9.2,Yes,0,98,February,Monday
+1024,Annika,Malone,2025-02-10,Sales,Sales Manager,Pune,Night,Present,8,No,0,67,February,Monday
+1025,Celeste,Lin,2025-02-10,Finance,Financial Analyst,Hyderabad,Morning,Present,10.2,Yes,0,99,February,Monday
+1026,Larissa,Warner,2025-02-10,IT,Data Analyst,Pune,Night,Present,9.4,Yes,0,79,February,Monday
+1027,Lawrence,Cross,2025-02-10,Operations,Supervisor,Hyderabad,Night,Absent,0,No,1,37,February,Monday
+1028,Kara,Barnes,2025-02-10,Finance,Financial Analyst,Pune,Morning,Present,6.7,No,0,67,February,Monday
+1029,Emery,Schmidt,2025-02-10,Operations,Supervisor,Mumbai,Morning,Present,6.6,No,0,83,February,Monday
+1030,Adalyn,Vaughan,2025-02-10,HR,HR Executive,Pune,Night,Present,8.6,No,0,86,February,Monday
+1001,Chase,Lloyd,2025-02-11,Marketing,Marketing Executive,Mumbai,Night,Present,8.9,No,0,87,February,Tuesday
+1002,Hallie,Delacruz,2025-02-11,IT,Data Analyst,Pune,Morning,Present,9.2,Yes,0,71,February,Tuesday
+1003,Tia,Atkins,2025-02-11,Marketing,Marketing Executive,Mumbai,Night,Present,8.4,No,0,68,February,Tuesday
+1004,Nia,Nicholson,2025-02-11,Finance,Accountant,Mumbai,Morning,Present,10.2,Yes,0,99,February,Tuesday
+1005,Lilian,Norton,2025-02-11,Sales,Sales Executive,Mumbai,Night,Present,7.8,No,0,60,February,Tuesday
+1006,Aliana,Pennington,2025-02-11,Sales,Sales Manager,Pune,Evening,Present,7,No,0,84,February,Tuesday
+1007,Estrella,Benitez,2025-02-11,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,32,February,Tuesday
+1008,Kylie,Gilbert,2025-02-11,Marketing,SEO Analyst,Bangalore,Evening,Present,8,No,0,91,February,Tuesday
+1009,Oscar,Munoz,2025-02-11,Sales,Sales Executive,Bangalore,Morning,Present,10.2,Yes,0,91,February,Tuesday
+1010,Dane,Barton,2025-02-11,HR,Recruiter,Mumbai,Evening,Present,8.8,No,0,74,February,Tuesday
+1011,Dexter,Cline,2025-02-11,IT,Software Engineer,Mumbai,Night,Present,7.4,No,0,94,February,Tuesday
+1012,Atticus,Frost,2025-02-11,Finance,Accountant,Hyderabad,Morning,Present,9.9,Yes,0,96,February,Tuesday
+1013,Yamilet,Cohen,2025-02-11,Operations,Supervisor,Bangalore,Night,Present,9.8,Yes,0,95,February,Tuesday
+1014,Emmalee,Reynolds,2025-02-11,Sales,Sales Executive,Mumbai,Night,Present,8.9,No,0,77,February,Tuesday
+1015,Moshe,Taylor,2025-02-11,Sales,Sales Manager,Mumbai,Morning,Present,10.1,Yes,0,83,February,Tuesday
+1016,Irene,Melton,2025-02-11,HR,Recruiter,Bangalore,Evening,Present,9.8,Yes,0,88,February,Tuesday
+1017,Eddie,Whitney,2025-02-11,Marketing,SEO Analyst,Pune,Evening,Present,10.9,Yes,0,66,February,Tuesday
+1018,Marcel,Gomez,2025-02-11,IT,Data Analyst,Bangalore,Night,Present,9.3,Yes,0,75,February,Tuesday
+1019,Amy,Foster-Baker,2025-02-11,Marketing,Marketing Executive,Pune,Night,Present,11,Yes,0,88,February,Tuesday
+1020,Janet,King,2025-02-11,Marketing,Marketing Executive,Pune,Evening,Present,10.3,Yes,0,65,February,Tuesday
+1021,Bonalyn,Boutwell,2025-02-11,Finance,Financial Analyst,Pune,Night,Present,11,Yes,0,75,February,Tuesday
+1022,Nan,Singh,2025-02-11,IT,Data Analyst,Pune,Morning,Present,9.7,Yes,0,82,February,Tuesday
+1023,Tyrone,Steans,2025-02-11,IT,Software Engineer,Bangalore,Morning,Present,9.1,Yes,0,87,February,Tuesday
+1024,Estelle,Howard,2025-02-11,Sales,Sales Manager,Pune,Night,Present,6.7,No,0,73,February,Tuesday
+1025,William,LaRotonda,2025-02-11,Finance,Financial Analyst,Hyderabad,Morning,Present,10,Yes,0,96,February,Tuesday
+1026,Mia,Brown,2025-02-11,IT,Data Analyst,Pune,Night,Present,7.4,No,0,94,February,Tuesday
+1027,Leigh Ann,Smith,2025-02-11,Operations,Supervisor,Hyderabad,Night,Present,10.9,Yes,0,78,February,Tuesday
+1028,Peter,Foley,2025-02-11,Finance,Financial Analyst,Pune,Morning,Present,7.3,No,0,92,February,Tuesday
+1029,Maximus,Carney,2025-02-11,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,6,February,Tuesday
+1030,Jaida,Sweeney,2025-02-11,HR,HR Executive,Pune,Night,Present,9.8,Yes,0,86,February,Tuesday
+1001,Rhys,Lawson,2025-02-12,Marketing,Marketing Executive,Mumbai,Night,Absent,0,No,1,17,February,Wednesday
+1002,Skyler,Robles,2025-02-12,IT,Data Analyst,Pune,Morning,Present,6.6,No,0,68,February,Wednesday
+1003,Allyson,Keller,2025-02-12,Marketing,Marketing Executive,Mumbai,Night,Present,9.6,Yes,0,75,February,Wednesday
+1004,Eddie,Bauer,2025-02-12,Finance,Accountant,Mumbai,Morning,Present,9.4,Yes,0,91,February,Wednesday
+1005,Roger,Taylor,2025-02-12,Sales,Sales Executive,Mumbai,Night,Present,9.2,Yes,0,100,February,Wednesday
+1006,Marshall,Sellers,2025-02-12,Sales,Sales Manager,Pune,Evening,Present,8.3,No,0,100,February,Wednesday
+1007,Cloe,Mcgrath,2025-02-12,Operations,Supervisor,Mumbai,Morning,Present,9.8,Yes,0,85,February,Wednesday
+1008,Susan,Gordon,2025-02-12,Marketing,SEO Analyst,Bangalore,Evening,Present,7.4,No,0,83,February,Wednesday
+1009,Makenna,Newton,2025-02-12,Sales,Sales Executive,Bangalore,Morning,Present,8.4,No,0,97,February,Wednesday
+1010,Kellen,Smith,2025-02-12,HR,Recruiter,Mumbai,Evening,Present,9.9,Yes,0,65,February,Wednesday
+1011,Sherlyn,Carroll,2025-02-12,IT,Software Engineer,Mumbai,Night,Present,8.3,No,0,82,February,Wednesday
+1012,Rogelio,Flores,2025-02-12,Finance,Accountant,Hyderabad,Morning,Present,10,Yes,0,85,February,Wednesday
+1013,Kadence,Gentry,2025-02-12,Operations,Supervisor,Bangalore,Night,Present,8.1,No,0,73,February,Wednesday
+1014,Willow,Golden,2025-02-12,Sales,Sales Executive,Mumbai,Night,Present,7.6,No,0,78,February,Wednesday
+1015,Amiyah,Sims,2025-02-12,Sales,Sales Manager,Mumbai,Morning,Present,8.9,No,0,96,February,Wednesday
+1016,Jeffery,Hogan,2025-02-12,HR,Recruiter,Bangalore,Evening,Present,9.9,Yes,0,63,February,Wednesday
+1017,Shaniya,Hamilton,2025-02-12,Marketing,SEO Analyst,Pune,Evening,Present,9.1,Yes,0,89,February,Wednesday
+1018,Johan,Willis,2025-02-12,IT,Data Analyst,Bangalore,Night,Present,10.6,Yes,0,70,February,Wednesday
+1019,Seth,Alvarez,2025-02-12,Marketing,Marketing Executive,Pune,Night,Present,6,No,0,87,February,Wednesday
+1020,Aron,Grant,2025-02-12,Marketing,Marketing Executive,Pune,Evening,Present,9.4,Yes,0,68,February,Wednesday
+1021,Haleigh,Carter,2025-02-12,Finance,Financial Analyst,Pune,Night,Present,7.5,No,0,77,February,Wednesday
+1022,Tatiana,Ayala,2025-02-12,IT,Data Analyst,Pune,Morning,Present,7.8,No,0,65,February,Wednesday
+1023,Kaylynn,Mcguire,2025-02-12,IT,Software Engineer,Bangalore,Morning,Present,10.5,Yes,0,70,February,Wednesday
+1024,Timothy,Villarreal,2025-02-12,Sales,Sales Manager,Pune,Night,Present,9.1,Yes,0,74,February,Wednesday
+1025,Elliott,Petersen,2025-02-12,Finance,Financial Analyst,Hyderabad,Morning,Present,6.5,No,0,66,February,Wednesday
+1026,Lily,Tyler,2025-02-12,IT,Data Analyst,Pune,Night,Present,8.4,No,0,68,February,Wednesday
+1027,Noe,Mann,2025-02-12,Operations,Supervisor,Hyderabad,Night,Present,8.6,No,0,88,February,Wednesday
+1028,Christina,Terry,2025-02-12,Finance,Financial Analyst,Pune,Morning,Present,9.5,Yes,0,67,February,Wednesday
+1029,Niko,Durham,2025-02-12,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,27,February,Wednesday
+1030,Dante,Strong,2025-02-12,HR,HR Executive,Pune,Night,Present,8.4,No,0,74,February,Wednesday
+1001,Angeline,Perez,2025-02-13,Marketing,Marketing Executive,Mumbai,Night,Present,9.7,Yes,0,66,February,Thursday
+1002,Jairo,Blanchard,2025-02-13,IT,Data Analyst,Pune,Morning,Present,7.8,No,0,79,February,Thursday
+1003,Rishi,Watkins,2025-02-13,Marketing,Marketing Executive,Mumbai,Night,Present,9.9,Yes,0,68,February,Thursday
+1004,Immanuel,Goodwin,2025-02-13,Finance,Accountant,Mumbai,Morning,Present,9.4,Yes,0,64,February,Thursday
+1005,Elle,Berry,2025-02-13,Sales,Sales Executive,Mumbai,Night,Present,6,No,0,70,February,Thursday
+1006,Raphael,Francis,2025-02-13,Sales,Sales Manager,Pune,Evening,Present,9.6,Yes,0,100,February,Thursday
+1007,Hadley,Barrett,2025-02-13,Operations,Supervisor,Mumbai,Morning,Present,10.6,Yes,0,99,February,Thursday
+1008,Mollie,Jenkins,2025-02-13,Marketing,SEO Analyst,Bangalore,Evening,Present,10.3,Yes,0,65,February,Thursday
+1009,Cali,Nolan,2025-02-13,Sales,Sales Executive,Bangalore,Morning,Present,6.7,No,0,67,February,Thursday
+1010,Malik,Crane,2025-02-13,HR,Recruiter,Mumbai,Evening,Present,7.9,No,0,87,February,Thursday
+1011,Bryce,Higgins,2025-02-13,IT,Software Engineer,Mumbai,Night,Present,6.7,No,0,77,February,Thursday
+1012,Beatrice,Bean,2025-02-13,Finance,Accountant,Hyderabad,Morning,Present,7.2,No,0,98,February,Thursday
+1013,Shea,Novak,2025-02-13,Operations,Supervisor,Bangalore,Night,Present,9,No,0,61,February,Thursday
+1014,Mateo,Mcdaniel,2025-02-13,Sales,Sales Executive,Mumbai,Night,Present,9.3,Yes,0,79,February,Thursday
+1015,Arianna,Carlson,2025-02-13,Sales,Sales Manager,Mumbai,Morning,Present,9,No,0,72,February,Thursday
+1016,Frankie,Davenport,2025-02-13,HR,Recruiter,Bangalore,Evening,Present,7.5,No,0,63,February,Thursday
+1017,Morgan,Hammond,2025-02-13,Marketing,SEO Analyst,Pune,Evening,Present,10,Yes,0,75,February,Thursday
+1018,Judith,Mccullough,2025-02-13,IT,Data Analyst,Bangalore,Night,Present,6.6,No,0,91,February,Thursday
+1019,Luca,Francis,2025-02-13,Marketing,Marketing Executive,Pune,Night,Present,6.4,No,0,60,February,Thursday
+1020,Mallory,Figueroa,2025-02-13,Marketing,Marketing Executive,Pune,Evening,Absent,0,No,1,20,February,Thursday
+1021,Larissa,Douglas,2025-02-13,Finance,Financial Analyst,Pune,Night,Present,10.3,Yes,0,96,February,Thursday
+1022,Konnor,Rivas,2025-02-13,IT,Data Analyst,Pune,Morning,Present,8.7,No,0,71,February,Thursday
+1023,Fernanda,Yu,2025-02-13,IT,Software Engineer,Bangalore,Morning,Present,10.8,Yes,0,64,February,Thursday
+1024,Solomon,Paul,2025-02-13,Sales,Sales Manager,Pune,Night,Present,6.3,No,0,76,February,Thursday
+1025,Emiliano,Young,2025-02-13,Finance,Financial Analyst,Hyderabad,Morning,Present,10.6,Yes,0,85,February,Thursday
+1026,Mason,Ellis,2025-02-13,IT,Data Analyst,Pune,Night,Present,9.1,Yes,0,92,February,Thursday
+1027,Athena,Moore,2025-02-13,Operations,Supervisor,Hyderabad,Night,Present,8.1,No,0,85,February,Thursday
+1028,Karla,Farrell,2025-02-13,Finance,Financial Analyst,Pune,Morning,Present,8.7,No,0,99,February,Thursday
+1029,Anderson,Meadows,2025-02-13,Operations,Supervisor,Mumbai,Morning,Present,6.4,No,0,65,February,Thursday
+1030,Jacey,Braun,2025-02-13,HR,HR Executive,Pune,Night,Present,7,No,0,69,February,Thursday
+1001,Nathan,Kline,2025-02-14,Marketing,Marketing Executive,Mumbai,Night,Present,8,No,0,100,February,Friday
+1002,Gabriella,Benitez,2025-02-14,IT,Data Analyst,Pune,Morning,Present,9.2,Yes,0,64,February,Friday
+1003,Juan,Gonzalez,2025-02-14,Marketing,Marketing Executive,Mumbai,Night,Present,8.2,No,0,75,February,Friday
+1004,Cayo,Gonzalez,2025-02-14,Finance,Accountant,Mumbai,Morning,Present,6.4,No,0,87,February,Friday
+1005,Taylor,Sparks,2025-02-14,Sales,Sales Executive,Mumbai,Night,Present,9.1,Yes,0,63,February,Friday
+1006,Jeanette,Tippett,2025-02-14,Sales,Sales Manager,Pune,Evening,Present,9.7,Yes,0,71,February,Friday
+1007,Rose,Ivey,2025-02-14,Operations,Supervisor,Mumbai,Morning,Present,9.5,Yes,0,60,February,Friday
+1008,Elijian,Clukey,2025-02-14,Marketing,SEO Analyst,Bangalore,Evening,Present,10.8,Yes,0,93,February,Friday
+1009,Jordan,Winthrop,2025-02-14,Sales,Sales Executive,Bangalore,Morning,Present,10.1,Yes,0,76,February,Friday
+1010,Shari,Ngodup,2025-02-14,HR,Recruiter,Mumbai,Evening,Present,6.6,No,0,77,February,Friday
+1011,John,Kretschmer,2025-02-14,IT,Software Engineer,Mumbai,Night,Present,6.6,No,0,61,February,Friday
+1012,Debbie,Mangal,2025-02-14,Finance,Accountant,Hyderabad,Morning,Present,8.1,No,0,93,February,Friday
+1013,Helen,Billis,2025-02-14,Operations,Supervisor,Bangalore,Night,Present,9.6,Yes,0,96,February,Friday
+1014,Yen,Johnston,2025-02-14,Sales,Sales Executive,Mumbai,Night,Present,8.5,No,0,92,February,Friday
+1015,Hong,Pham,2025-02-14,Sales,Sales Manager,Mumbai,Morning,Present,8.5,No,0,96,February,Friday
+1016,Linda,Bachiochi,2025-02-14,HR,Recruiter,Bangalore,Evening,Present,6.8,No,0,66,February,Friday
+1017,Lily,DiNocco,2025-02-14,Marketing,SEO Analyst,Pune,Evening,Present,9.4,Yes,0,67,February,Friday
+1018,Ned,Miller,2025-02-14,IT,Data Analyst,Bangalore,Night,Present,8.5,No,0,62,February,Friday
+1019,Shana,Petingill,2025-02-14,Marketing,Marketing Executive,Pune,Night,Present,6.1,No,0,62,February,Friday
+1020,Jennifer,Cloninger,2025-02-14,Marketing,Marketing Executive,Pune,Evening,Present,7.9,No,0,69,February,Friday
+1021,Elias,Robinson,2025-02-14,Finance,Financial Analyst,Pune,Night,Present,10.8,Yes,0,62,February,Friday
+1022,Libby,Fidelia,2025-02-14,IT,Data Analyst,Pune,Morning,Present,10.6,Yes,0,86,February,Friday
+1023,Catherine,Ybarra,2025-02-14,IT,Software Engineer,Bangalore,Morning,Present,7.2,No,0,80,February,Friday
+1024,Ashanti,Price,2025-02-14,Sales,Sales Manager,Pune,Night,Present,6.4,No,0,83,February,Friday
+1025,Makenna,Rojas,2025-02-14,Finance,Financial Analyst,Hyderabad,Morning,Present,9.4,Yes,0,63,February,Friday
+1026,Rory,Stone,2025-02-14,IT,Data Analyst,Pune,Night,Present,10,Yes,0,62,February,Friday
+1027,Ann,Montgomery,2025-02-14,Operations,Supervisor,Hyderabad,Night,Absent,0,No,1,4,February,Friday
+1028,Erin,Holder,2025-02-14,Finance,Financial Analyst,Pune,Morning,Present,10.3,Yes,0,79,February,Friday
+1029,Aubrey,Kim,2025-02-14,Operations,Supervisor,Mumbai,Morning,Present,8.8,No,0,60,February,Friday
+1030,Edward,Love,2025-02-14,HR,HR Executive,Pune,Night,Present,7.5,No,0,79,February,Friday
+1001,Paisley,Avery,2025-02-17,Marketing,Marketing Executive,Mumbai,Night,Present,7.2,No,0,83,February,Monday
+1002,Kaiden,Leblanc,2025-02-17,IT,Data Analyst,Pune,Morning,Present,8.5,No,0,72,February,Monday
+1003,Shania,Bauer,2025-02-17,Marketing,Marketing Executive,Mumbai,Night,Present,8.7,No,0,75,February,Monday
+1004,Danna,Hines,2025-02-17,Finance,Accountant,Mumbai,Morning,Present,10.7,Yes,0,61,February,Monday
+1005,Bennett,Bowen,2025-02-17,Sales,Sales Executive,Mumbai,Night,Present,7.7,No,0,60,February,Monday
+1006,Gianna,Lopez,2025-02-17,Sales,Sales Manager,Pune,Evening,Absent,0,No,1,0,February,Monday
+1007,Azaria,Young,2025-02-17,Operations,Supervisor,Mumbai,Morning,Present,7.9,No,0,79,February,Monday
+1008,Aydin,Bautista,2025-02-17,Marketing,SEO Analyst,Bangalore,Evening,Present,8.6,No,0,75,February,Monday
+1009,Antoine,Schaefer,2025-02-17,Sales,Sales Executive,Bangalore,Morning,Present,10.8,Yes,0,69,February,Monday
+1010,Milagros,Cobb,2025-02-17,HR,Recruiter,Mumbai,Evening,Present,6.5,No,0,74,February,Monday
+1011,Jean,Duffy,2025-02-17,IT,Software Engineer,Mumbai,Night,Present,8.6,No,0,83,February,Monday
+1012,Campbell,Doyle,2025-02-17,Finance,Accountant,Hyderabad,Morning,Present,9.7,Yes,0,97,February,Monday
+1013,Deven,Vincent,2025-02-17,Operations,Supervisor,Bangalore,Night,Present,6.7,No,0,85,February,Monday
+1014,Evangeline,Downs,2025-02-17,Sales,Sales Executive,Mumbai,Night,Present,8.8,No,0,87,February,Monday
+1015,Kaley,Ali,2025-02-17,Sales,Sales Manager,Mumbai,Morning,Present,6.7,No,0,78,February,Monday
+1016,Madeline,Bernard,2025-02-17,HR,Recruiter,Bangalore,Evening,Present,7.6,No,0,85,February,Monday
+1017,Alijah,Singh,2025-02-17,Marketing,SEO Analyst,Pune,Evening,Present,9.7,Yes,0,80,February,Monday
+1018,Ayla,Roberts,2025-02-17,IT,Data Analyst,Bangalore,Night,Present,7.2,No,0,72,February,Monday
+1019,Isai,Mcfarland,2025-02-17,Marketing,Marketing Executive,Pune,Night,Present,9.9,Yes,0,66,February,Monday
+1020,Brent,Dominguez,2025-02-17,Marketing,Marketing Executive,Pune,Evening,Present,6.8,No,0,89,February,Monday
+1021,Lorena,Graves,2025-02-17,Finance,Financial Analyst,Pune,Night,Present,6.6,No,0,82,February,Monday
+1022,Lucian,Mora,2025-02-17,IT,Data Analyst,Pune,Morning,Absent,0,No,1,13,February,Monday
+1023,Dangelo,Gould,2025-02-17,IT,Software Engineer,Bangalore,Morning,Present,8.3,No,0,67,February,Monday
+1024,Humberto,Horn,2025-02-17,Sales,Sales Manager,Pune,Night,Present,10,Yes,0,79,February,Monday
+1025,Miranda,Chavez,2025-02-17,Finance,Financial Analyst,Hyderabad,Morning,Present,9.5,Yes,0,62,February,Monday
+1026,Makena,Mcintosh,2025-02-17,IT,Data Analyst,Pune,Night,Present,10.3,Yes,0,69,February,Monday
+1027,Armani,Crawford,2025-02-17,Operations,Supervisor,Hyderabad,Night,Present,7.2,No,0,82,February,Monday
+1028,Eugene,Bird,2025-02-17,Finance,Financial Analyst,Pune,Morning,Present,6.2,No,0,79,February,Monday
+1029,Connor,Larsen,2025-02-17,Operations,Supervisor,Mumbai,Morning,Present,11,Yes,0,61,February,Monday
+1030,Harley,Mccullough,2025-02-17,HR,HR Executive,Pune,Night,Absent,0,No,1,28,February,Monday
+1001,Lucian,Montoya,2025-02-18,Marketing,Marketing Executive,Mumbai,Night,Present,8.8,No,0,66,February,Tuesday
+1002,Shiloh,Baird,2025-02-18,IT,Data Analyst,Pune,Morning,Present,10,Yes,0,68,February,Tuesday
+1003,Tara,Alvarado,2025-02-18,Marketing,Marketing Executive,Mumbai,Night,Present,6.3,No,0,74,February,Tuesday
+1004,Raina,Vaughan,2025-02-18,Finance,Accountant,Mumbai,Morning,Present,10.1,Yes,0,83,February,Tuesday
+1005,Sienna,Bullock,2025-02-18,Sales,Sales Executive,Mumbai,Night,Present,10.7,Yes,0,65,February,Tuesday
+1006,Tyrese,Goodman,2025-02-18,Sales,Sales Manager,Pune,Evening,Present,7.3,No,0,64,February,Tuesday
+1007,Giovanni,Landry,2025-02-18,Operations,Supervisor,Mumbai,Morning,Present,6.3,No,0,88,February,Tuesday
+1008,Javon,Moses,2025-02-18,Marketing,SEO Analyst,Bangalore,Evening,Present,6.5,No,0,81,February,Tuesday
+1009,Alonso,Williams,2025-02-18,Sales,Sales Executive,Bangalore,Morning,Present,10.7,Yes,0,63,February,Tuesday
+1010,Kamila,Rosales,2025-02-18,HR,Recruiter,Mumbai,Evening,Present,8.9,No,0,85,February,Tuesday
+1011,Jadiel,French,2025-02-18,IT,Software Engineer,Mumbai,Night,Present,7.9,No,0,87,February,Tuesday
+1012,Brennan,Jefferson,2025-02-18,Finance,Accountant,Hyderabad,Morning,Present,7.1,No,0,71,February,Tuesday
+1013,Noe,Glenn,2025-02-18,Operations,Supervisor,Bangalore,Night,Present,8.2,No,0,69,February,Tuesday
+1014,Vaughn,Kim,2025-02-18,Sales,Sales Executive,Mumbai,Night,Present,9.1,Yes,0,75,February,Tuesday
+1015,Anabel,Evans,2025-02-18,Sales,Sales Manager,Mumbai,Morning,Present,8.5,No,0,95,February,Tuesday
+1016,Elisabeth,Irwin,2025-02-18,HR,Recruiter,Bangalore,Evening,Present,6.4,No,0,84,February,Tuesday
+1017,Bo,Bradford,2025-02-18,Marketing,SEO Analyst,Pune,Evening,Present,7,No,0,93,February,Tuesday
+1018,Dustin,Beasley,2025-02-18,IT,Data Analyst,Bangalore,Night,Present,11,Yes,0,94,February,Tuesday
+1019,Dean,Winters,2025-02-18,Marketing,Marketing Executive,Pune,Night,Present,10.9,Yes,0,82,February,Tuesday
+1020,Chanel,Dougherty,2025-02-18,Marketing,Marketing Executive,Pune,Evening,Present,9.9,Yes,0,82,February,Tuesday
+1021,Phoebe,Dorsey,2025-02-18,Finance,Financial Analyst,Pune,Night,Absent,0,No,1,32,February,Tuesday
+1022,Coleman,Bridges,2025-02-18,IT,Data Analyst,Pune,Morning,Present,7.4,No,0,61,February,Tuesday
+1023,Juliet,Bautista,2025-02-18,IT,Software Engineer,Bangalore,Morning,Present,7.1,No,0,77,February,Tuesday
+1024,Julia,Lawrence,2025-02-18,Sales,Sales Manager,Pune,Night,Present,11,Yes,0,93,February,Tuesday
+1025,Kinley,Dean,2025-02-18,Finance,Financial Analyst,Hyderabad,Morning,Present,8.9,No,0,74,February,Tuesday
+1026,Karina,Mccarthy,2025-02-18,IT,Data Analyst,Pune,Night,Absent,0,No,1,6,February,Tuesday
+1027,Ruben,Kirby,2025-02-18,Operations,Supervisor,Hyderabad,Night,Present,7.2,No,0,94,February,Tuesday
+1028,Alexia,Hughes,2025-02-18,Finance,Financial Analyst,Pune,Morning,Present,10.6,Yes,0,63,February,Tuesday
+1029,Miles,Gill,2025-02-18,Operations,Supervisor,Mumbai,Morning,Present,10.7,Yes,0,96,February,Tuesday
+1030,Kaden,Woodard,2025-02-18,HR,HR Executive,Pune,Night,Present,10,Yes,0,82,February,Tuesday
+1001,Frida,Wilkins,2025-02-19,Marketing,Marketing Executive,Mumbai,Night,Absent,0,No,1,11,February,Wednesday
+1002,Kamron,Doyle,2025-02-19,IT,Data Analyst,Pune,Morning,Present,9,No,0,82,February,Wednesday
+1003,Blaine,Rose,2025-02-19,Marketing,Marketing Executive,Mumbai,Night,Absent,0,No,1,1,February,Wednesday
+1004,Elena,Gilmore,2025-02-19,Finance,Accountant,Mumbai,Morning,Present,7.8,No,0,96,February,Wednesday
+1005,Ashlynn,Moses,2025-02-19,Sales,Sales Executive,Mumbai,Night,Present,8.8,No,0,72,February,Wednesday
+1006,Esmeralda,Galvan,2025-02-19,Sales,Sales Manager,Pune,Evening,Present,10.1,Yes,0,91,February,Wednesday
+1007,Ignacio,Wiley,2025-02-19,Operations,Supervisor,Mumbai,Morning,Present,6.9,No,0,62,February,Wednesday
+1008,Lorena,Mahoney,2025-02-19,Marketing,SEO Analyst,Bangalore,Evening,Present,7.2,No,0,74,February,Wednesday
+1009,Krystal,Atkinson,2025-02-19,Sales,Sales Executive,Bangalore,Morning,Present,8.4,No,0,81,February,Wednesday
+1010,Soren,Merritt,2025-02-19,HR,Recruiter,Mumbai,Evening,Absent,0,No,1,12,February,Wednesday
+1011,Frida,Salazar,2025-02-19,IT,Software Engineer,Mumbai,Night,Present,7.7,No,0,71,February,Wednesday
+1012,Annie,Peters,2025-02-19,Finance,Accountant,Hyderabad,Morning,Absent,0,No,1,20,February,Wednesday
+1013,Zoie,Mercado,2025-02-19,Operations,Supervisor,Bangalore,Night,Present,6.7,No,0,69,February,Wednesday
+1014,Joanna,Arias,2025-02-19,Sales,Sales Executive,Mumbai,Night,Present,10.2,Yes,0,83,February,Wednesday
+1015,Tristian,Wilcox,2025-02-19,Sales,Sales Manager,Mumbai,Morning,Absent,0,No,1,23,February,Wednesday
+1016,Zoey,Spence,2025-02-19,HR,Recruiter,Bangalore,Evening,Present,9.3,Yes,0,97,February,Wednesday
+1017,Bradley,Barnes,2025-02-19,Marketing,SEO Analyst,Pune,Evening,Present,7.5,No,0,68,February,Wednesday
+1018,Juliana,Schroeder,2025-02-19,IT,Data Analyst,Bangalore,Night,Absent,0,No,1,27,February,Wednesday
+1019,Yasmin,Warren,2025-02-19,Marketing,Marketing Executive,Pune,Night,Present,10.8,Yes,0,80,February,Wednesday
+1020,Izabella,Barron,2025-02-19,Marketing,Marketing Executive,Pune,Evening,Present,10.8,Yes,0,99,February,Wednesday
+1021,Victoria,Soto,2025-02-19,Finance,Financial Analyst,Pune,Night,Present,7.1,No,0,97,February,Wednesday
+1022,Cody,Beard,2025-02-19,IT,Data Analyst,Pune,Morning,Present,7.9,No,0,78,February,Wednesday
+1023,Abigayle,Mccann,2025-02-19,IT,Software Engineer,Bangalore,Morning,Present,9.6,Yes,0,96,February,Wednesday
+1024,Brenden,Marks,2025-02-19,Sales,Sales Manager,Pune,Night,Present,11,Yes,0,96,February,Wednesday
+1025,Jaqueline,Gallagher,2025-02-19,Finance,Financial Analyst,Hyderabad,Morning,Present,9,No,0,99,February,Wednesday
+1026,Abagail,Banks,2025-02-19,IT,Data Analyst,Pune,Night,Present,8.8,No,0,91,February,Wednesday
+1027,Nickolas,Guzman,2025-02-19,Operations,Supervisor,Hyderabad,Night,Present,9.7,Yes,0,75,February,Wednesday
+1028,Guillermo,Rose,2025-02-19,Finance,Financial Analyst,Pune,Morning,Present,7.6,No,0,100,February,Wednesday
+1029,Moises,Brock,2025-02-19,Operations,Supervisor,Mumbai,Morning,Present,6.4,No,0,100,February,Wednesday
+1030,Hayden,Richmond,2025-02-19,HR,HR Executive,Pune,Night,Present,7.7,No,0,60,February,Wednesday
+1001,Evelin,Sellers,2025-02-20,Marketing,Marketing Executive,Mumbai,Night,Present,7.2,No,0,64,February,Thursday
+1002,Dereon,Hayes,2025-02-20,IT,Data Analyst,Pune,Morning,Present,9.9,Yes,0,60,February,Thursday
+1003,Marlee,Mathis,2025-02-20,Marketing,Marketing Executive,Mumbai,Night,Present,8.2,No,0,86,February,Thursday
+1004,Alice,House,2025-02-20,Finance,Accountant,Mumbai,Morning,Absent,0,No,1,26,February,Thursday
+1005,Jonathon,Thompson,2025-02-20,Sales,Sales Executive,Mumbai,Night,Present,7.9,No,0,94,February,Thursday
+1006,Kendal,Abbott,2025-02-20,Sales,Sales Manager,Pune,Evening,Present,10.1,Yes,0,96,February,Thursday
+1007,Holly,Taylor,2025-02-20,Operations,Supervisor,Mumbai,Morning,Present,9.4,Yes,0,70,February,Thursday
+1008,Hadassah,Blackburn,2025-02-20,Marketing,SEO Analyst,Bangalore,Evening,Present,10,Yes,0,62,February,Thursday
+1009,Shaylee,Hall,2025-02-20,Sales,Sales Executive,Bangalore,Morning,Present,7.6,No,0,66,February,Thursday
+1010,Richard,Nelson,2025-02-20,HR,Recruiter,Mumbai,Evening,Present,6.9,No,0,84,February,Thursday
+1011,Leyla,Davila,2025-02-20,IT,Software Engineer,Mumbai,Night,Present,6.4,No,0,65,February,Thursday
+1012,Kolten,Calhoun,2025-02-20,Finance,Accountant,Hyderabad,Morning,Present,10.9,Yes,0,90,February,Thursday
+1013,Camille,Livingston,2025-02-20,Operations,Supervisor,Bangalore,Night,Present,8.2,No,0,70,February,Thursday
+1014,Lilianna,Colon,2025-02-20,Sales,Sales Executive,Mumbai,Night,Present,8.2,No,0,63,February,Thursday
+1015,Chaim,Patrick,2025-02-20,Sales,Sales Manager,Mumbai,Morning,Present,7,No,0,72,February,Thursday
+1016,Amara,Castillo,2025-02-20,HR,Recruiter,Bangalore,Evening,Present,8.8,No,0,94,February,Thursday
+1017,Joel,Eaton,2025-02-20,Marketing,SEO Analyst,Pune,Evening,Present,7.4,No,0,75,February,Thursday
+1018,Priscilla,Walters,2025-02-20,IT,Data Analyst,Bangalore,Night,Present,8,No,0,95,February,Thursday
+1019,Nehemiah,Leach,2025-02-20,Marketing,Marketing Executive,Pune,Night,Present,6.8,No,0,83,February,Thursday
+1020,Ashtyn,Huynh,2025-02-20,Marketing,Marketing Executive,Pune,Evening,Present,6.4,No,0,100,February,Thursday
+1021,Tristen,Reed,2025-02-20,Finance,Financial Analyst,Pune,Night,Present,7,No,0,61,February,Thursday
+1022,Braedon,Chandler,2025-02-20,IT,Data Analyst,Pune,Morning,Present,9.2,Yes,0,65,February,Thursday
+1023,Nikolas,Hancock,2025-02-20,IT,Software Engineer,Bangalore,Morning,Present,6.6,No,0,85,February,Thursday
+1024,Demetrius,Sanders,2025-02-20,Sales,Sales Manager,Pune,Night,Present,10.5,Yes,0,76,February,Thursday
+1025,Tiana,Perry,2025-02-20,Finance,Financial Analyst,Hyderabad,Morning,Present,8.7,No,0,71,February,Thursday
+1026,Rene,Pena,2025-02-20,IT,Data Analyst,Pune,Night,Present,7.9,No,0,71,February,Thursday
+1027,Angelo,Fox,2025-02-20,Operations,Supervisor,Hyderabad,Night,Present,7.3,No,0,89,February,Thursday
+1028,Ernesto,Madden,2025-02-20,Finance,Financial Analyst,Pune,Morning,Present,10.2,Yes,0,96,February,Thursday
+1029,Amari,Christian,2025-02-20,Operations,Supervisor,Mumbai,Morning,Present,9.8,Yes,0,66,February,Thursday
+1030,Lilly,Turner,2025-02-20,HR,HR Executive,Pune,Night,Present,7.7,No,0,94,February,Thursday
+1001,Rayne,Simpson,2025-02-21,Marketing,Marketing Executive,Mumbai,Night,Present,9.8,Yes,0,74,February,Friday
+1002,Aaron,Tapia,2025-02-21,IT,Data Analyst,Pune,Morning,Present,10.2,Yes,0,93,February,Friday
+1003,Aimee,Santana,2025-02-21,Marketing,Marketing Executive,Mumbai,Night,Present,8.7,No,0,90,February,Friday
+1004,Raegan,Stanton,2025-02-21,Finance,Accountant,Mumbai,Morning,Present,7.2,No,0,79,February,Friday
+1005,Johan,Sosa,2025-02-21,Sales,Sales Executive,Mumbai,Night,Present,10.5,Yes,0,62,February,Friday
+1006,Stacy,Bonilla,2025-02-21,Sales,Sales Manager,Pune,Evening,Present,10.5,Yes,0,96,February,Friday
+1007,Valery,Holder,2025-02-21,Operations,Supervisor,Mumbai,Morning,Present,9.1,Yes,0,67,February,Friday
+1008,Skye,Cochran,2025-02-21,Marketing,SEO Analyst,Bangalore,Evening,Absent,0,No,1,28,February,Friday
+1009,Jerimiah,Mendez,2025-02-21,Sales,Sales Executive,Bangalore,Morning,Present,10.9,Yes,0,73,February,Friday
+1010,Madden,Lam,2025-02-21,HR,Recruiter,Mumbai,Evening,Present,6.6,No,0,87,February,Friday
+1011,Nicole,Stone,2025-02-21,IT,Software Engineer,Mumbai,Night,Present,9.4,Yes,0,72,February,Friday
+1012,Brice,Christian,2025-02-21,Finance,Accountant,Hyderabad,Morning,Absent,0,No,1,40,February,Friday
+1013,Sage,Potter,2025-02-21,Operations,Supervisor,Bangalore,Night,Present,9,No,0,80,February,Friday
+1014,Kyle,Peck,2025-02-21,Sales,Sales Executive,Mumbai,Night,Absent,0,No,1,4,February,Friday
+1015,Zaniyah,Roman,2025-02-21,Sales,Sales Manager,Mumbai,Morning,Present,8.8,No,0,95,February,Friday
+1016,Katie,Gutierrez,2025-02-21,HR,Recruiter,Bangalore,Evening,Present,7.4,No,0,89,February,Friday
+1017,Walker,Baird,2025-02-21,Marketing,SEO Analyst,Pune,Evening,Absent,0,No,1,0,February,Friday
+1018,Zackery,Sutton,2025-02-21,IT,Data Analyst,Bangalore,Night,Present,9.1,Yes,0,93,February,Friday
+1019,Hazel,Ponce,2025-02-21,Marketing,Marketing Executive,Pune,Night,Present,6.6,No,0,69,February,Friday
+1020,Joey,Alvarez,2025-02-21,Marketing,Marketing Executive,Pune,Evening,Present,8.9,No,0,66,February,Friday
+1021,Titus,Day,2025-02-21,Finance,Financial Analyst,Pune,Night,Absent,0,No,1,36,February,Friday
+1022,Bella,Norris,2025-02-21,IT,Data Analyst,Pune,Morning,Present,9.9,Yes,0,94,February,Friday
+1023,Braden,Ballard,2025-02-21,IT,Software Engineer,Bangalore,Morning,Present,10.4,Yes,0,76,February,Friday
+1024,Aron,Graham,2025-02-21,Sales,Sales Manager,Pune,Night,Present,8.4,No,0,98,February,Friday
+1025,Shamar,Cross,2025-02-21,Finance,Financial Analyst,Hyderabad,Morning,Present,6.9,No,0,85,February,Friday
+1026,Kailee,Harmon,2025-02-21,IT,Data Analyst,Pune,Night,Present,9,No,0,85,February,Friday
+1027,Alice,Kaufman,2025-02-21,Operations,Supervisor,Hyderabad,Night,Present,10.4,Yes,0,81,February,Friday
+1028,Cesar,House,2025-02-21,Finance,Financial Analyst,Pune,Morning,Present,6.2,No,0,90,February,Friday
+1029,Guillermo,Lynn,2025-02-21,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,23,February,Friday
+1030,Myles,Hart,2025-02-21,HR,HR Executive,Pune,Night,Present,10.1,Yes,0,79,February,Friday
+1001,Deborah,Kline,2025-02-24,Marketing,Marketing Executive,Mumbai,Night,Present,10.2,Yes,0,66,February,Monday
+1002,Patricia,Pruitt,2025-02-24,IT,Data Analyst,Pune,Morning,Absent,0,No,1,14,February,Monday
+1003,Alice,Craig,2025-02-24,Marketing,Marketing Executive,Mumbai,Night,Present,10.9,Yes,0,88,February,Monday
+1004,Mariana,Copeland,2025-02-24,Finance,Accountant,Mumbai,Morning,Present,7.6,No,0,86,February,Monday
+1005,Nick,Merritt,2025-02-24,Sales,Sales Executive,Mumbai,Night,Present,6.4,No,0,88,February,Monday
+1006,Chance,Warner,2025-02-24,Sales,Sales Manager,Pune,Evening,Present,10.1,Yes,0,91,February,Monday
+1007,Ryann,Tapia,2025-02-24,Operations,Supervisor,Mumbai,Morning,Present,10.3,Yes,0,63,February,Monday
+1008,Diego,Hays,2025-02-24,Marketing,SEO Analyst,Bangalore,Evening,Present,6.8,No,0,79,February,Monday
+1009,Gabriel,Adams,2025-02-24,Sales,Sales Executive,Bangalore,Morning,Present,8,No,0,93,February,Monday
+1010,Rohan,Mcdowell,2025-02-24,HR,Recruiter,Mumbai,Evening,Present,6.1,No,0,72,February,Monday
+1011,Sullivan,Whitehead,2025-02-24,IT,Software Engineer,Mumbai,Night,Present,7,No,0,63,February,Monday
+1012,Lilliana,Randolph,2025-02-24,Finance,Accountant,Hyderabad,Morning,Present,8.3,No,0,83,February,Monday
+1013,Presley,Salazar,2025-02-24,Operations,Supervisor,Bangalore,Night,Present,7.4,No,0,89,February,Monday
+1014,Lilianna,Lynn,2025-02-24,Sales,Sales Executive,Mumbai,Night,Present,9.2,Yes,0,67,February,Monday
+1015,Gerardo,Sampson,2025-02-24,Sales,Sales Manager,Mumbai,Morning,Present,7.2,No,0,91,February,Monday
+1016,Miguel,Kim,2025-02-24,HR,Recruiter,Bangalore,Evening,Present,6.9,No,0,90,February,Monday
+1017,Muhammad,Mcpherson,2025-02-24,Marketing,SEO Analyst,Pune,Evening,Present,7.7,No,0,70,February,Monday
+1018,Myles,Jensen,2025-02-24,IT,Data Analyst,Bangalore,Night,Present,7.3,No,0,65,February,Monday
+1019,Alessandro,Harris,2025-02-24,Marketing,Marketing Executive,Pune,Night,Present,7.9,No,0,70,February,Monday
+1020,Eugene,Reyes,2025-02-24,Marketing,Marketing Executive,Pune,Evening,Present,9.9,Yes,0,73,February,Monday
+1021,Shamar,Guzman,2025-02-24,Finance,Financial Analyst,Pune,Night,Present,9.2,Yes,0,73,February,Monday
+1022,Mohammed,Mcintyre,2025-02-24,IT,Data Analyst,Pune,Morning,Present,8,No,0,61,February,Monday
+1023,Travis,Morgan,2025-02-24,IT,Software Engineer,Bangalore,Morning,Present,10.8,Yes,0,60,February,Monday
+1024,Alessandro,Fuller,2025-02-24,Sales,Sales Manager,Pune,Night,Present,6.7,No,0,71,February,Monday
+1025,Kamden,Ochoa,2025-02-24,Finance,Financial Analyst,Hyderabad,Morning,Present,6,No,0,76,February,Monday
+1026,Charlee,Wiggins,2025-02-24,IT,Data Analyst,Pune,Night,Present,10.7,Yes,0,77,February,Monday
+1027,Natalia,Hamilton,2025-02-24,Operations,Supervisor,Hyderabad,Night,Present,7.9,No,0,82,February,Monday
+1028,Kierra,Boone,2025-02-24,Finance,Financial Analyst,Pune,Morning,Present,7.1,No,0,79,February,Monday
+1029,Charlie,Ramirez,2025-02-24,Operations,Supervisor,Mumbai,Morning,Present,10.1,Yes,0,85,February,Monday
+1030,Chris,Johnson,2025-02-24,HR,HR Executive,Pune,Night,Present,6,No,0,83,February,Monday
+1001,John,Bentley,2025-02-25,Marketing,Marketing Executive,Mumbai,Night,Present,9,No,0,78,February,Tuesday
+1002,Myla,Mcintyre,2025-02-25,IT,Data Analyst,Pune,Morning,Present,6.5,No,0,64,February,Tuesday
+1003,Demarcus,Ware,2025-02-25,Marketing,Marketing Executive,Mumbai,Night,Present,7.4,No,0,80,February,Tuesday
+1004,Devon,Daniels,2025-02-25,Finance,Accountant,Mumbai,Morning,Present,7.3,No,0,79,February,Tuesday
+1005,Odin,Heath,2025-02-25,Sales,Sales Executive,Mumbai,Night,Present,8.6,No,0,75,February,Tuesday
+1006,Bryanna,Mahoney,2025-02-25,Sales,Sales Manager,Pune,Evening,Present,10,Yes,0,98,February,Tuesday
+1007,Ashlynn,Thompson,2025-02-25,Operations,Supervisor,Mumbai,Morning,Present,7.6,No,0,68,February,Tuesday
+1008,Ansley,Duke,2025-02-25,Marketing,SEO Analyst,Bangalore,Evening,Present,9.3,Yes,0,78,February,Tuesday
+1009,Izaiah,Quinn,2025-02-25,Sales,Sales Executive,Bangalore,Morning,Present,8.1,No,0,84,February,Tuesday
+1010,Hillary,Clements,2025-02-25,HR,Recruiter,Mumbai,Evening,Present,8.9,No,0,96,February,Tuesday
+1011,Diana,Cameron,2025-02-25,IT,Software Engineer,Mumbai,Night,Present,7.7,No,0,74,February,Tuesday
+1012,Rhianna,Allison,2025-02-25,Finance,Accountant,Hyderabad,Morning,Present,9.2,Yes,0,90,February,Tuesday
+1013,Ramon,Watson,2025-02-25,Operations,Supervisor,Bangalore,Night,Absent,0,No,1,22,February,Tuesday
+1014,Raegan,Spence,2025-02-25,Sales,Sales Executive,Mumbai,Night,Present,10.2,Yes,0,95,February,Tuesday
+1015,Jacoby,Singleton,2025-02-25,Sales,Sales Manager,Mumbai,Morning,Present,6.5,No,0,68,February,Tuesday
+1016,Kara,Yates,2025-02-25,HR,Recruiter,Bangalore,Evening,Present,9.6,Yes,0,95,February,Tuesday
+1017,Beau,Barron,2025-02-25,Marketing,SEO Analyst,Pune,Evening,Present,6.9,No,0,81,February,Tuesday
+1018,Giovanna,Morton,2025-02-25,IT,Data Analyst,Bangalore,Night,Present,7.1,No,0,74,February,Tuesday
+1019,Braelyn,Dominguez,2025-02-25,Marketing,Marketing Executive,Pune,Night,Present,7.5,No,0,81,February,Tuesday
+1020,Rhett,Andrews,2025-02-25,Marketing,Marketing Executive,Pune,Evening,Present,8.9,No,0,89,February,Tuesday
+1021,Terrell,Crosby,2025-02-25,Finance,Financial Analyst,Pune,Night,Present,8.4,No,0,100,February,Tuesday
+1022,Corbin,Roberson,2025-02-25,IT,Data Analyst,Pune,Morning,Present,10.7,Yes,0,64,February,Tuesday
+1023,Micheal,Drake,2025-02-25,IT,Software Engineer,Bangalore,Morning,Present,7,No,0,67,February,Tuesday
+1024,Evie,Mclaughlin,2025-02-25,Sales,Sales Manager,Pune,Night,Present,7.9,No,0,79,February,Tuesday
+1025,Robert,Hubert,2025-02-25,Finance,Financial Analyst,Hyderabad,Morning,Present,10.4,Yes,0,69,February,Tuesday
+1026,Matthew,Westinghouse,2025-02-25,IT,Data Analyst,Pune,Night,Present,7,No,0,86,February,Tuesday
+1027,Jason,Smith,2025-02-25,Operations,Supervisor,Hyderabad,Night,Absent,0,No,1,29,February,Tuesday
+1028,Charlie,Wang,2025-02-25,Finance,Financial Analyst,Pune,Morning,Present,10.3,Yes,0,71,February,Tuesday
+1029,Kurt,Navathe,2025-02-25,Operations,Supervisor,Mumbai,Morning,Present,8.4,No,0,100,February,Tuesday
+1030,Katie,Roper,2025-02-25,HR,HR Executive,Pune,Night,Absent,0,No,1,20,February,Tuesday
+1001,Maggie,Rachael,2025-02-26,Marketing,Marketing Executive,Mumbai,Night,Present,6,No,0,77,February,Wednesday
+1002,Binh,Le,2025-02-26,IT,Data Analyst,Pune,Morning,Present,9.9,Yes,0,96,February,Wednesday
+1003,Lucia,Peterson,2025-02-26,Marketing,Marketing Executive,Mumbai,Night,Present,8.4,No,0,65,February,Wednesday
+1004,Nola,Moss,2025-02-26,Finance,Accountant,Mumbai,Morning,Present,8.2,No,0,87,February,Wednesday
+1005,Chance,Braun,2025-02-26,Sales,Sales Executive,Mumbai,Night,Present,10.8,Yes,0,84,February,Wednesday
+1006,Alma,Pennington,2025-02-26,Sales,Sales Manager,Pune,Evening,Present,8.7,No,0,83,February,Wednesday
+1007,Miley,French,2025-02-26,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,20,February,Wednesday
+1008,Kole,Levine,2025-02-26,Marketing,SEO Analyst,Bangalore,Evening,Present,8.7,No,0,61,February,Wednesday
+1009,Azul,Watkins,2025-02-26,Sales,Sales Executive,Bangalore,Morning,Present,9.1,Yes,0,75,February,Wednesday
+1010,Landen,Blanchard,2025-02-26,HR,Recruiter,Mumbai,Evening,Present,10.4,Yes,0,79,February,Wednesday
+1011,Leroy,Norman,2025-02-26,IT,Software Engineer,Mumbai,Night,Present,7.9,No,0,97,February,Wednesday
+1012,Nikhil,Pineda,2025-02-26,Finance,Accountant,Hyderabad,Morning,Present,6.3,No,0,62,February,Wednesday
+1013,Kadence,Simon,2025-02-26,Operations,Supervisor,Bangalore,Night,Present,7.5,No,0,93,February,Wednesday
+1014,Elliot,Phillips,2025-02-26,Sales,Sales Executive,Mumbai,Night,Present,7.7,No,0,68,February,Wednesday
+1015,Taniya,Daniels,2025-02-26,Sales,Sales Manager,Mumbai,Morning,Present,10.5,Yes,0,82,February,Wednesday
+1016,Julia,Jimenez,2025-02-26,HR,Recruiter,Bangalore,Evening,Present,6.8,No,0,85,February,Wednesday
+1017,Kamden,Paul,2025-02-26,Marketing,SEO Analyst,Pune,Evening,Present,7.1,No,0,68,February,Wednesday
+1018,Octavio,Hicks,2025-02-26,IT,Data Analyst,Bangalore,Night,Present,6.1,No,0,92,February,Wednesday
+1019,Jaidyn,Malone,2025-02-26,Marketing,Marketing Executive,Pune,Night,Present,7.8,No,0,62,February,Wednesday
+1020,Cora,Perez,2025-02-26,Marketing,Marketing Executive,Pune,Evening,Present,9.2,Yes,0,94,February,Wednesday
+1021,Isis,Ayala,2025-02-26,Finance,Financial Analyst,Pune,Night,Present,9,No,0,63,February,Wednesday
+1022,Charlee,Calhoun,2025-02-26,IT,Data Analyst,Pune,Morning,Present,9.3,Yes,0,61,February,Wednesday
+1023,Walter,Pruitt,2025-02-26,IT,Software Engineer,Bangalore,Morning,Present,6.6,No,0,88,February,Wednesday
+1024,Julie,Harrington,2025-02-26,Sales,Sales Manager,Pune,Night,Present,8.7,No,0,90,February,Wednesday
+1025,Amara,Wood,2025-02-26,Finance,Financial Analyst,Hyderabad,Morning,Present,7,No,0,100,February,Wednesday
+1026,Nevaeh,Ponce,2025-02-26,IT,Data Analyst,Pune,Night,Present,8.1,No,0,66,February,Wednesday
+1027,Greta,Fields,2025-02-26,Operations,Supervisor,Hyderabad,Night,Present,7.3,No,0,98,February,Wednesday
+1028,Zackery,Hess,2025-02-26,Finance,Financial Analyst,Pune,Morning,Present,8.1,No,0,66,February,Wednesday
+1029,Chloe,Gould,2025-02-26,Operations,Supervisor,Mumbai,Morning,Present,9.1,Yes,0,78,February,Wednesday
+1030,Elyse,Chandler,2025-02-26,HR,HR Executive,Pune,Night,Present,6.5,No,0,72,February,Wednesday
+1001,Isaias,Briggs,2025-02-27,Marketing,Marketing Executive,Mumbai,Night,Present,9.9,Yes,0,93,February,Thursday
+1002,Allison,Frank,2025-02-27,IT,Data Analyst,Pune,Morning,Absent,0,No,1,22,February,Thursday
+1003,Joaquin,Hahn,2025-02-27,Marketing,Marketing Executive,Mumbai,Night,Present,7.5,No,0,62,February,Thursday
+1004,Drake,Nicholson,2025-02-27,Finance,Accountant,Mumbai,Morning,Present,10.6,Yes,0,90,February,Thursday
+1005,Kenna,Porter,2025-02-27,Sales,Sales Executive,Mumbai,Night,Present,6,No,0,65,February,Thursday
+1006,Peter,Wong,2025-02-27,Sales,Sales Manager,Pune,Evening,Absent,0,No,1,36,February,Thursday
+1007,Fatima,Pennington,2025-02-27,Operations,Supervisor,Mumbai,Morning,Present,6.7,No,0,65,February,Thursday
+1008,Lainey,Ayers,2025-02-27,Marketing,SEO Analyst,Bangalore,Evening,Present,6.4,No,0,66,February,Thursday
+1009,Tania,Jennings,2025-02-27,Sales,Sales Executive,Bangalore,Morning,Absent,0,No,1,14,February,Thursday
+1010,Kara,Ferrell,2025-02-27,HR,Recruiter,Mumbai,Evening,Present,10.9,Yes,0,76,February,Thursday
+1011,George,Sheppard,2025-02-27,IT,Software Engineer,Mumbai,Night,Present,6.5,No,0,71,February,Thursday
+1012,Taniyah,Mcmillan,2025-02-27,Finance,Accountant,Hyderabad,Morning,Present,10.3,Yes,0,83,February,Thursday
+1013,Kole,Avila,2025-02-27,Operations,Supervisor,Bangalore,Night,Present,7.6,No,0,67,February,Thursday
+1014,Ernest,Munoz,2025-02-27,Sales,Sales Executive,Mumbai,Night,Present,9.8,Yes,0,62,February,Thursday
+1015,Rose,Jordan,2025-02-27,Sales,Sales Manager,Mumbai,Morning,Present,6.7,No,0,70,February,Thursday
+1016,Amaris,Torres,2025-02-27,HR,Recruiter,Bangalore,Evening,Present,10.5,Yes,0,99,February,Thursday
+1017,Titus,Lowe,2025-02-27,Marketing,SEO Analyst,Pune,Evening,Present,9.7,Yes,0,83,February,Thursday
+1018,Savanah,Prince,2025-02-27,IT,Data Analyst,Bangalore,Night,Present,6.9,No,0,85,February,Thursday
+1019,Dawson,Pollard,2025-02-27,Marketing,Marketing Executive,Pune,Night,Present,8.3,No,0,84,February,Thursday
+1020,Moises,Day,2025-02-27,Marketing,Marketing Executive,Pune,Evening,Present,8.4,No,0,86,February,Thursday
+1021,Sadie,Sheppard,2025-02-27,Finance,Financial Analyst,Pune,Night,Present,10,Yes,0,67,February,Thursday
+1022,Soren,Coleman,2025-02-27,IT,Data Analyst,Pune,Morning,Present,9.6,Yes,0,70,February,Thursday
+1023,Sage,Morris,2025-02-27,IT,Software Engineer,Bangalore,Morning,Present,10.6,Yes,0,90,February,Thursday
+1024,Lillian,Steele,2025-02-27,Sales,Sales Manager,Pune,Night,Present,9.4,Yes,0,71,February,Thursday
+1025,Deanna,Meza,2025-02-27,Finance,Financial Analyst,Hyderabad,Morning,Present,9.9,Yes,0,99,February,Thursday
+1026,Troy,Todd,2025-02-27,IT,Data Analyst,Pune,Night,Present,9.4,Yes,0,68,February,Thursday
+1027,Beckett,Shea,2025-02-27,Operations,Supervisor,Hyderabad,Night,Present,8.4,No,0,86,February,Thursday
+1028,Eve,Barker,2025-02-27,Finance,Financial Analyst,Pune,Morning,Present,6.3,No,0,80,February,Thursday
+1029,Lillie,Wilkerson,2025-02-27,Operations,Supervisor,Mumbai,Morning,Present,10.3,Yes,0,93,February,Thursday
+1030,Alexis,Harrell,2025-02-27,HR,HR Executive,Pune,Night,Present,8.9,No,0,96,February,Thursday
+1001,Mylee,Snow,2025-02-28,Marketing,Marketing Executive,Mumbai,Night,Present,10.8,Yes,0,81,February,Friday
+1002,Elsa,Mckenzie,2025-02-28,IT,Data Analyst,Pune,Morning,Present,9.4,Yes,0,99,February,Friday
+1003,Kolby,Reed,2025-02-28,Marketing,Marketing Executive,Mumbai,Night,Present,9.3,Yes,0,75,February,Friday
+1004,Kyler,Morales,2025-02-28,Finance,Accountant,Mumbai,Morning,Present,9.3,Yes,0,84,February,Friday
+1005,Jasiah,Walton,2025-02-28,Sales,Sales Executive,Mumbai,Night,Present,10.1,Yes,0,99,February,Friday
+1006,Urijah,Brandt,2025-02-28,Sales,Sales Manager,Pune,Evening,Present,9.2,Yes,0,70,February,Friday
+1007,Gianna,Pope,2025-02-28,Operations,Supervisor,Mumbai,Morning,Present,8.3,No,0,91,February,Friday
+1008,Malia,Reynolds,2025-02-28,Marketing,SEO Analyst,Bangalore,Evening,Present,6.4,No,0,91,February,Friday
+1009,Claire,Gordon,2025-02-28,Sales,Sales Executive,Bangalore,Morning,Present,7.7,No,0,77,February,Friday
+1010,Joshua,Hall,2025-02-28,HR,Recruiter,Mumbai,Evening,Present,7.1,No,0,84,February,Friday
+1011,Mattie,Peters,2025-02-28,IT,Software Engineer,Mumbai,Night,Present,7.2,No,0,89,February,Friday
+1012,Makai,Nolan,2025-02-28,Finance,Accountant,Hyderabad,Morning,Present,8.9,No,0,65,February,Friday
+1013,Trevon,Briggs,2025-02-28,Operations,Supervisor,Bangalore,Night,Present,8.2,No,0,67,February,Friday
+1014,Gretchen,Weeks,2025-02-28,Sales,Sales Executive,Mumbai,Night,Absent,0,No,1,1,February,Friday
+1015,Corey,Hurst,2025-02-28,Sales,Sales Manager,Mumbai,Morning,Present,8.1,No,0,95,February,Friday
+1016,Alison,Pugh,2025-02-28,HR,Recruiter,Bangalore,Evening,Present,10.1,Yes,0,98,February,Friday
+1017,Kadence,Sandoval,2025-02-28,Marketing,SEO Analyst,Pune,Evening,Absent,0,No,1,40,February,Friday
+1018,Mckenzie,Kim,2025-02-28,IT,Data Analyst,Bangalore,Night,Present,8.5,No,0,73,February,Friday
+1019,Randall,Miller,2025-02-28,Marketing,Marketing Executive,Pune,Night,Present,8.3,No,0,81,February,Friday
+1020,Lailah,Hughes,2025-02-28,Marketing,Marketing Executive,Pune,Evening,Present,6.3,No,0,74,February,Friday
+1021,Quentin,Calderon,2025-02-28,Finance,Financial Analyst,Pune,Night,Present,7.7,No,0,99,February,Friday
+1022,Molly,Fischer,2025-02-28,IT,Data Analyst,Pune,Morning,Present,9.6,Yes,0,83,February,Friday
+1023,Anaya,Stanton,2025-02-28,IT,Software Engineer,Bangalore,Morning,Present,6.6,No,0,74,February,Friday
+1024,Jaden,Houston,2025-02-28,Sales,Sales Manager,Pune,Night,Present,7.8,No,0,100,February,Friday
+1025,Lance,Bailey,2025-02-28,Finance,Financial Analyst,Hyderabad,Morning,Absent,0,No,1,18,February,Friday
+1026,Quintin,Hicks,2025-02-28,IT,Data Analyst,Pune,Night,Present,7.9,No,0,66,February,Friday
+1027,Mauricio,Meyers,2025-02-28,Operations,Supervisor,Hyderabad,Night,Present,6.8,No,0,68,February,Friday
+1028,Tess,Reilly,2025-02-28,Finance,Financial Analyst,Pune,Morning,Present,9.7,Yes,0,86,February,Friday
+1029,Reece,Callahan,2025-02-28,Operations,Supervisor,Mumbai,Morning,Present,9.1,Yes,0,72,February,Friday
+1030,Tyrell,Fuentes,2025-02-28,HR,HR Executive,Pune,Night,Present,10.3,Yes,0,73,February,Friday
+1001,Benjamin,Kaufman,2025-03-03,Marketing,Marketing Executive,Mumbai,Night,Present,9.9,Yes,0,81,March,Monday
+1002,Ayla,Mcgrath,2025-03-03,IT,Data Analyst,Pune,Morning,Present,8.1,No,0,100,March,Monday
+1003,Katelyn,Stevens,2025-03-03,Marketing,Marketing Executive,Mumbai,Night,Present,8.9,No,0,88,March,Monday
+1004,Jaiden,Christian,2025-03-03,Finance,Accountant,Mumbai,Morning,Present,8.9,No,0,92,March,Monday
+1005,Elliott,Odonnell,2025-03-03,Sales,Sales Executive,Mumbai,Night,Present,8.5,No,0,93,March,Monday
+1006,Ronnie,Dillon,2025-03-03,Sales,Sales Manager,Pune,Evening,Present,8.8,No,0,87,March,Monday
+1007,Gideon,Saunders,2025-03-03,Operations,Supervisor,Mumbai,Morning,Present,8.4,No,0,92,March,Monday
+1008,Valerie,Davis,2025-03-03,Marketing,SEO Analyst,Bangalore,Evening,Present,10.6,Yes,0,97,March,Monday
+1009,Jamarcus,Thomas,2025-03-03,Sales,Sales Executive,Bangalore,Morning,Present,10.1,Yes,0,66,March,Monday
+1010,Alden,Powers,2025-03-03,HR,Recruiter,Mumbai,Evening,Present,9,No,0,80,March,Monday
+1011,Haylie,Arnold,2025-03-03,IT,Software Engineer,Mumbai,Night,Present,7.9,No,0,98,March,Monday
+1012,James,Cockel,2025-03-03,Finance,Accountant,Hyderabad,Morning,Absent,0,No,1,15,March,Monday
+1013,Donna,Brill,2025-03-03,Operations,Supervisor,Bangalore,Night,Present,10.8,Yes,0,78,March,Monday
+1014,Kristen,Squatrito,2025-03-03,Sales,Sales Executive,Mumbai,Night,Present,6.7,No,0,86,March,Monday
+1015,Erasumus,Monkfish,2025-03-03,Sales,Sales Manager,Mumbai,Morning,Present,10.4,Yes,0,92,March,Monday
+1016,May,Roberson,2025-03-03,HR,Recruiter,Bangalore,Evening,Present,9.5,Yes,0,80,March,Monday
+1017,Shana,Maurice,2025-03-03,Marketing,SEO Analyst,Pune,Evening,Present,10.7,Yes,0,100,March,Monday
+1018,Raul,Garcia,2025-03-03,IT,Data Analyst,Bangalore,Night,Present,7,No,0,78,March,Monday
+1019,Rachael,Baczenski,2025-03-03,Marketing,Marketing Executive,Pune,Night,Present,10.6,Yes,0,68,March,Monday
+1020,Enrico,Langton,2025-03-03,Marketing,Marketing Executive,Pune,Evening,Absent,0,No,1,11,March,Monday
+1021,Colleen,Zima,2025-03-03,Finance,Financial Analyst,Pune,Night,Present,9.5,Yes,0,80,March,Monday
+1022,Phil,Close,2025-03-03,IT,Data Analyst,Pune,Morning,Present,9.8,Yes,0,95,March,Monday
+1023,Hang T,Wolk,2025-03-03,IT,Software Engineer,Bangalore,Morning,Present,8.9,No,0,86,March,Monday
+1024,Lei-Ming,Nguyen,2025-03-03,Sales,Sales Manager,Pune,Night,Present,10.5,Yes,0,94,March,Monday
+1025,Denisa S,Dobrin,2025-03-03,Finance,Financial Analyst,Hyderabad,Morning,Present,10.2,Yes,0,60,March,Monday
+1026,Maryellen,Jackson,2025-03-03,IT,Data Analyst,Pune,Night,Present,6.1,No,0,69,March,Monday
+1027,David,Gordon,2025-03-03,Operations,Supervisor,Hyderabad,Night,Present,6.3,No,0,77,March,Monday
+1028,Mei,Trang,2025-03-03,Finance,Financial Analyst,Pune,Morning,Present,6.8,No,0,78,March,Monday
+1029,Lindsey,Langford,2025-03-03,Operations,Supervisor,Mumbai,Morning,Present,6.7,No,0,63,March,Monday
+1030,Brad,Pitt,2025-03-03,HR,HR Executive,Pune,Night,Present,7.5,No,0,94,March,Monday
+1001,Susan,Good,2025-03-04,Marketing,Marketing Executive,Mumbai,Night,Present,10.1,Yes,0,66,March,Tuesday
+1002,Ashley,Rose,2025-03-04,IT,Data Analyst,Pune,Morning,Present,9.4,Yes,0,95,March,Tuesday
+1003,Kaeden,Gonzales,2025-03-04,Marketing,Marketing Executive,Mumbai,Night,Present,9.7,Yes,0,95,March,Tuesday
+1004,Alissa,Frey,2025-03-04,Finance,Accountant,Mumbai,Morning,Present,8.6,No,0,78,March,Tuesday
+1005,Presley,Steele,2025-03-04,Sales,Sales Executive,Mumbai,Night,Present,6.2,No,0,84,March,Tuesday
+1006,Boston,Avila,2025-03-04,Sales,Sales Manager,Pune,Evening,Present,10.8,Yes,0,80,March,Tuesday
+1007,Rodolfo,Michael,2025-03-04,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,3,March,Tuesday
+1008,Felix,Fritz,2025-03-04,Marketing,SEO Analyst,Bangalore,Evening,Present,7.3,No,0,99,March,Tuesday
+1009,Amira,Mcmillan,2025-03-04,Sales,Sales Executive,Bangalore,Morning,Present,10.3,Yes,0,88,March,Tuesday
+1010,Annabelle,Graham,2025-03-04,HR,Recruiter,Mumbai,Evening,Present,10.6,Yes,0,83,March,Tuesday
+1011,Leia,Mccann,2025-03-04,IT,Software Engineer,Mumbai,Night,Present,8.7,No,0,98,March,Tuesday
+1012,Henry,Gray,2025-03-04,Finance,Accountant,Hyderabad,Morning,Present,9.6,Yes,0,72,March,Tuesday
+1013,Jose,Houston,2025-03-04,Operations,Supervisor,Bangalore,Night,Present,6.9,No,0,64,March,Tuesday
+1014,Janessa,Mcconnell,2025-03-04,Sales,Sales Executive,Mumbai,Night,Present,6.9,No,0,92,March,Tuesday
+1015,Samson,Ellis,2025-03-04,Sales,Sales Manager,Mumbai,Morning,Present,6.2,No,0,77,March,Tuesday
+1016,Lauren,Kent,2025-03-04,HR,Recruiter,Bangalore,Evening,Present,6.7,No,0,97,March,Tuesday
+1017,Mckenzie,Mack,2025-03-04,Marketing,SEO Analyst,Pune,Evening,Present,6,No,0,89,March,Tuesday
+1018,Donavan,Chavez,2025-03-04,IT,Data Analyst,Bangalore,Night,Present,6.8,No,0,69,March,Tuesday
+1019,Haiden,Coffey,2025-03-04,Marketing,Marketing Executive,Pune,Night,Absent,0,No,1,38,March,Tuesday
+1020,Kasey,Alexander,2025-03-04,Marketing,Marketing Executive,Pune,Evening,Present,10.7,Yes,0,99,March,Tuesday
+1021,Kenneth,Peters,2025-03-04,Finance,Financial Analyst,Pune,Night,Present,7.5,No,0,96,March,Tuesday
+1022,Lucia,Hudson,2025-03-04,IT,Data Analyst,Pune,Morning,Present,6.4,No,0,80,March,Tuesday
+1023,Rashad,Randall,2025-03-04,IT,Software Engineer,Bangalore,Morning,Present,10.8,Yes,0,93,March,Tuesday
+1024,Hayley,York,2025-03-04,Sales,Sales Manager,Pune,Night,Present,8.5,No,0,86,March,Tuesday
+1025,Salma,Shepard,2025-03-04,Finance,Financial Analyst,Hyderabad,Morning,Present,8,No,0,82,March,Tuesday
+1026,Hallie,Thornton,2025-03-04,IT,Data Analyst,Pune,Night,Present,7.1,No,0,81,March,Tuesday
+1027,Tiana,Bishop,2025-03-04,Operations,Supervisor,Hyderabad,Night,Present,7.5,No,0,99,March,Tuesday
+1028,Regina,Garcia,2025-03-04,Finance,Financial Analyst,Pune,Morning,Present,11,Yes,0,60,March,Tuesday
+1029,Julie,Cochran,2025-03-04,Operations,Supervisor,Mumbai,Morning,Present,7.7,No,0,75,March,Tuesday
+1030,Yamilet,Pierce,2025-03-04,HR,HR Executive,Pune,Night,Absent,0,No,1,39,March,Tuesday
+1001,Amare,Hartman,2025-03-05,Marketing,Marketing Executive,Mumbai,Night,Absent,0,No,1,15,March,Wednesday
+1002,Cannon,Lee,2025-03-05,IT,Data Analyst,Pune,Morning,Absent,0,No,1,20,March,Wednesday
+1003,Yael,Hodge,2025-03-05,Marketing,Marketing Executive,Mumbai,Night,Present,10,Yes,0,67,March,Wednesday
+1004,Colton,Booker,2025-03-05,Finance,Accountant,Mumbai,Morning,Present,8.7,No,0,78,March,Wednesday
+1005,Abril,Cunningham,2025-03-05,Sales,Sales Executive,Mumbai,Night,Present,8.6,No,0,83,March,Wednesday
+1006,Braxton,House,2025-03-05,Sales,Sales Manager,Pune,Evening,Present,8.5,No,0,91,March,Wednesday
+1007,Destiney,Pearson,2025-03-05,Operations,Supervisor,Mumbai,Morning,Present,10.5,Yes,0,72,March,Wednesday
+1008,Trystan,Ramos,2025-03-05,Marketing,SEO Analyst,Bangalore,Evening,Present,6.4,No,0,66,March,Wednesday
+1009,Miley,Gutierrez,2025-03-05,Sales,Sales Executive,Bangalore,Morning,Present,10.8,Yes,0,94,March,Wednesday
+1010,Tara,Hoover,2025-03-05,HR,Recruiter,Mumbai,Evening,Present,9.1,Yes,0,73,March,Wednesday
+1011,Layla,Gutierrez,2025-03-05,IT,Software Engineer,Mumbai,Night,Present,9.9,Yes,0,87,March,Wednesday
+1012,Jakayla,Hall,2025-03-05,Finance,Accountant,Hyderabad,Morning,Present,7,No,0,87,March,Wednesday
+1013,Jayson,Ferguson,2025-03-05,Operations,Supervisor,Bangalore,Night,Present,10.7,Yes,0,69,March,Wednesday
+1014,Nick,Daniels,2025-03-05,Sales,Sales Executive,Mumbai,Night,Present,9.6,Yes,0,62,March,Wednesday
+1015,Marvin,Abbott,2025-03-05,Sales,Sales Manager,Mumbai,Morning,Present,6.3,No,0,76,March,Wednesday
+1016,Sawyer,Oliver,2025-03-05,HR,Recruiter,Bangalore,Evening,Present,8.9,No,0,74,March,Wednesday
+1017,Linda,Barajas,2025-03-05,Marketing,SEO Analyst,Pune,Evening,Absent,0,No,1,26,March,Wednesday
+1018,Chance,Blackwell,2025-03-05,IT,Data Analyst,Bangalore,Night,Present,9.2,Yes,0,87,March,Wednesday
+1019,Antonio,Mccoy,2025-03-05,Marketing,Marketing Executive,Pune,Night,Present,7.9,No,0,67,March,Wednesday
+1020,Emmett,Mercado,2025-03-05,Marketing,Marketing Executive,Pune,Evening,Present,9.2,Yes,0,99,March,Wednesday
+1021,Clara,Wheeler,2025-03-05,Finance,Financial Analyst,Pune,Night,Present,9.7,Yes,0,62,March,Wednesday
+1022,Kieran,Morse,2025-03-05,IT,Data Analyst,Pune,Morning,Present,6.4,No,0,92,March,Wednesday
+1023,Aliyah,Schmitt,2025-03-05,IT,Software Engineer,Bangalore,Morning,Present,9.9,Yes,0,79,March,Wednesday
+1024,Kyan,Morrison,2025-03-05,Sales,Sales Manager,Pune,Night,Present,7.4,No,0,88,March,Wednesday
+1025,Rayan,Stephenson,2025-03-05,Finance,Financial Analyst,Hyderabad,Morning,Present,10.1,Yes,0,61,March,Wednesday
+1026,Gael,Jacobs,2025-03-05,IT,Data Analyst,Pune,Night,Present,8.7,No,0,68,March,Wednesday
+1027,Stephany,Neal,2025-03-05,Operations,Supervisor,Hyderabad,Night,Present,10,Yes,0,94,March,Wednesday
+1028,Trevon,Deleon,2025-03-05,Finance,Financial Analyst,Pune,Morning,Present,9.2,Yes,0,79,March,Wednesday
+1029,Phoenix,Pitts,2025-03-05,Operations,Supervisor,Mumbai,Morning,Present,10.6,Yes,0,83,March,Wednesday
+1030,Nola,Gillespie,2025-03-05,HR,HR Executive,Pune,Night,Absent,0,No,1,0,March,Wednesday
+1001,Jeramiah,Schwartz,2025-03-06,Marketing,Marketing Executive,Mumbai,Night,Present,8.8,No,0,67,March,Thursday
+1002,Aaden,Mercer,2025-03-06,IT,Data Analyst,Pune,Morning,Present,8.9,No,0,85,March,Thursday
+1003,Nathalia,Good,2025-03-06,Marketing,Marketing Executive,Mumbai,Night,Present,10.7,Yes,0,79,March,Thursday
+1004,Zaria,Benton,2025-03-06,Finance,Accountant,Mumbai,Morning,Present,9.7,Yes,0,82,March,Thursday
+1005,Miley,Ortega,2025-03-06,Sales,Sales Executive,Mumbai,Night,Present,10.5,Yes,0,92,March,Thursday
+1006,Julia,Farmer,2025-03-06,Sales,Sales Manager,Pune,Evening,Present,6.9,No,0,99,March,Thursday
+1007,Valentin,Lam,2025-03-06,Operations,Supervisor,Mumbai,Morning,Present,7,No,0,71,March,Thursday
+1008,Darnell,Ritter,2025-03-06,Marketing,SEO Analyst,Bangalore,Evening,Present,8.8,No,0,63,March,Thursday
+1009,Kierra,Lozano,2025-03-06,Sales,Sales Executive,Bangalore,Morning,Present,10.7,Yes,0,95,March,Thursday
+1010,Jamari,Dunn,2025-03-06,HR,Recruiter,Mumbai,Evening,Present,8.7,No,0,78,March,Thursday
+1011,Zoey,Page,2025-03-06,IT,Software Engineer,Mumbai,Night,Present,7.3,No,0,72,March,Thursday
+1012,Kendra,Velez,2025-03-06,Finance,Accountant,Hyderabad,Morning,Present,8.4,No,0,81,March,Thursday
+1013,Alison,Fuller,2025-03-06,Operations,Supervisor,Bangalore,Night,Present,9.4,Yes,0,75,March,Thursday
+1014,Toby,Cooley,2025-03-06,Sales,Sales Executive,Mumbai,Night,Present,9.1,Yes,0,72,March,Thursday
+1015,Emilie,Hood,2025-03-06,Sales,Sales Manager,Mumbai,Morning,Present,8.3,No,0,99,March,Thursday
+1016,Cortez,Pena,2025-03-06,HR,Recruiter,Bangalore,Evening,Present,9.5,Yes,0,69,March,Thursday
+1017,Abbigail,Blanchard,2025-03-06,Marketing,SEO Analyst,Pune,Evening,Present,7.8,No,0,80,March,Thursday
+1018,Abby,Curtis,2025-03-06,IT,Data Analyst,Bangalore,Night,Absent,0,No,1,10,March,Thursday
+1019,Giana,Moore,2025-03-06,Marketing,Marketing Executive,Pune,Night,Present,7.2,No,0,74,March,Thursday
+1020,Giada,Santos,2025-03-06,Marketing,Marketing Executive,Pune,Evening,Present,9.2,Yes,0,77,March,Thursday
+1021,Jessie,Church,2025-03-06,Finance,Financial Analyst,Pune,Night,Present,6.7,No,0,81,March,Thursday
+1022,Kaylah,Ramos,2025-03-06,IT,Data Analyst,Pune,Morning,Present,8.3,No,0,82,March,Thursday
+1023,Camille,Fritz,2025-03-06,IT,Software Engineer,Bangalore,Morning,Present,8.4,No,0,66,March,Thursday
+1024,Deangelo,Murillo,2025-03-06,Sales,Sales Manager,Pune,Night,Present,9,No,0,77,March,Thursday
+1025,Emerson,Gallagher,2025-03-06,Finance,Financial Analyst,Hyderabad,Morning,Present,6.7,No,0,94,March,Thursday
+1026,April,Bentley,2025-03-06,IT,Data Analyst,Pune,Night,Present,9.7,Yes,0,100,March,Thursday
+1027,Ainsley,Booth,2025-03-06,Operations,Supervisor,Hyderabad,Night,Present,6.4,No,0,61,March,Thursday
+1028,Dereon,Huffman,2025-03-06,Finance,Financial Analyst,Pune,Morning,Present,9.2,Yes,0,97,March,Thursday
+1029,Colin,Cherry,2025-03-06,Operations,Supervisor,Mumbai,Morning,Present,9.8,Yes,0,73,March,Thursday
+1030,Karla,Hines,2025-03-06,HR,HR Executive,Pune,Night,Absent,0,No,1,35,March,Thursday
+1001,Colton,Decker,2025-03-07,Marketing,Marketing Executive,Mumbai,Night,Present,10.5,Yes,0,94,March,Friday
+1002,Jayleen,Tran,2025-03-07,IT,Data Analyst,Pune,Morning,Present,9.9,Yes,0,83,March,Friday
+1003,Aydin,Perry,2025-03-07,Marketing,Marketing Executive,Mumbai,Night,Present,10.5,Yes,0,97,March,Friday
+1004,Jenna,Casey,2025-03-07,Finance,Accountant,Mumbai,Morning,Present,7.5,No,0,89,March,Friday
+1005,Remington,Bullock,2025-03-07,Sales,Sales Executive,Mumbai,Night,Present,6.5,No,0,83,March,Friday
+1006,Delaney,Stewart,2025-03-07,Sales,Sales Manager,Pune,Evening,Present,9.3,Yes,0,99,March,Friday
+1007,Saige,Jones,2025-03-07,Operations,Supervisor,Mumbai,Morning,Present,9.8,Yes,0,68,March,Friday
+1008,Camryn,Fritz,2025-03-07,Marketing,SEO Analyst,Bangalore,Evening,Present,6.9,No,0,96,March,Friday
+1009,Amanda,Lambert,2025-03-07,Sales,Sales Executive,Bangalore,Morning,Present,10.8,Yes,0,90,March,Friday
+1010,Winston,Callahan,2025-03-07,HR,Recruiter,Mumbai,Evening,Absent,0,No,1,2,March,Friday
+1011,Maverick,Lang,2025-03-07,IT,Software Engineer,Mumbai,Night,Present,8.4,No,0,64,March,Friday
+1012,Harold,Reid,2025-03-07,Finance,Accountant,Hyderabad,Morning,Present,7.2,No,0,73,March,Friday
+1013,Cindy,York,2025-03-07,Operations,Supervisor,Bangalore,Night,Present,10,Yes,0,84,March,Friday
+1014,Breanna,Cardenas,2025-03-07,Sales,Sales Executive,Mumbai,Night,Present,8.3,No,0,62,March,Friday
+1015,Tripp,Blake,2025-03-07,Sales,Sales Manager,Mumbai,Morning,Present,9.2,Yes,0,66,March,Friday
+1016,Elaine,Moon,2025-03-07,HR,Recruiter,Bangalore,Evening,Present,8.6,No,0,77,March,Friday
+1017,Jaime,Morrow,2025-03-07,Marketing,SEO Analyst,Pune,Evening,Present,7.3,No,0,94,March,Friday
+1018,Leslie,Potts,2025-03-07,IT,Data Analyst,Bangalore,Night,Present,7.9,No,0,84,March,Friday
+1019,Keith,Haas,2025-03-07,Marketing,Marketing Executive,Pune,Night,Present,9.3,Yes,0,64,March,Friday
+1020,Matteo,Oneal,2025-03-07,Marketing,Marketing Executive,Pune,Evening,Present,7.9,No,0,74,March,Friday
+1021,Erik,Graham,2025-03-07,Finance,Financial Analyst,Pune,Night,Present,7.8,No,0,82,March,Friday
+1022,Lailah,Haney,2025-03-07,IT,Data Analyst,Pune,Morning,Present,8.4,No,0,98,March,Friday
+1023,Mohamed,Gay,2025-03-07,IT,Software Engineer,Bangalore,Morning,Present,10.4,Yes,0,88,March,Friday
+1024,Frankie,Banks,2025-03-07,Sales,Sales Manager,Pune,Night,Present,6.4,No,0,77,March,Friday
+1025,Lorelei,Glass,2025-03-07,Finance,Financial Analyst,Hyderabad,Morning,Present,6.9,No,0,83,March,Friday
+1026,Marie,Moyer,2025-03-07,IT,Data Analyst,Pune,Night,Present,10.1,Yes,0,74,March,Friday
+1027,Amari,Bowen,2025-03-07,Operations,Supervisor,Hyderabad,Night,Present,7.7,No,0,67,March,Friday
+1028,Prince,Dickerson,2025-03-07,Finance,Financial Analyst,Pune,Morning,Present,8.4,No,0,73,March,Friday
+1029,Lane,Church,2025-03-07,Operations,Supervisor,Mumbai,Morning,Present,9.2,Yes,0,86,March,Friday
+1030,Cassie,Nolan,2025-03-07,HR,HR Executive,Pune,Night,Present,6.2,No,0,96,March,Friday
+1001,Mauricio,Buchanan,2025-03-10,Marketing,Marketing Executive,Mumbai,Night,Present,6.7,No,0,92,March,Monday
+1002,Briana,Wang,2025-03-10,IT,Data Analyst,Pune,Morning,Present,8.9,No,0,63,March,Monday
+1003,Salma,Blackwell,2025-03-10,Marketing,Marketing Executive,Mumbai,Night,Present,10.6,Yes,0,93,March,Monday
+1004,Shelby,Frazier,2025-03-10,Finance,Accountant,Mumbai,Morning,Absent,0,No,1,38,March,Monday
+1005,Lindsay,Becker,2025-03-10,Sales,Sales Executive,Mumbai,Night,Absent,0,No,1,40,March,Monday
+1006,Reyna,Good,2025-03-10,Sales,Sales Manager,Pune,Evening,Present,9.6,Yes,0,78,March,Monday
+1007,Nathalie,Rivera,2025-03-10,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,13,March,Monday
+1008,Saniyah,Schroeder,2025-03-10,Marketing,SEO Analyst,Bangalore,Evening,Present,11,Yes,0,90,March,Monday
+1009,Taylor,Mann,2025-03-10,Sales,Sales Executive,Bangalore,Morning,Present,10.2,Yes,0,98,March,Monday
+1010,Rylee,Stevenson,2025-03-10,HR,Recruiter,Mumbai,Evening,Present,8.9,No,0,71,March,Monday
+1011,Waylon,Pennington,2025-03-10,IT,Software Engineer,Mumbai,Night,Present,8.6,No,0,70,March,Monday
+1012,Kobe,Crosby,2025-03-10,Finance,Accountant,Hyderabad,Morning,Present,7.7,No,0,89,March,Monday
+1013,Carmen,Davidson,2025-03-10,Operations,Supervisor,Bangalore,Night,Present,6.3,No,0,84,March,Monday
+1014,Sidney,Moran,2025-03-10,Sales,Sales Executive,Mumbai,Night,Present,6.5,No,0,72,March,Monday
+1015,Alena,Bonilla,2025-03-10,Sales,Sales Manager,Mumbai,Morning,Present,10.5,Yes,0,86,March,Monday
+1016,Baron,Luna,2025-03-10,HR,Recruiter,Bangalore,Evening,Present,9,No,0,71,March,Monday
+1017,Giselle,Butler,2025-03-10,Marketing,SEO Analyst,Pune,Evening,Present,9.1,Yes,0,62,March,Monday
+1018,Sophie,Horne,2025-03-10,IT,Data Analyst,Bangalore,Night,Present,8.7,No,0,67,March,Monday
+1019,Jabari,Guerrero,2025-03-10,Marketing,Marketing Executive,Pune,Night,Present,9.3,Yes,0,98,March,Monday
+1020,Ahmed,Montgomery,2025-03-10,Marketing,Marketing Executive,Pune,Evening,Present,6,No,0,87,March,Monday
+1021,Esther,Spears,2025-03-10,Finance,Financial Analyst,Pune,Night,Present,7.9,No,0,62,March,Monday
+1022,Darian,Wall,2025-03-10,IT,Data Analyst,Pune,Morning,Present,8.1,No,0,90,March,Monday
+1023,Kaleb,Cole,2025-03-10,IT,Software Engineer,Bangalore,Morning,Present,7.9,No,0,97,March,Monday
+1024,Anthony,Terrell,2025-03-10,Sales,Sales Manager,Pune,Night,Present,10.5,Yes,0,96,March,Monday
+1025,William,Douglas,2025-03-10,Finance,Financial Analyst,Hyderabad,Morning,Present,6.7,No,0,90,March,Monday
+1026,Saniya,Buck,2025-03-10,IT,Data Analyst,Pune,Night,Present,10.6,Yes,0,65,March,Monday
+1027,Kristopher,Owen,2025-03-10,Operations,Supervisor,Hyderabad,Night,Present,10.4,Yes,0,86,March,Monday
+1028,Hadley,Tapia,2025-03-10,Finance,Financial Analyst,Pune,Morning,Present,6,No,0,60,March,Monday
+1029,Lillie,Bush,2025-03-10,Operations,Supervisor,Mumbai,Morning,Present,6.6,No,0,60,March,Monday
+1030,Lamont,Cook,2025-03-10,HR,HR Executive,Pune,Night,Present,7,No,0,80,March,Monday
+1001,Danna,Rollins,2025-03-11,Marketing,Marketing Executive,Mumbai,Night,Present,6.5,No,0,87,March,Tuesday
+1002,Shaun,Velazquez,2025-03-11,IT,Data Analyst,Pune,Morning,Present,7.3,No,0,94,March,Tuesday
+1003,Kolton,Duarte,2025-03-11,Marketing,Marketing Executive,Mumbai,Night,Present,7.8,No,0,77,March,Tuesday
+1004,Jonas,Braun,2025-03-11,Finance,Accountant,Mumbai,Morning,Absent,0,No,1,25,March,Tuesday
+1005,Meadow,Howe,2025-03-11,Sales,Sales Executive,Mumbai,Night,Present,8.1,No,0,95,March,Tuesday
+1006,Sarahi,Raymond,2025-03-11,Sales,Sales Manager,Pune,Evening,Present,7.9,No,0,95,March,Tuesday
+1007,Taylor,Wiggins,2025-03-11,Operations,Supervisor,Mumbai,Morning,Present,10.9,Yes,0,96,March,Tuesday
+1008,Ezra,Zhang,2025-03-11,Marketing,SEO Analyst,Bangalore,Evening,Present,9.5,Yes,0,68,March,Tuesday
+1009,Sonia,Chung,2025-03-11,Sales,Sales Executive,Bangalore,Morning,Present,9.3,Yes,0,74,March,Tuesday
+1010,Bryce,Mills,2025-03-11,HR,Recruiter,Mumbai,Evening,Present,9.5,Yes,0,70,March,Tuesday
+1011,Wade,Wiggins,2025-03-11,IT,Software Engineer,Mumbai,Night,Present,8.5,No,0,81,March,Tuesday
+1012,Selina,Gonzalez,2025-03-11,Finance,Accountant,Hyderabad,Morning,Present,9.1,Yes,0,63,March,Tuesday
+1013,Tyree,Parsons,2025-03-11,Operations,Supervisor,Bangalore,Night,Present,10.8,Yes,0,60,March,Tuesday
+1014,Adrian,Murray,2025-03-11,Sales,Sales Executive,Mumbai,Night,Present,10.1,Yes,0,90,March,Tuesday
+1015,Kael,Fisher,2025-03-11,Sales,Sales Manager,Mumbai,Morning,Absent,0,No,1,27,March,Tuesday
+1016,Erica,French,2025-03-11,HR,Recruiter,Bangalore,Evening,Present,7.3,No,0,83,March,Tuesday
+1017,Damaris,Oneal,2025-03-11,Marketing,SEO Analyst,Pune,Evening,Present,6.2,No,0,84,March,Tuesday
+1018,Rebecca,Craig,2025-03-11,IT,Data Analyst,Bangalore,Night,Absent,0,No,1,25,March,Tuesday
+1019,Carley,Waters,2025-03-11,Marketing,Marketing Executive,Pune,Night,Present,8.6,No,0,98,March,Tuesday
+1020,Kadyn,Harrison,2025-03-11,Marketing,Marketing Executive,Pune,Evening,Present,9.9,Yes,0,71,March,Tuesday
+1021,Megan,Huang,2025-03-11,Finance,Financial Analyst,Pune,Night,Present,8.2,No,0,72,March,Tuesday
+1022,Callum,Blair,2025-03-11,IT,Data Analyst,Pune,Morning,Present,10.7,Yes,0,93,March,Tuesday
+1023,Emilie,Donaldson,2025-03-11,IT,Software Engineer,Bangalore,Morning,Present,6.2,No,0,98,March,Tuesday
+1024,Darius,Duke,2025-03-11,Sales,Sales Manager,Pune,Night,Present,9.5,Yes,0,99,March,Tuesday
+1025,Kenya,Decker,2025-03-11,Finance,Financial Analyst,Hyderabad,Morning,Present,6.2,No,0,75,March,Tuesday
+1026,Tyrese,Sloan,2025-03-11,IT,Data Analyst,Pune,Night,Present,10.9,Yes,0,65,March,Tuesday
+1027,Giana,Roach,2025-03-11,Operations,Supervisor,Hyderabad,Night,Absent,0,No,1,25,March,Tuesday
+1028,Teagan,Swanson,2025-03-11,Finance,Financial Analyst,Pune,Morning,Present,8,No,0,97,March,Tuesday
+1029,Jerome,Fischer,2025-03-11,Operations,Supervisor,Mumbai,Morning,Present,6.1,No,0,64,March,Tuesday
+1030,Grayson,Preston,2025-03-11,HR,HR Executive,Pune,Night,Absent,0,No,1,35,March,Tuesday
+1001,Turner,Bradley,2025-03-12,Marketing,Marketing Executive,Mumbai,Night,Present,10.1,Yes,0,97,March,Wednesday
+1002,Elvis,Daniels,2025-03-12,IT,Data Analyst,Pune,Morning,Present,10.8,Yes,0,77,March,Wednesday
+1003,Rose,Travis,2025-03-12,Marketing,Marketing Executive,Mumbai,Night,Present,10.8,Yes,0,89,March,Wednesday
+1004,Frank,Williams,2025-03-12,Finance,Accountant,Mumbai,Morning,Absent,0,No,1,36,March,Wednesday
+1005,Yurem,Donovan,2025-03-12,Sales,Sales Executive,Mumbai,Night,Present,6.9,No,0,92,March,Wednesday
+1006,John,Smith,2025-03-12,Sales,Sales Manager,Pune,Evening,Present,6.4,No,0,78,March,Wednesday
+1007,Lynn,Daneault,2025-03-12,Operations,Supervisor,Mumbai,Morning,Present,6.6,No,0,92,March,Wednesday
+1008,Donysha,Kampew,2025-03-12,Marketing,SEO Analyst,Bangalore,Evening,Absent,0,No,1,34,March,Wednesday
+1009,Jordin,Lozano,2025-03-12,Sales,Sales Executive,Bangalore,Morning,Present,8.9,No,0,88,March,Wednesday
+1010,Ronald,Gross,2025-03-12,HR,Recruiter,Mumbai,Evening,Absent,0,No,1,36,March,Wednesday
+1011,Maryjane,Choi,2025-03-12,IT,Software Engineer,Mumbai,Night,Present,7.2,No,0,81,March,Wednesday
+1012,Madalynn,Yates,2025-03-12,Finance,Accountant,Hyderabad,Morning,Absent,0,No,1,29,March,Wednesday
+1013,Angelina,Peck,2025-03-12,Operations,Supervisor,Bangalore,Night,Present,10.5,Yes,0,61,March,Wednesday
+1014,Dario,Shaw,2025-03-12,Sales,Sales Executive,Mumbai,Night,Present,7.3,No,0,84,March,Wednesday
+1015,Deven,Frazier,2025-03-12,Sales,Sales Manager,Mumbai,Morning,Present,11,Yes,0,74,March,Wednesday
+1016,Jett,Kent,2025-03-12,HR,Recruiter,Bangalore,Evening,Present,8.1,No,0,82,March,Wednesday
+1017,Zander,Aguilar,2025-03-12,Marketing,SEO Analyst,Pune,Evening,Present,6,No,0,76,March,Wednesday
+1018,Alessandro,Chavez,2025-03-12,IT,Data Analyst,Bangalore,Night,Present,6.5,No,0,81,March,Wednesday
+1019,Jaxson,Brady,2025-03-12,Marketing,Marketing Executive,Pune,Night,Present,10.7,Yes,0,90,March,Wednesday
+1020,Giovanni,Whitaker,2025-03-12,Marketing,Marketing Executive,Pune,Evening,Present,7.1,No,0,96,March,Wednesday
+1021,Karen,Goodman,2025-03-12,Finance,Financial Analyst,Pune,Night,Present,10.7,Yes,0,72,March,Wednesday
+1022,Skyla,Lambert,2025-03-12,IT,Data Analyst,Pune,Morning,Present,7,No,0,75,March,Wednesday
+1023,Ashlynn,Duffy,2025-03-12,IT,Software Engineer,Bangalore,Morning,Present,7,No,0,72,March,Wednesday
+1024,Lilliana,Walker,2025-03-12,Sales,Sales Manager,Pune,Night,Present,10.2,Yes,0,82,March,Wednesday
+1025,Lindsay,Copeland,2025-03-12,Finance,Financial Analyst,Hyderabad,Morning,Present,6.5,No,0,65,March,Wednesday
+1026,Kristin,Mccarty,2025-03-12,IT,Data Analyst,Pune,Night,Present,9.3,Yes,0,99,March,Wednesday
+1027,Barbara,Sutwell,2025-03-12,Operations,Supervisor,Hyderabad,Night,Present,10.3,Yes,0,62,March,Wednesday
+1028,Lenora,Tejeda,2025-03-12,Finance,Financial Analyst,Pune,Morning,Present,7.9,No,0,80,March,Wednesday
+1029,Ludwick,Harrell,2025-03-12,Operations,Supervisor,Mumbai,Morning,Present,10.9,Yes,0,96,March,Wednesday
+1030,Courtney,Beatrice,2025-03-12,HR,HR Executive,Pune,Night,Present,8.5,No,0,92,March,Wednesday
+1001,Melisa,Gerke,2025-03-13,Marketing,Marketing Executive,Mumbai,Night,Present,7.1,No,0,96,March,Thursday
+1002,Lin,Chan,2025-03-13,IT,Data Analyst,Pune,Morning,Present,8.6,No,0,87,March,Thursday
+1003,Kamrin,Sander,2025-03-13,Marketing,Marketing Executive,Mumbai,Night,Present,8.7,No,0,92,March,Thursday
+1004,Thomas,Rhoads,2025-03-13,Finance,Accountant,Mumbai,Morning,Present,10.3,Yes,0,71,March,Thursday
+1005,Nina,Panjwani,2025-03-13,Sales,Sales Executive,Mumbai,Night,Present,6.6,No,0,93,March,Thursday
+1006,Megan,Faller,2025-03-13,Sales,Sales Manager,Pune,Evening,Present,9.4,Yes,0,60,March,Thursday
+1007,Judy,Jung,2025-03-13,Operations,Supervisor,Mumbai,Morning,Present,7.9,No,0,66,March,Thursday
+1008,April,Evensen,2025-03-13,Marketing,SEO Analyst,Bangalore,Evening,Present,9.1,Yes,0,76,March,Thursday
+1009,Julissa,Hunts,2025-03-13,Sales,Sales Executive,Bangalore,Morning,Present,7.3,No,0,77,March,Thursday
+1010,Kristie,Nowlan,2025-03-13,HR,Recruiter,Mumbai,Evening,Present,9.1,Yes,0,83,March,Thursday
+1011,Dawn,Motlagh,2025-03-13,IT,Software Engineer,Mumbai,Night,Present,8.1,No,0,86,March,Thursday
+1012,Theresa,Wallace,2025-03-13,Finance,Accountant,Hyderabad,Morning,Present,7.9,No,0,85,March,Thursday
+1013,Allison,Lydon,2025-03-13,Operations,Supervisor,Bangalore,Night,Present,6.9,No,0,68,March,Thursday
+1014,Trina,Alagbe,2025-03-13,Sales,Sales Executive,Mumbai,Night,Absent,0,No,1,14,March,Thursday
+1015,Betsy,Bondwell,2025-03-13,Sales,Sales Manager,Mumbai,Morning,Present,9.6,Yes,0,75,March,Thursday
+1016,Joe,Smith,2025-03-13,HR,Recruiter,Bangalore,Evening,Present,10.3,Yes,0,72,March,Thursday
+1017,Lisa,Lunquist,2025-03-13,Marketing,SEO Analyst,Pune,Evening,Present,10.8,Yes,0,69,March,Thursday
+1018,Jene'ya,Darson,2025-03-13,IT,Data Analyst,Bangalore,Night,Present,6,No,0,86,March,Thursday
+1019,Hunter,Cannon,2025-03-13,Marketing,Marketing Executive,Pune,Night,Present,11,Yes,0,100,March,Thursday
+1020,Jon,Lynn,2025-03-13,Marketing,Marketing Executive,Pune,Evening,Present,9.6,Yes,0,91,March,Thursday
+1021,Paxton,Clarke,2025-03-13,Finance,Financial Analyst,Pune,Night,Present,8.8,No,0,96,March,Thursday
+1022,Lillian,Hines,2025-03-13,IT,Data Analyst,Pune,Morning,Present,6.5,No,0,70,March,Thursday
+1023,Liam,Snow,2025-03-13,IT,Software Engineer,Bangalore,Morning,Present,10.1,Yes,0,90,March,Thursday
+1024,Arianna,Horton,2025-03-13,Sales,Sales Manager,Pune,Night,Present,6.5,No,0,81,March,Thursday
+1025,Ayanna,Short,2025-03-13,Finance,Financial Analyst,Hyderabad,Morning,Present,7.8,No,0,95,March,Thursday
+1026,Steve,Charles,2025-03-13,IT,Data Analyst,Pune,Night,Absent,0,No,1,16,March,Thursday
+1027,Ricardo,Bruce,2025-03-13,Operations,Supervisor,Hyderabad,Night,Present,8.1,No,0,82,March,Thursday
+1028,Laura,Gutierrez,2025-03-13,Finance,Financial Analyst,Pune,Morning,Present,10.8,Yes,0,72,March,Thursday
+1029,Braxton,Rojas,2025-03-13,Operations,Supervisor,Mumbai,Morning,Present,9.2,Yes,0,94,March,Thursday
+1030,Sage,Mercer,2025-03-13,HR,HR Executive,Pune,Night,Present,9.9,Yes,0,82,March,Thursday
+1001,Chase,Horn,2025-03-14,Marketing,Marketing Executive,Mumbai,Night,Present,8.6,No,0,88,March,Friday
+1002,Juliana,Dyer,2025-03-14,IT,Data Analyst,Pune,Morning,Present,7.9,No,0,78,March,Friday
+1003,Alec,Stephens,2025-03-14,Marketing,Marketing Executive,Mumbai,Night,Present,10.8,Yes,0,70,March,Friday
+1004,Adriana,Weber,2025-03-14,Finance,Accountant,Mumbai,Morning,Present,10.6,Yes,0,86,March,Friday
+1005,Lola,Hensley,2025-03-14,Sales,Sales Executive,Mumbai,Night,Present,8.9,No,0,64,March,Friday
+1006,Shamar,Delgado,2025-03-14,Sales,Sales Manager,Pune,Evening,Present,7.7,No,0,80,March,Friday
+1007,Emmanuel,Huang,2025-03-14,Operations,Supervisor,Mumbai,Morning,Present,7.5,No,0,77,March,Friday
+1008,Brenna,Decker,2025-03-14,Marketing,SEO Analyst,Bangalore,Evening,Present,8,No,0,88,March,Friday
+1009,Averie,Wolfe,2025-03-14,Sales,Sales Executive,Bangalore,Morning,Present,10.7,Yes,0,97,March,Friday
+1010,Gaige,Marsh,2025-03-14,HR,Recruiter,Mumbai,Evening,Present,8.3,No,0,70,March,Friday
+1011,Karli,Ross,2025-03-14,IT,Software Engineer,Mumbai,Night,Present,6.1,No,0,75,March,Friday
+1012,Amiyah,Beasley,2025-03-14,Finance,Accountant,Hyderabad,Morning,Present,10.7,Yes,0,65,March,Friday
+1013,Kayla,Gibbs,2025-03-14,Operations,Supervisor,Bangalore,Night,Present,8,No,0,66,March,Friday
+1014,Jocelyn,Jackson,2025-03-14,Sales,Sales Executive,Mumbai,Night,Present,10.4,Yes,0,95,March,Friday
+1015,Gilbert,Newman,2025-03-14,Sales,Sales Manager,Mumbai,Morning,Present,9.9,Yes,0,93,March,Friday
+1016,Roberto,Rosales,2025-03-14,HR,Recruiter,Bangalore,Evening,Present,6.4,No,0,76,March,Friday
+1017,Justice,Rhodes,2025-03-14,Marketing,SEO Analyst,Pune,Evening,Present,6.4,No,0,84,March,Friday
+1018,Adyson,Esparza,2025-03-14,IT,Data Analyst,Bangalore,Night,Present,7.2,No,0,78,March,Friday
+1019,Laci,Baird,2025-03-14,Marketing,Marketing Executive,Pune,Night,Present,6.6,No,0,93,March,Friday
+1020,Samson,Meza,2025-03-14,Marketing,Marketing Executive,Pune,Evening,Present,6.1,No,0,82,March,Friday
+1021,Deacon,Bass,2025-03-14,Finance,Financial Analyst,Pune,Night,Present,7.6,No,0,90,March,Friday
+1022,Kaila,Johnston,2025-03-14,IT,Data Analyst,Pune,Morning,Present,10.4,Yes,0,77,March,Friday
+1023,Cayden,Maynard,2025-03-14,IT,Software Engineer,Bangalore,Morning,Present,6.7,No,0,94,March,Friday
+1024,Araceli,Mcguire,2025-03-14,Sales,Sales Manager,Pune,Night,Present,9,No,0,100,March,Friday
+1025,Naomi,Hardin,2025-03-14,Finance,Financial Analyst,Hyderabad,Morning,Present,10.4,Yes,0,87,March,Friday
+1026,Darnell,Eaton,2025-03-14,IT,Data Analyst,Pune,Night,Present,9.2,Yes,0,79,March,Friday
+1027,Zariah,Ritter,2025-03-14,Operations,Supervisor,Hyderabad,Night,Absent,0,No,1,30,March,Friday
+1028,Malaki,Richards,2025-03-14,Finance,Financial Analyst,Pune,Morning,Present,10,Yes,0,88,March,Friday
+1029,Markus,Robles,2025-03-14,Operations,Supervisor,Mumbai,Morning,Present,8.1,No,0,69,March,Friday
+1030,Angela,Kaufman,2025-03-14,HR,HR Executive,Pune,Night,Present,6,No,0,68,March,Friday
+1001,Shaniya,Wolfe,2025-03-17,Marketing,Marketing Executive,Mumbai,Night,Present,8.3,No,0,60,March,Monday
+1002,Anya,Morton,2025-03-17,IT,Data Analyst,Pune,Morning,Present,8.5,No,0,90,March,Monday
+1003,Emery,Peck,2025-03-17,Marketing,Marketing Executive,Mumbai,Night,Present,9.8,Yes,0,78,March,Monday
+1004,Angelique,Mathis,2025-03-17,Finance,Accountant,Mumbai,Morning,Present,10,Yes,0,95,March,Monday
+1005,Marlee,Woods,2025-03-17,Sales,Sales Executive,Mumbai,Night,Present,8.1,No,0,95,March,Monday
+1006,Jocelyn,Valentine,2025-03-17,Sales,Sales Manager,Pune,Evening,Present,7.2,No,0,84,March,Monday
+1007,Sophie,Moran,2025-03-17,Operations,Supervisor,Mumbai,Morning,Present,7.1,No,0,65,March,Monday
+1008,Yair,Snyder,2025-03-17,Marketing,SEO Analyst,Bangalore,Evening,Present,7.2,No,0,99,March,Monday
+1009,Shamar,Herman,2025-03-17,Sales,Sales Executive,Bangalore,Morning,Present,9.4,Yes,0,78,March,Monday
+1010,Ishaan,Schaefer,2025-03-17,HR,Recruiter,Mumbai,Evening,Present,8.7,No,0,77,March,Monday
+1011,Liam,Figueroa,2025-03-17,IT,Software Engineer,Mumbai,Night,Present,10.3,Yes,0,71,March,Monday
+1012,Linda,Combs,2025-03-17,Finance,Accountant,Hyderabad,Morning,Present,6.6,No,0,89,March,Monday
+1013,Marilyn,Moss,2025-03-17,Operations,Supervisor,Bangalore,Night,Present,7.4,No,0,99,March,Monday
+1014,Yuliana,Nelson,2025-03-17,Sales,Sales Executive,Mumbai,Night,Present,7.6,No,0,69,March,Monday
+1015,August,Wiley,2025-03-17,Sales,Sales Manager,Mumbai,Morning,Present,8.7,No,0,71,March,Monday
+1016,Lindsay,Pennington,2025-03-17,HR,Recruiter,Bangalore,Evening,Absent,0,No,1,18,March,Monday
+1017,Nico,Villarreal,2025-03-17,Marketing,SEO Analyst,Pune,Evening,Present,9.6,Yes,0,60,March,Monday
+1018,Jaliyah,Conway,2025-03-17,IT,Data Analyst,Bangalore,Night,Present,6.8,No,0,91,March,Monday
+1019,Raymond,Gillespie,2025-03-17,Marketing,Marketing Executive,Pune,Night,Present,8.1,No,0,91,March,Monday
+1020,Joey,Montes,2025-03-17,Marketing,Marketing Executive,Pune,Evening,Absent,0,No,1,29,March,Monday
+1021,Ian,Hester,2025-03-17,Finance,Financial Analyst,Pune,Night,Present,6.2,No,0,65,March,Monday
+1022,Weston,Rios,2025-03-17,IT,Data Analyst,Pune,Morning,Present,10.8,Yes,0,63,March,Monday
+1023,Carson,Pennington,2025-03-17,IT,Software Engineer,Bangalore,Morning,Present,8,No,0,94,March,Monday
+1024,Brynlee,Crawford,2025-03-17,Sales,Sales Manager,Pune,Night,Present,7,No,0,76,March,Monday
+1025,Sanai,Rose,2025-03-17,Finance,Financial Analyst,Hyderabad,Morning,Present,10.1,Yes,0,67,March,Monday
+1026,Luna,Arroyo,2025-03-17,IT,Data Analyst,Pune,Night,Absent,0,No,1,15,March,Monday
+1027,Lorelai,Hale,2025-03-17,Operations,Supervisor,Hyderabad,Night,Present,10.9,Yes,0,75,March,Monday
+1028,Darrell,Horne,2025-03-17,Finance,Financial Analyst,Pune,Morning,Present,6.2,No,0,89,March,Monday
+1029,Itzel,Nunez,2025-03-17,Operations,Supervisor,Mumbai,Morning,Present,6.5,No,0,73,March,Monday
+1030,Serena,Lutz,2025-03-17,HR,HR Executive,Pune,Night,Present,9.4,Yes,0,79,March,Monday
+1001,Gwendolyn,Gray,2025-03-18,Marketing,Marketing Executive,Mumbai,Night,Absent,0,No,1,10,March,Tuesday
+1002,Khalil,Lee,2025-03-18,IT,Data Analyst,Pune,Morning,Present,6.2,No,0,95,March,Tuesday
+1003,Corinne,Navarro,2025-03-18,Marketing,Marketing Executive,Mumbai,Night,Present,7.3,No,0,100,March,Tuesday
+1004,Meadow,Atkins,2025-03-18,Finance,Accountant,Mumbai,Morning,Present,7.8,No,0,63,March,Tuesday
+1005,Jaden,Charles,2025-03-18,Sales,Sales Executive,Mumbai,Night,Present,7.1,No,0,67,March,Tuesday
+1006,Blaine,Contreras,2025-03-18,Sales,Sales Manager,Pune,Evening,Present,8.2,No,0,60,March,Tuesday
+1007,Kolten,Kim,2025-03-18,Operations,Supervisor,Mumbai,Morning,Present,7.4,No,0,67,March,Tuesday
+1008,Erika,Mata,2025-03-18,Marketing,SEO Analyst,Bangalore,Evening,Present,7.2,No,0,62,March,Tuesday
+1009,Beau,Olsen,2025-03-18,Sales,Sales Executive,Bangalore,Morning,Present,9.5,Yes,0,98,March,Tuesday
+1010,Kelly,Ellis,2025-03-18,HR,Recruiter,Mumbai,Evening,Present,9.9,Yes,0,75,March,Tuesday
+1011,Nikhil,Rivas,2025-03-18,IT,Software Engineer,Mumbai,Night,Present,6.5,No,0,99,March,Tuesday
+1012,Brady,Boyd,2025-03-18,Finance,Accountant,Hyderabad,Morning,Present,10.8,Yes,0,100,March,Tuesday
+1013,Alfred,Manning,2025-03-18,Operations,Supervisor,Bangalore,Night,Present,7.8,No,0,69,March,Tuesday
+1014,Angelina,Russell,2025-03-18,Sales,Sales Executive,Mumbai,Night,Present,10,Yes,0,68,March,Tuesday
+1015,King,Garrison,2025-03-18,Sales,Sales Manager,Mumbai,Morning,Present,7.6,No,0,95,March,Tuesday
+1016,Kale,Middleton,2025-03-18,HR,Recruiter,Bangalore,Evening,Present,9.8,Yes,0,88,March,Tuesday
+1017,Kailyn,Montgomery,2025-03-18,Marketing,SEO Analyst,Pune,Evening,Present,6.1,No,0,84,March,Tuesday
+1018,Philip,Cobb,2025-03-18,IT,Data Analyst,Bangalore,Night,Present,6.7,No,0,62,March,Tuesday
+1019,Bria,Spence,2025-03-18,Marketing,Marketing Executive,Pune,Night,Present,8.2,No,0,78,March,Tuesday
+1020,Ellie,Holder,2025-03-18,Marketing,Marketing Executive,Pune,Evening,Present,8.5,No,0,96,March,Tuesday
+1021,Denzel,Clark,2025-03-18,Finance,Financial Analyst,Pune,Night,Present,7.7,No,0,89,March,Tuesday
+1022,Sidney,Lewis,2025-03-18,IT,Data Analyst,Pune,Morning,Present,10.2,Yes,0,95,March,Tuesday
+1023,Simon,Rivers,2025-03-18,IT,Software Engineer,Bangalore,Morning,Present,8.7,No,0,88,March,Tuesday
+1024,Branson,Schneider,2025-03-18,Sales,Sales Manager,Pune,Night,Present,7.3,No,0,83,March,Tuesday
+1025,Maren,Whitehead,2025-03-18,Finance,Financial Analyst,Hyderabad,Morning,Present,9.9,Yes,0,92,March,Tuesday
+1026,Gilbert,Hensley,2025-03-18,IT,Data Analyst,Pune,Night,Present,6.9,No,0,61,March,Tuesday
+1027,Armani,Barker,2025-03-18,Operations,Supervisor,Hyderabad,Night,Present,7.8,No,0,99,March,Tuesday
+1028,Tamia,Byrd,2025-03-18,Finance,Financial Analyst,Pune,Morning,Present,9.6,Yes,0,94,March,Tuesday
+1029,Oliver,Richardson,2025-03-18,Operations,Supervisor,Mumbai,Morning,Present,6.9,No,0,91,March,Tuesday
+1030,Nathalia,Larson,2025-03-18,HR,HR Executive,Pune,Night,Present,6.8,No,0,78,March,Tuesday
+1001,Laurel,Chan,2025-03-19,Marketing,Marketing Executive,Mumbai,Night,Present,9.2,Yes,0,67,March,Wednesday
+1002,Alejandra,Barnes,2025-03-19,IT,Data Analyst,Pune,Morning,Present,9.3,Yes,0,62,March,Wednesday
+1003,Emilio,Daniel,2025-03-19,Marketing,Marketing Executive,Mumbai,Night,Present,6.6,No,0,62,March,Wednesday
+1004,Ellie,Robbins,2025-03-19,Finance,Accountant,Mumbai,Morning,Present,8.4,No,0,66,March,Wednesday
+1005,Vicente,Hansen,2025-03-19,Sales,Sales Executive,Mumbai,Night,Present,9.2,Yes,0,84,March,Wednesday
+1006,Jordan,Kemp,2025-03-19,Sales,Sales Manager,Pune,Evening,Present,8.6,No,0,97,March,Wednesday
+1007,Edith,Richard,2025-03-19,Operations,Supervisor,Mumbai,Morning,Present,7.8,No,0,98,March,Wednesday
+1008,Dustin,Snow,2025-03-19,Marketing,SEO Analyst,Bangalore,Evening,Present,6.1,No,0,73,March,Wednesday
+1009,Layton,Goodwin,2025-03-19,Sales,Sales Executive,Bangalore,Morning,Present,10.6,Yes,0,65,March,Wednesday
+1010,Eliza,Munoz,2025-03-19,HR,Recruiter,Mumbai,Evening,Present,9.2,Yes,0,83,March,Wednesday
+1011,Arianna,Durham,2025-03-19,IT,Software Engineer,Mumbai,Night,Present,10.7,Yes,0,86,March,Wednesday
+1012,Lia,Orr,2025-03-19,Finance,Accountant,Hyderabad,Morning,Present,10,Yes,0,63,March,Wednesday
+1013,Ethan,Rhodes,2025-03-19,Operations,Supervisor,Bangalore,Night,Present,7.3,No,0,62,March,Wednesday
+1014,Alexis,Nielsen,2025-03-19,Sales,Sales Executive,Mumbai,Night,Present,10.2,Yes,0,64,March,Wednesday
+1015,Adalyn,Bass,2025-03-19,Sales,Sales Manager,Mumbai,Morning,Absent,0,No,1,33,March,Wednesday
+1016,Hadley,Benson,2025-03-19,HR,Recruiter,Bangalore,Evening,Present,9.6,Yes,0,94,March,Wednesday
+1017,Carlee,Lang,2025-03-19,Marketing,SEO Analyst,Pune,Evening,Present,7,No,0,75,March,Wednesday
+1018,Eli,Flores,2025-03-19,IT,Data Analyst,Bangalore,Night,Present,10.7,Yes,0,95,March,Wednesday
+1019,Lyric,Solomon,2025-03-19,Marketing,Marketing Executive,Pune,Night,Present,8.1,No,0,66,March,Wednesday
+1020,Jerome,Howard,2025-03-19,Marketing,Marketing Executive,Pune,Evening,Present,8.9,No,0,89,March,Wednesday
+1021,Parker,Fritz,2025-03-19,Finance,Financial Analyst,Pune,Night,Present,8.1,No,0,66,March,Wednesday
+1022,Phillip,Fuentes,2025-03-19,IT,Data Analyst,Pune,Morning,Present,6.9,No,0,85,March,Wednesday
+1023,Drake,Wiggins,2025-03-19,IT,Software Engineer,Bangalore,Morning,Present,9.3,Yes,0,94,March,Wednesday
+1024,Lucy,Santos,2025-03-19,Sales,Sales Manager,Pune,Night,Absent,0,No,1,28,March,Wednesday
+1025,Justice,Curry,2025-03-19,Finance,Financial Analyst,Hyderabad,Morning,Absent,0,No,1,20,March,Wednesday
+1026,Valeria,Zavala,2025-03-19,IT,Data Analyst,Pune,Night,Present,11,Yes,0,83,March,Wednesday
+1027,Nola,Sellers,2025-03-19,Operations,Supervisor,Hyderabad,Night,Present,9.2,Yes,0,80,March,Wednesday
+1028,Andre,Fields,2025-03-19,Finance,Financial Analyst,Pune,Morning,Present,8.8,No,0,73,March,Wednesday
+1029,Joel,Hanson,2025-03-19,Operations,Supervisor,Mumbai,Morning,Present,8.8,No,0,76,March,Wednesday
+1030,Tony,Mendoza,2025-03-19,HR,HR Executive,Pune,Night,Present,8.3,No,0,85,March,Wednesday
+1001,Jacqueline,Black,2025-03-20,Marketing,Marketing Executive,Mumbai,Night,Present,6.2,No,0,78,March,Thursday
+1002,Denise,Mccullough,2025-03-20,IT,Data Analyst,Pune,Morning,Present,8.6,No,0,79,March,Thursday
+1003,Zain,Tanner,2025-03-20,Marketing,Marketing Executive,Mumbai,Night,Present,10.9,Yes,0,73,March,Thursday
+1004,Richard,Deleon,2025-03-20,Finance,Accountant,Mumbai,Morning,Present,6.1,No,0,77,March,Thursday
+1005,Carmelo,Hayden,2025-03-20,Sales,Sales Executive,Mumbai,Night,Absent,0,No,1,32,March,Thursday
+1006,Emilio,Pierce,2025-03-20,Sales,Sales Manager,Pune,Evening,Present,10.6,Yes,0,69,March,Thursday
+1007,Emerson,Wood,2025-03-20,Operations,Supervisor,Mumbai,Morning,Present,8.3,No,0,69,March,Thursday
+1008,Abagail,Moran,2025-03-20,Marketing,SEO Analyst,Bangalore,Evening,Present,7.8,No,0,97,March,Thursday
+1009,Nikhil,Cummings,2025-03-20,Sales,Sales Executive,Bangalore,Morning,Present,7.3,No,0,79,March,Thursday
+1010,Stanley,Bowen,2025-03-20,HR,Recruiter,Mumbai,Evening,Present,8,No,0,73,March,Thursday
+1011,Terrell,Hanna,2025-03-20,IT,Software Engineer,Mumbai,Night,Present,9.6,Yes,0,90,March,Thursday
+1012,Dale,Mendoza,2025-03-20,Finance,Accountant,Hyderabad,Morning,Present,10.1,Yes,0,96,March,Thursday
+1013,Marcos,Carey,2025-03-20,Operations,Supervisor,Bangalore,Night,Present,6.5,No,0,79,March,Thursday
+1014,Simeon,Pittman,2025-03-20,Sales,Sales Executive,Mumbai,Night,Present,10,Yes,0,84,March,Thursday
+1015,Jenna,Cochran,2025-03-20,Sales,Sales Manager,Mumbai,Morning,Present,6.3,No,0,81,March,Thursday
+1016,Tia,Kent,2025-03-20,HR,Recruiter,Bangalore,Evening,Present,10.1,Yes,0,86,March,Thursday
+1017,Chace,Farley,2025-03-20,Marketing,SEO Analyst,Pune,Evening,Absent,0,No,1,7,March,Thursday
+1018,Spencer,Hicks,2025-03-20,IT,Data Analyst,Bangalore,Night,Present,7.1,No,0,98,March,Thursday
+1019,Leslie,Zamora,2025-03-20,Marketing,Marketing Executive,Pune,Night,Absent,0,No,1,40,March,Thursday
+1020,Chasity,Kennedy,2025-03-20,Marketing,Marketing Executive,Pune,Evening,Present,7.9,No,0,79,March,Thursday
+1021,Makena,Benitez,2025-03-20,Finance,Financial Analyst,Pune,Night,Present,7.6,No,0,96,March,Thursday
+1022,Remington,Walton,2025-03-20,IT,Data Analyst,Pune,Morning,Present,8.5,No,0,74,March,Thursday
+1023,Raina,Best,2025-03-20,IT,Software Engineer,Bangalore,Morning,Present,9.4,Yes,0,85,March,Thursday
+1024,Paulina,Henderson,2025-03-20,Sales,Sales Manager,Pune,Night,Absent,0,No,1,38,March,Thursday
+1025,Kaiya,Marsh,2025-03-20,Finance,Financial Analyst,Hyderabad,Morning,Present,6.5,No,0,87,March,Thursday
+1026,Scarlett,Brooks,2025-03-20,IT,Data Analyst,Pune,Night,Present,8,No,0,68,March,Thursday
+1027,Makhi,Kramer,2025-03-20,Operations,Supervisor,Hyderabad,Night,Present,8.4,No,0,63,March,Thursday
+1028,Beatrice,Faulkner,2025-03-20,Finance,Financial Analyst,Pune,Morning,Present,7.3,No,0,85,March,Thursday
+1029,Valeria,Mayo,2025-03-20,Operations,Supervisor,Mumbai,Morning,Present,9.9,Yes,0,68,March,Thursday
+1030,Darrell,Vaughan,2025-03-20,HR,HR Executive,Pune,Night,Present,8.4,No,0,72,March,Thursday
+1001,Carlos,Murphy,2025-03-21,Marketing,Marketing Executive,Mumbai,Night,Present,9.3,Yes,0,72,March,Friday
+1002,Wilson,Sloan,2025-03-21,IT,Data Analyst,Pune,Morning,Present,11,Yes,0,93,March,Friday
+1003,Kaleb,Elliott,2025-03-21,Marketing,Marketing Executive,Mumbai,Night,Present,6.4,No,0,87,March,Friday
+1004,Harley,Jones,2025-03-21,Finance,Accountant,Mumbai,Morning,Present,10.6,Yes,0,65,March,Friday
+1005,Casey,Dixon,2025-03-21,Sales,Sales Executive,Mumbai,Night,Present,8.1,No,0,83,March,Friday
+1006,Josue,Gentry,2025-03-21,Sales,Sales Manager,Pune,Evening,Present,7.6,No,0,98,March,Friday
+1007,Adelaide,Meyer,2025-03-21,Operations,Supervisor,Mumbai,Morning,Present,9.8,Yes,0,70,March,Friday
+1008,Pierre,Craig,2025-03-21,Marketing,SEO Analyst,Bangalore,Evening,Absent,0,No,1,39,March,Friday
+1009,Leo,Hickman,2025-03-21,Sales,Sales Executive,Bangalore,Morning,Present,10,Yes,0,99,March,Friday
+1010,Frankie,Franklin,2025-03-21,HR,Recruiter,Mumbai,Evening,Present,6.2,No,0,74,March,Friday
+1011,Vance,Cain,2025-03-21,IT,Software Engineer,Mumbai,Night,Present,7.9,No,0,65,March,Friday
+1012,Joel,Koch,2025-03-21,Finance,Accountant,Hyderabad,Morning,Present,6.3,No,0,99,March,Friday
+1013,Cheyanne,Hess,2025-03-21,Operations,Supervisor,Bangalore,Night,Absent,0,No,1,18,March,Friday
+1014,Ishaan,Sheppard,2025-03-21,Sales,Sales Executive,Mumbai,Night,Present,9.5,Yes,0,67,March,Friday
+1015,Areli,Mitchell,2025-03-21,Sales,Sales Manager,Mumbai,Morning,Present,8.4,No,0,81,March,Friday
+1016,Alexis,Kirby,2025-03-21,HR,Recruiter,Bangalore,Evening,Present,8.7,No,0,73,March,Friday
+1017,Alfred,Caldwell,2025-03-21,Marketing,SEO Analyst,Pune,Evening,Present,9.8,Yes,0,95,March,Friday
+1018,Julianna,Vang,2025-03-21,IT,Data Analyst,Bangalore,Night,Present,9.6,Yes,0,69,March,Friday
+1019,Arthur,Wilson,2025-03-21,Marketing,Marketing Executive,Pune,Night,Present,9.3,Yes,0,84,March,Friday
+1020,Ariel,Osborn,2025-03-21,Marketing,Marketing Executive,Pune,Evening,Present,9.3,Yes,0,62,March,Friday
+1021,Ansley,Arias,2025-03-21,Finance,Financial Analyst,Pune,Night,Present,6.3,No,0,72,March,Friday
+1022,Melany,Stafford,2025-03-21,IT,Data Analyst,Pune,Morning,Present,9.1,Yes,0,63,March,Friday
+1023,Matias,Burns,2025-03-21,IT,Software Engineer,Bangalore,Morning,Present,10.7,Yes,0,64,March,Friday
+1024,Aden,George,2025-03-21,Sales,Sales Manager,Pune,Night,Present,7.4,No,0,83,March,Friday
+1025,Rodolfo,Franklin,2025-03-21,Finance,Financial Analyst,Hyderabad,Morning,Present,6.1,No,0,84,March,Friday
+1026,Juliet,Wall,2025-03-21,IT,Data Analyst,Pune,Night,Present,7.9,No,0,66,March,Friday
+1027,London,Contreras,2025-03-21,Operations,Supervisor,Hyderabad,Night,Absent,0,No,1,31,March,Friday
+1028,Kyler,Burton,2025-03-21,Finance,Financial Analyst,Pune,Morning,Present,8.7,No,0,71,March,Friday
+1029,Yasmine,Hughes,2025-03-21,Operations,Supervisor,Mumbai,Morning,Present,10.8,Yes,0,95,March,Friday
+1030,Dillon,Sullivan,2025-03-21,HR,HR Executive,Pune,Night,Absent,0,No,1,1,March,Friday
+1001,Kendrick,Ashley,2025-03-24,Marketing,Marketing Executive,Mumbai,Night,Present,10.6,Yes,0,79,March,Monday
+1002,Rashad,Mayo,2025-03-24,IT,Data Analyst,Pune,Morning,Present,8,No,0,70,March,Monday
+1003,Larissa,Warner,2025-03-24,Marketing,Marketing Executive,Mumbai,Night,Present,9.4,Yes,0,82,March,Monday
+1004,Delilah,Cooke,2025-03-24,Finance,Accountant,Mumbai,Morning,Present,7.2,No,0,92,March,Monday
+1005,Simone,Sharp,2025-03-24,Sales,Sales Executive,Mumbai,Night,Present,6.3,No,0,76,March,Monday
+1006,Cristofer,Mcbride,2025-03-24,Sales,Sales Manager,Pune,Evening,Present,10.5,Yes,0,61,March,Monday
+1007,Charlize,Wong,2025-03-24,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,17,March,Monday
+1008,Adelaide,Herman,2025-03-24,Marketing,SEO Analyst,Bangalore,Evening,Present,7.7,No,0,85,March,Monday
+1009,Kason,Ellison,2025-03-24,Sales,Sales Executive,Bangalore,Morning,Present,6.4,No,0,84,March,Monday
+1010,Tyree,Weaver,2025-03-24,HR,Recruiter,Mumbai,Evening,Present,9.4,Yes,0,100,March,Monday
+1011,Landen,Figueroa,2025-03-24,IT,Software Engineer,Mumbai,Night,Present,8.1,No,0,96,March,Monday
+1012,Francis,Robbins,2025-03-24,Finance,Accountant,Hyderabad,Morning,Present,10.9,Yes,0,98,March,Monday
+1013,Raphael,Solomon,2025-03-24,Operations,Supervisor,Bangalore,Night,Present,8.7,No,0,73,March,Monday
+1014,Zariah,Castaneda,2025-03-24,Sales,Sales Executive,Mumbai,Night,Present,8.9,No,0,72,March,Monday
+1015,Trevin,Lambert,2025-03-24,Sales,Sales Manager,Mumbai,Morning,Present,7.5,No,0,93,March,Monday
+1016,Nathalie,Hays,2025-03-24,HR,Recruiter,Bangalore,Evening,Absent,0,No,1,27,March,Monday
+1017,Bria,Bush,2025-03-24,Marketing,SEO Analyst,Pune,Evening,Absent,0,No,1,9,March,Monday
+1018,Mason,Brewer,2025-03-24,IT,Data Analyst,Bangalore,Night,Present,8.8,No,0,70,March,Monday
+1019,Salvatore,Snyder,2025-03-24,Marketing,Marketing Executive,Pune,Night,Present,8.8,No,0,67,March,Monday
+1020,Vivian,Hickman,2025-03-24,Marketing,Marketing Executive,Pune,Evening,Present,10.2,Yes,0,69,March,Monday
+1021,Amaris,Kirk,2025-03-24,Finance,Financial Analyst,Pune,Night,Present,9.8,Yes,0,86,March,Monday
+1022,Grant,York,2025-03-24,IT,Data Analyst,Pune,Morning,Absent,0,No,1,19,March,Monday
+1023,Tyree,Mahoney,2025-03-24,IT,Software Engineer,Bangalore,Morning,Present,10.7,Yes,0,100,March,Monday
+1024,Kimberly,Horn,2025-03-24,Sales,Sales Manager,Pune,Night,Absent,0,No,1,17,March,Monday
+1025,Paul,Moreno,2025-03-24,Finance,Financial Analyst,Hyderabad,Morning,Present,6.9,No,0,68,March,Monday
+1026,Macey,Christian,2025-03-24,IT,Data Analyst,Pune,Night,Present,9.8,Yes,0,99,March,Monday
+1027,Joel,Bowen,2025-03-24,Operations,Supervisor,Hyderabad,Night,Present,9,No,0,99,March,Monday
+1028,Isis,Vega,2025-03-24,Finance,Financial Analyst,Pune,Morning,Present,7.2,No,0,61,March,Monday
+1029,Josie,Mercer,2025-03-24,Operations,Supervisor,Mumbai,Morning,Present,9.4,Yes,0,90,March,Monday
+1030,Ellie,Ortega,2025-03-24,HR,HR Executive,Pune,Night,Present,10.2,Yes,0,90,March,Monday
+1001,Adrien,Maddox,2025-03-25,Marketing,Marketing Executive,Mumbai,Night,Present,7.9,No,0,84,March,Tuesday
+1002,Landyn,Velez,2025-03-25,IT,Data Analyst,Pune,Morning,Present,6.7,No,0,72,March,Tuesday
+1003,Lilly,Haynes,2025-03-25,Marketing,Marketing Executive,Mumbai,Night,Present,8,No,0,60,March,Tuesday
+1004,Bianca,Cardenas,2025-03-25,Finance,Accountant,Mumbai,Morning,Absent,0,No,1,26,March,Tuesday
+1005,Cayden,Bartlett,2025-03-25,Sales,Sales Executive,Mumbai,Night,Present,9.4,Yes,0,72,March,Tuesday
+1006,Desiree,Walker,2025-03-25,Sales,Sales Manager,Pune,Evening,Present,6.3,No,0,88,March,Tuesday
+1007,Colton,Le,2025-03-25,Operations,Supervisor,Mumbai,Morning,Present,8.4,No,0,80,March,Tuesday
+1008,Leonidas,Bridges,2025-03-25,Marketing,SEO Analyst,Bangalore,Evening,Present,10.4,Yes,0,87,March,Tuesday
+1009,Gia,Franco,2025-03-25,Sales,Sales Executive,Bangalore,Morning,Present,6.2,No,0,84,March,Tuesday
+1010,Audrina,Williams,2025-03-25,HR,Recruiter,Mumbai,Evening,Present,8,No,0,96,March,Tuesday
+1011,Sam,Knight,2025-03-25,IT,Software Engineer,Mumbai,Night,Present,8.6,No,0,62,March,Tuesday
+1012,Lisa,Galia,2025-03-25,Finance,Accountant,Hyderabad,Morning,Present,8.3,No,0,62,March,Tuesday
+1013,Rick,Clayton,2025-03-25,Operations,Supervisor,Bangalore,Night,Present,7.2,No,0,94,March,Tuesday
+1014,Julia,Soto,2025-03-25,Sales,Sales Executive,Mumbai,Night,Present,9.7,Yes,0,95,March,Tuesday
+1015,Leonara,Lindsay,2025-03-25,Sales,Sales Manager,Mumbai,Morning,Present,9.8,Yes,0,63,March,Tuesday
+1016,Savanna,Mayo,2025-03-25,HR,Recruiter,Bangalore,Evening,Present,8.2,No,0,79,March,Tuesday
+1017,Branden,Khan,2025-03-25,Marketing,SEO Analyst,Pune,Evening,Present,7.4,No,0,70,March,Tuesday
+1018,Aiden,Wade,2025-03-25,IT,Data Analyst,Bangalore,Night,Present,9.1,Yes,0,63,March,Tuesday
+1019,Conrad,Ochoa,2025-03-25,Marketing,Marketing Executive,Pune,Night,Present,10.5,Yes,0,89,March,Tuesday
+1020,Jaylyn,Bruce,2025-03-25,Marketing,Marketing Executive,Pune,Evening,Present,8.3,No,0,92,March,Tuesday
+1021,Kaylie,Ayers,2025-03-25,Finance,Financial Analyst,Pune,Night,Present,9.9,Yes,0,94,March,Tuesday
+1022,Abdullah,Arellano,2025-03-25,IT,Data Analyst,Pune,Morning,Present,8.1,No,0,88,March,Tuesday
+1023,Hazel,Lane,2025-03-25,IT,Software Engineer,Bangalore,Morning,Present,8.3,No,0,72,March,Tuesday
+1024,Lilah,Harrison,2025-03-25,Sales,Sales Manager,Pune,Night,Present,6.5,No,0,80,March,Tuesday
+1025,Cedric,Sawyer,2025-03-25,Finance,Financial Analyst,Hyderabad,Morning,Present,10.5,Yes,0,70,March,Tuesday
+1026,Caiden,Lam,2025-03-25,IT,Data Analyst,Pune,Night,Present,6.6,No,0,67,March,Tuesday
+1027,Isla,Hawkins,2025-03-25,Operations,Supervisor,Hyderabad,Night,Present,9.2,Yes,0,65,March,Tuesday
+1028,Hadley,Nash,2025-03-25,Finance,Financial Analyst,Pune,Morning,Present,7.9,No,0,92,March,Tuesday
+1029,Milo,Jensen,2025-03-25,Operations,Supervisor,Mumbai,Morning,Present,6.8,No,0,95,March,Tuesday
+1030,Zechariah,Strong,2025-03-25,HR,HR Executive,Pune,Night,Present,9.8,Yes,0,81,March,Tuesday
+1001,Raymond,Maldonado,2025-03-26,Marketing,Marketing Executive,Mumbai,Night,Present,9.3,Yes,0,69,March,Wednesday
+1002,Kayley,Romero,2025-03-26,IT,Data Analyst,Pune,Morning,Present,6.7,No,0,63,March,Wednesday
+1003,Antonio,Gray,2025-03-26,Marketing,Marketing Executive,Mumbai,Night,Present,7.5,No,0,88,March,Wednesday
+1004,Kane,Mcfarland,2025-03-26,Finance,Accountant,Mumbai,Morning,Present,6.9,No,0,68,March,Wednesday
+1005,Kylie,Ellis,2025-03-26,Sales,Sales Executive,Mumbai,Night,Absent,0,No,1,0,March,Wednesday
+1006,Jovan,Giles,2025-03-26,Sales,Sales Manager,Pune,Evening,Present,7.3,No,0,89,March,Wednesday
+1007,Sheldon,Castillo,2025-03-26,Operations,Supervisor,Mumbai,Morning,Present,8.5,No,0,60,March,Wednesday
+1008,Ariel,Barnes,2025-03-26,Marketing,SEO Analyst,Bangalore,Evening,Present,8.5,No,0,73,March,Wednesday
+1009,Kyson,Grimes,2025-03-26,Sales,Sales Executive,Bangalore,Morning,Present,8.4,No,0,86,March,Wednesday
+1010,Princess,Long,2025-03-26,HR,Recruiter,Mumbai,Evening,Present,9,No,0,60,March,Wednesday
+1011,Lyla,Wong,2025-03-26,IT,Software Engineer,Mumbai,Night,Present,8.7,No,0,99,March,Wednesday
+1012,Shyanne,Livingston,2025-03-26,Finance,Accountant,Hyderabad,Morning,Present,10.1,Yes,0,73,March,Wednesday
+1013,Dario,Whitney,2025-03-26,Operations,Supervisor,Bangalore,Night,Present,6.7,No,0,82,March,Wednesday
+1014,Pedro,Nelson,2025-03-26,Sales,Sales Executive,Mumbai,Night,Present,10.3,Yes,0,96,March,Wednesday
+1015,Carlo,Carr,2025-03-26,Sales,Sales Manager,Mumbai,Morning,Present,7.5,No,0,65,March,Wednesday
+1016,Aileen,Pacheco,2025-03-26,HR,Recruiter,Bangalore,Evening,Present,8.1,No,0,71,March,Wednesday
+1017,Dorian,Wu,2025-03-26,Marketing,SEO Analyst,Pune,Evening,Present,7.4,No,0,98,March,Wednesday
+1018,Monica,Pham,2025-03-26,IT,Data Analyst,Bangalore,Night,Present,8.8,No,0,89,March,Wednesday
+1019,Londyn,Underwood,2025-03-26,Marketing,Marketing Executive,Pune,Night,Present,7.8,No,0,62,March,Wednesday
+1020,Britney,Logan,2025-03-26,Marketing,Marketing Executive,Pune,Evening,Present,7.5,No,0,83,March,Wednesday
+1021,Alessandra,Novak,2025-03-26,Finance,Financial Analyst,Pune,Night,Present,10.1,Yes,0,87,March,Wednesday
+1022,Ariel,Powers,2025-03-26,IT,Data Analyst,Pune,Morning,Present,6.3,No,0,90,March,Wednesday
+1023,Jewel,Bryant,2025-03-26,IT,Software Engineer,Bangalore,Morning,Present,9.5,Yes,0,77,March,Wednesday
+1024,Irene,Kim,2025-03-26,Sales,Sales Manager,Pune,Night,Present,8.1,No,0,73,March,Wednesday
+1025,Carla,Willis,2025-03-26,Finance,Financial Analyst,Hyderabad,Morning,Present,9.1,Yes,0,66,March,Wednesday
+1026,Ricardo,Fitzgerald,2025-03-26,IT,Data Analyst,Pune,Night,Present,10.9,Yes,0,93,March,Wednesday
+1027,Steven,Jarvis,2025-03-26,Operations,Supervisor,Hyderabad,Night,Absent,0,No,1,30,March,Wednesday
+1028,Benjamin,Marquez,2025-03-26,Finance,Financial Analyst,Pune,Morning,Present,9,No,0,78,March,Wednesday
+1029,Gabrielle,Mercer,2025-03-26,Operations,Supervisor,Mumbai,Morning,Present,10.2,Yes,0,76,March,Wednesday
+1030,Kaylyn,Pham,2025-03-26,HR,HR Executive,Pune,Night,Present,11,Yes,0,82,March,Wednesday
+1001,Ingrid,Lucero,2025-03-27,Marketing,Marketing Executive,Mumbai,Night,Absent,0,No,1,39,March,Thursday
+1002,Keshawn,Gilmore,2025-03-27,IT,Data Analyst,Pune,Morning,Present,8.6,No,0,100,March,Thursday
+1003,Connor,Wang,2025-03-27,Marketing,Marketing Executive,Mumbai,Night,Present,10,Yes,0,99,March,Thursday
+1004,Rocco,Vaughan,2025-03-27,Finance,Accountant,Mumbai,Morning,Present,7.5,No,0,72,March,Thursday
+1005,Samuel,Jennings,2025-03-27,Sales,Sales Executive,Mumbai,Night,Present,6.1,No,0,100,March,Thursday
+1006,Shane,Harper,2025-03-27,Sales,Sales Manager,Pune,Evening,Present,9.7,Yes,0,73,March,Thursday
+1007,Kali,Yates,2025-03-27,Operations,Supervisor,Mumbai,Morning,Present,11,Yes,0,86,March,Thursday
+1008,Piper,Guzman,2025-03-27,Marketing,SEO Analyst,Bangalore,Evening,Present,7.7,No,0,100,March,Thursday
+1009,Halle,Pena,2025-03-27,Sales,Sales Executive,Bangalore,Morning,Present,9.2,Yes,0,78,March,Thursday
+1010,Jameson,Eaton,2025-03-27,HR,Recruiter,Mumbai,Evening,Present,6.3,No,0,79,March,Thursday
+1011,Antony,Brandt,2025-03-27,IT,Software Engineer,Mumbai,Night,Present,7.6,No,0,60,March,Thursday
+1012,Armani,Rogers,2025-03-27,Finance,Accountant,Hyderabad,Morning,Present,7.7,No,0,85,March,Thursday
+1013,Jacoby,Lyons,2025-03-27,Operations,Supervisor,Bangalore,Night,Present,9.1,Yes,0,61,March,Thursday
+1014,Dylan,Livingston,2025-03-27,Sales,Sales Executive,Mumbai,Night,Present,7,No,0,81,March,Thursday
+1015,Raelynn,Compton,2025-03-27,Sales,Sales Manager,Mumbai,Morning,Absent,0,No,1,30,March,Thursday
+1016,Darryl,Richmond,2025-03-27,HR,Recruiter,Bangalore,Evening,Absent,0,No,1,2,March,Thursday
+1017,Ana,Stafford,2025-03-27,Marketing,SEO Analyst,Pune,Evening,Present,8.4,No,0,100,March,Thursday
+1018,Carlos,Mccoy,2025-03-27,IT,Data Analyst,Bangalore,Night,Present,10.3,Yes,0,81,March,Thursday
+1019,Michael,Albert,2025-03-27,Marketing,Marketing Executive,Pune,Night,Present,10.1,Yes,0,63,March,Thursday
+1020,Courtney E,Wallace,2025-03-27,Marketing,Marketing Executive,Pune,Evening,Present,7.5,No,0,80,March,Thursday
+1021,Amy,Dunn,2025-03-27,Finance,Financial Analyst,Pune,Night,Present,6.1,No,0,96,March,Thursday
+1022,Kissy,Sullivan,2025-03-27,IT,Data Analyst,Pune,Morning,Present,10,Yes,0,82,March,Thursday
+1023,Walter,Immediato,2025-03-27,IT,Software Engineer,Bangalore,Morning,Present,6.7,No,0,61,March,Thursday
+1024,Ebonee,Peterson,2025-03-27,Sales,Sales Manager,Pune,Night,Present,7.9,No,0,94,March,Thursday
+1025,Elijiah,Gray,2025-03-27,Finance,Financial Analyst,Hyderabad,Morning,Present,8.9,No,0,84,March,Thursday
+1026,Charles,Bozzi,2025-03-27,IT,Data Analyst,Pune,Night,Present,6.6,No,0,79,March,Thursday
+1027,Sean,Quinn,2025-03-27,Operations,Supervisor,Hyderabad,Night,Present,7.6,No,0,62,March,Thursday
+1028,Jennifer,Zamora,2025-03-27,Finance,Financial Analyst,Pune,Morning,Present,6.4,No,0,75,March,Thursday
+1029,Webster L,Butler,2025-03-27,Operations,Supervisor,Mumbai,Morning,Present,10.1,Yes,0,79,March,Thursday
+1030,Brannon,Miller,2025-03-27,HR,HR Executive,Pune,Night,Present,7.5,No,0,67,March,Thursday
+1001,Ketsia,Liebig,2025-03-28,Marketing,Marketing Executive,Mumbai,Night,Present,6.2,No,0,72,March,Friday
+1002,Kelley,Spirea,2025-03-28,IT,Data Analyst,Pune,Morning,Absent,0,No,1,28,March,Friday
+1003,Brandon R,LeBlanc,2025-03-28,Marketing,Marketing Executive,Mumbai,Night,Present,10,Yes,0,92,March,Friday
+1004,Debra,Houlihan,2025-03-28,Finance,Accountant,Mumbai,Morning,Present,7.7,No,0,90,March,Friday
+1005,Elisa,Bramante,2025-03-28,Sales,Sales Executive,Mumbai,Night,Present,8.6,No,0,80,March,Friday
+1006,Jonathan,Hogland,2025-03-28,Sales,Sales Manager,Pune,Evening,Present,10.4,Yes,0,93,March,Friday
+1007,David,Stanley,2025-03-28,Operations,Supervisor,Mumbai,Morning,Present,6.7,No,0,62,March,Friday
+1008,Ariana,Strickland,2025-03-28,Marketing,SEO Analyst,Bangalore,Evening,Present,9.6,Yes,0,93,March,Friday
+1009,Everett,Jordan,2025-03-28,Sales,Sales Executive,Bangalore,Morning,Present,7.6,No,0,62,March,Friday
+1010,Ronnie,Middleton,2025-03-28,HR,Recruiter,Mumbai,Evening,Present,9,No,0,65,March,Friday
+1011,Deandre,Richard,2025-03-28,IT,Software Engineer,Mumbai,Night,Present,10.4,Yes,0,66,March,Friday
+1012,Terry,Gay,2025-03-28,Finance,Accountant,Hyderabad,Morning,Present,9.3,Yes,0,79,March,Friday
+1013,Emiliano,Rich,2025-03-28,Operations,Supervisor,Bangalore,Night,Present,9.8,Yes,0,100,March,Friday
+1014,Wesley,Nguyen,2025-03-28,Sales,Sales Executive,Mumbai,Night,Present,7.6,No,0,72,March,Friday
+1015,Lauren,Keith,2025-03-28,Sales,Sales Manager,Mumbai,Morning,Present,8.7,No,0,88,March,Friday
+1016,Marlene,Rhodes,2025-03-28,HR,Recruiter,Bangalore,Evening,Present,7.4,No,0,70,March,Friday
+1017,Penelope,Jordan,2025-03-28,Marketing,SEO Analyst,Pune,Evening,Present,6.1,No,0,99,March,Friday
+1018,Marlon,Stanton,2025-03-28,IT,Data Analyst,Bangalore,Night,Present,6.5,No,0,94,March,Friday
+1019,Rosemary,Thornton,2025-03-28,Marketing,Marketing Executive,Pune,Night,Present,7.6,No,0,69,March,Friday
+1020,Ayanna,Lutz,2025-03-28,Marketing,Marketing Executive,Pune,Evening,Absent,0,No,1,18,March,Friday
+1021,Case,Hahn,2025-03-28,Finance,Financial Analyst,Pune,Night,Present,6.9,No,0,79,March,Friday
+1022,Asia,Rivers,2025-03-28,IT,Data Analyst,Pune,Morning,Present,7.7,No,0,88,March,Friday
+1023,Alexa,Mercer,2025-03-28,IT,Software Engineer,Bangalore,Morning,Present,6.1,No,0,63,March,Friday
+1024,Jade,Sloan,2025-03-28,Sales,Sales Manager,Pune,Night,Present,6.3,No,0,87,March,Friday
+1025,Araceli,Castillo,2025-03-28,Finance,Financial Analyst,Hyderabad,Morning,Present,9.5,Yes,0,97,March,Friday
+1026,Maximilian,Carney,2025-03-28,IT,Data Analyst,Pune,Night,Present,9.5,Yes,0,88,March,Friday
+1027,Ayanna,Bowman,2025-03-28,Operations,Supervisor,Hyderabad,Night,Present,7.6,No,0,72,March,Friday
+1028,Lia,Blair,2025-03-28,Finance,Financial Analyst,Pune,Morning,Present,9.4,Yes,0,94,March,Friday
+1029,Marcelo,Flowers,2025-03-28,Operations,Supervisor,Mumbai,Morning,Present,10.6,Yes,0,89,March,Friday
+1030,Antwan,Gay,2025-03-28,HR,HR Executive,Pune,Night,Present,6.5,No,0,89,March,Friday
+1001,Jaydan,Hoffman,2025-03-31,Marketing,Marketing Executive,Mumbai,Night,Present,7.6,No,0,89,March,Monday
+1002,Faith,Golden,2025-03-31,IT,Data Analyst,Pune,Morning,Present,10.7,Yes,0,69,March,Monday
+1003,Kaylee,Harvey,2025-03-31,Marketing,Marketing Executive,Mumbai,Night,Present,9.1,Yes,0,83,March,Monday
+1004,Kristen,Peters,2025-03-31,Finance,Accountant,Mumbai,Morning,Present,9.5,Yes,0,81,March,Monday
+1005,Hadassah,Gallegos,2025-03-31,Sales,Sales Executive,Mumbai,Night,Present,10.4,Yes,0,89,March,Monday
+1006,Ariel,Cervantes,2025-03-31,Sales,Sales Manager,Pune,Evening,Present,6.3,No,0,67,March,Monday
+1007,Aubree,Villanueva,2025-03-31,Operations,Supervisor,Mumbai,Morning,Present,8.3,No,0,70,March,Monday
+1008,Aspen,Dixon,2025-03-31,Marketing,SEO Analyst,Bangalore,Evening,Present,7.7,No,0,96,March,Monday
+1009,Keenan,Jensen,2025-03-31,Sales,Sales Executive,Bangalore,Morning,Present,6.5,No,0,66,March,Monday
+1010,Malakai,Whitehead,2025-03-31,HR,Recruiter,Mumbai,Evening,Present,9.2,Yes,0,79,March,Monday
+1011,Parker,Cunningham,2025-03-31,IT,Software Engineer,Mumbai,Night,Present,8,No,0,86,March,Monday
+1012,Kadyn,Herring,2025-03-31,Finance,Accountant,Hyderabad,Morning,Present,7.2,No,0,70,March,Monday
+1013,Aubree,Anderson,2025-03-31,Operations,Supervisor,Bangalore,Night,Absent,0,No,1,24,March,Monday
+1014,John,Forbes,2025-03-31,Sales,Sales Executive,Mumbai,Night,Present,7,No,0,97,March,Monday
+1015,Violet,Willis,2025-03-31,Sales,Sales Manager,Mumbai,Morning,Present,10.9,Yes,0,96,March,Monday
+1016,Jaime,Austin,2025-03-31,HR,Recruiter,Bangalore,Evening,Present,8.7,No,0,75,March,Monday
+1017,Natalee,Lane,2025-03-31,Marketing,SEO Analyst,Pune,Evening,Present,9.3,Yes,0,96,March,Monday
+1018,Iris,Preston,2025-03-31,IT,Data Analyst,Bangalore,Night,Present,6.6,No,0,98,March,Monday
+1019,Magdalena,Fischer,2025-03-31,Marketing,Marketing Executive,Pune,Night,Present,8.8,No,0,88,March,Monday
+1020,Walter,Dominguez,2025-03-31,Marketing,Marketing Executive,Pune,Evening,Present,10.8,Yes,0,64,March,Monday
+1021,Hallie,Macias,2025-03-31,Finance,Financial Analyst,Pune,Night,Present,9.4,Yes,0,98,March,Monday
+1022,Ivan,Hull,2025-03-31,IT,Data Analyst,Pune,Morning,Present,7.9,No,0,91,March,Monday
+1023,India,Kemp,2025-03-31,IT,Software Engineer,Bangalore,Morning,Present,6.3,No,0,73,March,Monday
+1024,Alice,Dudley,2025-03-31,Sales,Sales Manager,Pune,Night,Present,10.4,Yes,0,100,March,Monday
+1025,Jesus,Hendricks,2025-03-31,Finance,Financial Analyst,Hyderabad,Morning,Present,9.8,Yes,0,69,March,Monday
+1026,Eli,Owens,2025-03-31,IT,Data Analyst,Pune,Night,Present,7.5,No,0,99,March,Monday
+1027,Emelia,Mcintyre,2025-03-31,Operations,Supervisor,Hyderabad,Night,Present,7,No,0,80,March,Monday
+1028,Jaden,Bates,2025-03-31,Finance,Financial Analyst,Pune,Morning,Present,10,Yes,0,79,March,Monday
+1029,Nyla,Schwartz,2025-03-31,Operations,Supervisor,Mumbai,Morning,Absent,0,No,1,27,March,Monday
+1030,Taryn,Black,2025-03-31,HR,HR Executive,Pune,Night,Present,10.6,Yes,0,65,March,Monday
